@@ -6,7 +6,7 @@ Miguel and Ana
 
 | **PR** | **STATUS** | **ISSUE** | **STATUS** | **ASSIGNEE** | **NOTES** |
 | --- | --- | --- | --- | --- | --- |
-| 460 | CLOSED |   |   | ??? | Issue #353 assigned to Cindy <br> previous assignee unassigned <br> pull request associated with it closed <br> Added to 0.5 release Content useful, not presentation  |
+| #460 | CLOSED |   |   | ??? | Issue #353 assigned to Cindy <br> previous assignee unassigned <br> pull request associated with it closed <br> Added to 0.5 release Content useful, not presentation  |
 | 477 | CLOSED | 467 | CLOSED | - |   |
 | 488 | CLOSED | 388 | CLOSED |   | Issue 388 closed<br>Pull request will be closed<br>Too complex, over engineered<br>Not worth the trouble David Humphrey will take care of it |
 | 494 | OPEN |   |   | Calvin, josue | Reza is answering<br>WIP<br>Calvin and Josue working on it<br>Added to 0.5 project |
