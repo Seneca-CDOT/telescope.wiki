@@ -1,6 +1,6 @@
 These are the notes for the triage meeting on Jan 13 2020
 ## Present: 
-David , Ana, Miguel, Rafi, Kristina, Cindy, Calvin, Josue
+David, Ana, Miguel, Rafi, Kristina, Cindy, Calvin, Josue
 ## Triage Leaders: 
 Miguel and Ana
 
