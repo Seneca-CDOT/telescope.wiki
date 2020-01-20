@@ -1,0 +1,1 @@
+Present - Dave, Ana, Julia, Cindy, Krystyna, Rafi, Josue, Miguel, Calvin
