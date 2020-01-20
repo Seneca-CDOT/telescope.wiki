@@ -9,13 +9,13 @@ Josue, Calvin
 ***
 PR | Status | Issue | Status |Assignee | Notes
 ---|---|---|---|---|---|
-460|Open| | Cindy| Leave Open for now|
-494|Open| 4|Josue, Calvin | Josue + Calvin to research|
-520|Open| 462|| Leave Open|
-527|Open| 525|Dave| Dave to review|
-544|Open| 532|Calvin| Calvin to review|
-547|Open| 503|Calvin| Calvin to review|
-553|Open| 122|      | Dave + Julia to review|
+460|Open| || Cindy| Leave Open for now|
+494|Open| 4||Josue, Calvin | Josue + Calvin to research|
+520|Open| 462||| Leave Open|
+527|Open| 525||Dave| Dave to review|
+544|Open| 532||Calvin| Calvin to review|
+547|Open| 503||Calvin| Calvin to review|
+553|Open| 122||      | Dave + Julia to review|
 396|Open| 550|| Ana to review|
 122|Open| || To be reviewed by Krystyna + Dave|
 |||388|Closed| | Dave to close|
@@ -24,7 +24,7 @@ PR | Status | Issue | Status |Assignee | Notes
 |||388|Open| Julia| Include as part of 0.5|
 |||445|Closed| | Dave to close|
 |||451|Open| James| May not make 0.5|
-|||452|Open| Reference to #541 to close|
+|||452|Open| |Reference to #541 to close|
 |||453|Closed| | Krystyna to close|
 |||454|Open| | Too vague, to be managed by Krystyna|
 |||456|Open| | Josue to close|
