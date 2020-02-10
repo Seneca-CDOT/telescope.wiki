@@ -64,6 +64,18 @@ Dave, Ana, Julia, Cindy, Krystyna, Josue, Calvin, James
 
 ***
 
+Task | Assignee
+---|---|
+|Logout| James, David|
+|Staging, auto deploy| Calvin, Josue|
+|Format of posts(CSS)| Krystyna, David|
+|UI| Miguel, Krystyna, Cindy, Ana, Julia |
+|Search| Julia, Josue, Krystyna, Cindy, Miguel |
+|Add Feed| Rafi, Calvin, James|
+
+
+***
+
 ### At the end of Release 0.7 we are expecting:
 
 * Logout
