@@ -8,7 +8,7 @@ Dave, Ana, Julia, Cindy, Krystyna, Josue, Calvin, James
 
 ### TODO list before Release 1.0:
 
-* **Continues Deployment**
+* **Continuous Deployment**
 	- Master -> always on staging
 	- Tag -> production
 	- PR.master 
