@@ -11,7 +11,7 @@ Calvin, Josue
 
 PR | Status | Issue | Status |Assignee | Notes
 ---|---|---|---|---|---|
-|[764](https://github.com/Seneca-CDOT/telescope/pull/764)|Closed|||Ana|Styling is going to change so it's better to have a new PR|
+|[764](https://github.com/Seneca-CDOT/telescope/pull/764)|Closed|||Julia|Styling is going to change so it's better to have a new PR|
 |[727](https://github.com/Seneca-CDOT/telescope/pull/727)|Closed|[294](https://github.com/Seneca-CDOT/telescope/issues/294)|Open|Rafi|Blocked due to other issues, better to close it and have a new PR in the future|
 |[703](https://github.com/Seneca-CDOT/telescope/pull/703)|In progress|[669](https://github.com/Seneca-CDOT/telescope/issues/669)|Open|Calvin||
 |[693](https://github.com/Seneca-CDOT/telescope/pull/693)|In progress|[598](https://github.com/Seneca-CDOT/telescope/issues/598)|Open|Krystyna|Leave open until GraphQL-fetch work is done|
