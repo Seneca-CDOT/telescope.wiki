@@ -1,0 +1,50 @@
+# Winter 2021 - Telescope 2.0
+
+During the Winter 2020 semester, Seneca students developed and shipped [Telescope 1.0](https://blog.humphd.org/telescope-1-0-0-or-dave-is-once-again-asking-for-a-blog/).  Similarly, during this Winter 2021 semester, OSD700 and DPS911 students are working on shipping Telescope [versions 1.5 through 2.0](https://github.com/Seneca-CDOT/telescope/milestones?direction=asc&sort=due_date&state=open).
+
+## Milestones
+
+We will be doing a release roughly every two weeks:
+
+1. [1.5 Release](https://github.com/Seneca-CDOT/telescope/milestone/1) Jan 22, 2021
+1. [1.6 Release](https://github.com/Seneca-CDOT/telescope/milestone/2) Feb 5, 2021
+1. [1.7 Release](https://github.com/Seneca-CDOT/telescope/milestone/3) Feb 19, 2021
+1. [1.8 Release](https://github.com/Seneca-CDOT/telescope/milestone/4) Mar 12, 2021
+1. [1.9 Release](https://github.com/Seneca-CDOT/telescope/milestone/5) Mar 26, 2021
+1. [2.0-alpha Release](https://github.com/Seneca-CDOT/telescope/milestone/6) Apr 9, 2021
+1. [2.0 Release](https://github.com/Seneca-CDOT/telescope/milestone/7) Apr 23, 2021
+
+## People
+
+The 2.0 work will be done by a mix of current and former students, as well as through community contributions.  If you are actively contributing to Telescope, please add your name to the table below.
+
+|Name       |Slack Username | GitHub                             |Blog        |
+|-----------|---------------|------------------------------------|------------|
+| David Humphrey| @humphd     |[humphd](https://github.com/humphd) | https://blog.humphd.org |
+| Royce Ayroso-Ong | @Royce   |[rjayroso](https://github.com/rjayroso) | https://medium.com/@roycedev |
+| Mohammed (Mo) Ahmed | @Mohammed Ahmed | [Metropass](https://github.com/Metropass) | https://medium.com/@moho472 |
+| Nesa Bertanico | @NesaByte |[NesaByte](https://github.com/NesaByte) | https://nesabyte.wordpress.com |
+| Anton Biriukov | @Anton Biriukov | [birtony](https://github.com/birtony) | https://medium.com/@birtony |
+| Abdulbasid Guled | @Abdulbasid Guled | [HyperTHD](https://github.com/HyperTHD) | https://dev.to/hyperthd |
+| Wei Jie Huang | @Wei Huang | [Wei-J-Huang](https://github.com/Wei-J-Huang) | http://weihuangosd.blogspot.com |
+| Stella Jung | @Stella Jung | [StellaJung-Student](https://github.com/StellaJung-Student) | https://sostellajung.blogspot.com | 
+| Mintae Kim | @Mintae Kim   | [sonechca](https://github.com/sonechca) | https://mintaedotblog.wordpress.com |
+| Yuan-Hsi Lee | @Yuan Lee   | [yuanLeeMidori](https://github.com/yuanLeeMidori) | https://dev.to/yuanleemidori |
+| Minh Huy Nguyen | @VietnameZe | [VietnameZe](https://github.com/VietnameZe) | https://x7z.net |
+| Chris Pinkney | @Chris Pinkney | [chrispinkney](https://github.com/chrispinkney) | https://dev.to/chrispinkney |
+| Tony Vu | @Tony Vu | [tonyvugithub](https://github.com/tonyvugithub) | https://medium.com/@tonyknvu |
+| Jie Yang | @Jossie | [jossiey](https://github.com/jossiey) | https://jyangblogs.wordpress.com |
+
+## Alumni
+
+A number of students have contributed significantly to Telescope's 1.0, and are either still actively involved, or contribute sporadically.  These people are a tremendous resource, since they know so much about the existing code (e.g., for questions, reviews, etc):
+
+|Name       |Slack Username | GitHub                             |Blog        | Expertise |
+|-----------|---------------|------------------------------------|------------|-----------|
+| Ana Garcia| @A Garcia     | [agarcia-caicedo](https://github.com/agarcia-caicedo) | https://semortea.wordpress.com | Design, Front-End |
+| Josue Quilon Barrios | @Josue | [manekenpix](https://github.com/manekenpix) | https://whataboutopensource.blogspot.com/ | Deployment, Back-End, Front-End, Tests |
+| Calvin Ho | @c3ho | [c3ho](https://github.com/c3ho) | https://c3ho.blogspot.com/ | Deployment, Back-End, Front-End, Tests |
+| Ray Gervais | @RayGervais | [raygervais](https://github.com/raygervais) | https://raygervais.dev/articles/ | Docker, Front-End |
+| James Inkster | @James Inkster | [grommers00](https://github.com/grommers00) | https://grommers.wordpress.com/ | Login |
+| Cindy Le | @Cindy Le | [cindyledev](https://github.com/cindyledev) | https://cindyledev.wordpress.com/ | Front-End, Testing, CI, Deployment |
+| Matthew Clifford | @smilegodly | [smilegodly](https://github.com/smilegodly) | https://awesomeresponsibility.wordpress.com/ | Back-End |
