@@ -23,7 +23,6 @@ The 2.0 work will be done by a mix of current and former students, as well as th
 | David Humphrey| @humphd     |[humphd](https://github.com/humphd) | https://blog.humphd.org |
 | Royce Ayroso-Ong | @Royce   |[rjayroso](https://github.com/rjayroso) | https://medium.com/@roycedev |
 | Mohammed (Mo) Ahmed | @Mohammed Ahmed | [Metropass](https://github.com/Metropass) | https://medium.com/@moho472 |
-| Nesa Bertanico | @NesaByte |[NesaByte](https://github.com/NesaByte) | https://nesabyte.wordpress.com |
 | Anton Biriukov | @Anton Biriukov | [birtony](https://github.com/birtony) | https://medium.com/@birtony |
 | Abdulbasid Guled | @Abdulbasid Guled | [HyperTHD](https://github.com/HyperTHD) | https://dev.to/hyperthd |
 | Wei Jie Huang | @Wei Huang | [Wei-J-Huang](https://github.com/Wei-J-Huang) | http://weihuangosd.blogspot.com |
