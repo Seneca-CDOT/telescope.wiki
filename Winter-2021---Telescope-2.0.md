@@ -47,3 +47,100 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | James Inkster | @James Inkster | [grommers00](https://github.com/grommers00) | https://grommers.wordpress.com/ | Login |
 | Cindy Le | @Cindy Le | [cindyledev](https://github.com/cindyledev) | https://cindyledev.wordpress.com/ | Front-End, Testing, CI, Deployment |
 | Matthew Clifford | @smilegodly | [smilegodly](https://github.com/smilegodly) | https://awesomeresponsibility.wordpress.com/ | Back-End |
+
+## OSD700/DPS911 Submissions
+### Release 1.5
+|Name       |Blog Post (URL) |
+|-----------|----------------|
+| Royce Ayroso-Ong |  |
+| Mohammed (Mo) Ahmed |  |
+| Anton Biriukov | https://birtony.medium.com/telescope-2-0-thoughts-and-ideas-d75518e8031e |
+| Abdulbasid Guled |  |
+| Wei Jie Huang |  |
+| Stella Jung |  | 
+| Mintae Kim |  |
+| Yuan-Hsi Lee |  |
+| Minh Huy Nguyen |  |
+| Chris Pinkney |  |
+| Tony Vu |  |
+| Jie Yang |  |
+
+### Release 1.6
+|Name       |Blog Post (URL) |
+|-----------|----------------|
+| Royce Ayroso-Ong |  |
+| Mohammed (Mo) Ahmed |  |
+| Anton Biriukov |  |
+| Abdulbasid Guled |  |
+| Wei Jie Huang |  |
+| Stella Jung |  | 
+| Mintae Kim |  |
+| Yuan-Hsi Lee |  |
+| Minh Huy Nguyen |  |
+| Chris Pinkney |  |
+| Tony Vu |  |
+| Jie Yang |  |
+
+### Release 1.7
+|Name       |Blog Post (URL) |
+|-----------|----------------|
+| Royce Ayroso-Ong |  |
+| Mohammed (Mo) Ahmed |  |
+| Anton Biriukov |  |
+| Abdulbasid Guled |  |
+| Wei Jie Huang |  |
+| Stella Jung |  | 
+| Mintae Kim |  |
+| Yuan-Hsi Lee |  |
+| Minh Huy Nguyen |  |
+| Chris Pinkney |  |
+| Tony Vu |  |
+| Jie Yang |  |
+
+### Release 1.8
+|Name       |Blog Post (URL) |
+|-----------|----------------|
+| Royce Ayroso-Ong |  |
+| Mohammed (Mo) Ahmed |  |
+| Anton Biriukov |  |
+| Abdulbasid Guled |  |
+| Wei Jie Huang |  |
+| Stella Jung |  | 
+| Mintae Kim |  |
+| Yuan-Hsi Lee |  |
+| Minh Huy Nguyen |  |
+| Chris Pinkney |  |
+| Tony Vu |  |
+| Jie Yang |  |
+
+### Release 1.9
+|Name       |Blog Post (URL) |
+|-----------|----------------|
+| Royce Ayroso-Ong |  |
+| Mohammed (Mo) Ahmed |  |
+| Anton Biriukov |  |
+| Abdulbasid Guled |  |
+| Wei Jie Huang |  |
+| Stella Jung |  | 
+| Mintae Kim |  |
+| Yuan-Hsi Lee |  |
+| Minh Huy Nguyen |  |
+| Chris Pinkney |  |
+| Tony Vu |  |
+| Jie Yang |  |
+
+### Release 2.0
+|Name       |Blog Post (URL) |
+|-----------|----------------|
+| Royce Ayroso-Ong |  |
+| Mohammed (Mo) Ahmed |  |
+| Anton Biriukov |  |
+| Abdulbasid Guled |  |
+| Wei Jie Huang |  |
+| Stella Jung |  | 
+| Mintae Kim |  |
+| Yuan-Hsi Lee |  |
+| Minh Huy Nguyen |  |
+| Chris Pinkney |  |
+| Tony Vu |  |
+| Jie Yang |  |
