@@ -18,8 +18,8 @@
 * * DynamicBackgroundContainer
 * AuthorResult. Depends on:
 * * DynamicBackgroundContainer
-* AboutFooter. Depends on:
- * LogoIcon
+- AboutFooter. Depends on:
+  - LogoIcon
 * Post. Depends on:
 * * AdminButtons
 * ExistingFeedList. Depends on:
