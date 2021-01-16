@@ -16,6 +16,8 @@
 - [ ] PostSearchInput
 
 ## Components depending on other components: (Components that include both MUI components and other custom components) 
+- [ ] SEO. Depends on: 
+  - Helmet (imported from 'react-helmet'
 - [ ] BannerDynamicItems. Depends on:
   - [ ] DynamicImage
 - [ ] Banner. Depends on:
@@ -65,3 +67,20 @@
   - [ ] SearchBar
   - [ ] SearchResults
   - [ ] BackToTopButton
+### Page Components
+- [ ] PageBase. Depends on:
+  - [ ] Header
+  - [ ] SEO
+- [ ] Main. Depends on:
+  - [ ] Banner
+  - [ ] PageBase
+  - [ ] Posts
+  - [ ] BackToTopButton
+- [ ] MyFeeds. Depends on:
+  - [ ] PageBase
+  - [ ] ExistingFeedList
+  - [ ] HelpPopoverButton
+  - [ ] SnackBar
+- [ ] Search. Depends on:
+  - [ ] PageBase
+  - [ ] SearchBase
