@@ -55,7 +55,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Royce Ayroso-Ong | https://roycedev.medium.com/a-new-year-brings-new-change-e78fe965afde |
 | Mohammed (Mo) Ahmed |  |
 | Anton Biriukov | https://birtony.medium.com/telescope-2-0-thoughts-and-ideas-d75518e8031e |
-| Abdulbasid Guled |  |
+| Abdulbasid Guled | https://dev.to/hyperthd/dps911-looking-into-the-future-4o3j |
 | Wei Jie Huang |  |
 | Stella Jung |  | 
 | Mintae Kim |  |
