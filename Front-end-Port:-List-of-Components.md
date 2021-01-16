@@ -3,20 +3,20 @@ NOTE:
 - [x] _**means the component has been merge**_
 ---
 - [ ] [Spinner](https://github.com/Seneca-CDOT/telescope/issues/1479)
-- [ ] SnackBar (No Issue Page/No PR)
+- [ ] SnackBar (**No Issue Page/No PR**)
 - [ ] [SearchHelp](https://github.com/Seneca-CDOT/telescope/issues/1507)
 - [ ] [AdminButtons](https://github.com/Seneca-CDOT/telescope/issues/1494)
-- [ ] DeleteFeedDialogButton (No Issue Page/No PR)
+- [ ] DeleteFeedDialogButton (**No Issue Page/No PR**)
 - [ ] [LogoIcon](https://github.com/Seneca-CDOT/telescope/issues/1481)
 - [ ] [LoggedIn](https://github.com/Seneca-CDOT/telescope/issues/1456)
 - [ ] [LoggedOut](https://github.com/Seneca-CDOT/telescope/issues/1456)
 - [ ] [Footer](https://github.com/Seneca-CDOT/telescope/issues/1454)
-- [ ] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492) (No PR)
+- [ ] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492) (**No PR**)
 - [ ] [GitHubContributorCard](https://github.com/Seneca-CDOT/telescope/issues/1496)
-- [ ] LoadAutoScroll (No Issue Page/No PR)
+- [ ] LoadAutoScroll (**No Issue Page/No PR**)
 - [ ] [ScrollAction](https://github.com/Seneca-CDOT/telescope/issues/1469)
-- [ ] AuthorSearchInput (No Issue Page/No PR)
-- [ ] PostSearchInput (No Issue Page/No PR)
+- [ ] AuthorSearchInput (**No Issue Page/No PR**)
+- [ ] PostSearchInput (**No Issue Page/No PR**)
 
 ## Components depending on other components: (Components that include both MUI components and other custom components) 
 NOTE:
@@ -32,16 +32,16 @@ NOTE:
 - [ ] [AboutFooter](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
   - [ ] LogoIcon
   - [ ] GitHubContributorCard
-- [ ] BackToTopButton. Depends on:
+- [ ] BackToTopButton. (**No Issue Page/No PR**) Depends on:
   - [ ] ScrollAction
-- [ ] Post. Depends on:
+- [ ] [Post](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
   - [ ] AdminButtons
   - [ ] Spinner
 - [ ] Timeline. Depends on:
   - [ ] Post
   - [ ] Spinner
   - [ ] LoadAutoScroll
-- [ ] Posts. Depends on:
+- [ ] [Posts](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
   - [ ] Timeline
 - [ ] ExistingFeedList. Depends on:
   - [ ] DeleteFeedDialogButton
