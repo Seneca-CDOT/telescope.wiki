@@ -2,12 +2,12 @@
 NOTE:
 - [x] _**means the component has been merge**_
 ---
-- [ ] [Spinner](https://github.com/Seneca-CDOT/telescope/pull/1462)
+- [ ] [Spinner](https://github.com/Seneca-CDOT/telescope/issues/1479)
 - [ ] SnackBar (Needs implementation)
-- [ ] [SearchHelp](https://github.com/Seneca-CDOT/telescope/pull/1510)
+- [ ] [SearchHelp](https://github.com/Seneca-CDOT/telescope/issues/1507)
 - [ ] AdminButtons (Needs implementation)
 - [ ] DeleteFeedDialogButton
-- [ ] [LogoIcon](https://github.com/Seneca-CDOT/telescope/pull/1513)
+- [ ] [LogoIcon](https://github.com/Seneca-CDOT/telescope/issues/1481)
 - [ ] [LoggedIn](https://github.com/Seneca-CDOT/telescope/issues/1456)
 - [ ] [LoggedOut](https://github.com/Seneca-CDOT/telescope/issues/1456)
 - [ ] Footer
