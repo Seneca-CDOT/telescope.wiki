@@ -1,6 +1,6 @@
 ## Hooks
 NOTE:
-- [x] _**means the component has been merge**_
+- [x] _**means the hook has been merged**_
 ---
 - [ ] useFaviconBadge 
 - [ ] useSiteMetadata 
@@ -9,7 +9,7 @@ NOTE:
 
 ## Stand alone components: (components that only include MUI components)
 NOTE:
-- [x] _**means the component has been merge**_
+- [x] _**means the component has been merged**_
 ---
 - [ ] [Spinner](https://github.com/Seneca-CDOT/telescope/issues/1479)
 - [ ] SnackBar (**No Issue Page/No PR**)
@@ -29,7 +29,7 @@ NOTE:
 
 ## Components depending on other components: (Components that include both MUI components and other custom components) 
 NOTE:
-- [x] _**means the component has been merge**_
+- [x] _**means the component has been merged**_
 ---
 - [ ] [SEO](https://github.com/Seneca-CDOT/telescope/issues/1508). Depends on: 
   - Helmet (imported from 'react-helmet'
