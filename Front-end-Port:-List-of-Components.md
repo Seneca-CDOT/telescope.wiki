@@ -72,7 +72,7 @@ NOTE:
 - [ ] SearchInput. (**No Issue Page/No PR**) Depends on:
   - [ ] AuthorSearchInput
   - [ ] PostSearchInput
-- [ ] [SearchBar](https://github.com/Seneca-CDOT/telescope/issues/1470). Depends on:
+- [ ] [SearchBar](https://github.com/Seneca-CDOT/telescope/issues/1470) (**Contributor dropped issue, waiting for takeover**). Depends on:
   - [ ] SearhInput
   - [ ] SearchHelp
 - [ ] SearchResults. (**No Issue Page/No PR**) Depends on:
