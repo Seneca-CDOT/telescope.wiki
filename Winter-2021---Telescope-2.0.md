@@ -59,7 +59,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Wei Jie Huang |  |
 | Stella Jung |  | 
 | Mintae Kim |  |
-| Yuan-Hsi Lee |  |
+| Yuan-Hsi Lee | https://dev.to/yuanleemidori/project-management-1gp4 |
 | Minh Huy Nguyen |  |
 | Chris Pinkney | https://dev.to/chrispinkney/new-horizons-with-open-source-development-30k5 |
 | Tony Vu |  |
