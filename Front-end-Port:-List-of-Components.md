@@ -29,7 +29,7 @@ NOTE:
 - [ ] Banner. Depends on:
   - [ ] BannerDynamicItems
   - [ ] ScrollAction
-- [ ] AboutFooter. Depends on:
+- [ ] [AboutFooter](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
   - [ ] LogoIcon
   - [ ] GitHubContributorCard
 - [ ] BackToTopButton. Depends on:
@@ -47,7 +47,7 @@ NOTE:
   - [ ] DeleteFeedDialogButton
 - [ ] HelpPopoverButton. Depends on:
   - PopupState (imported from ‘material-ui-popup-state’)
-- [ ] Login. Depends on:
+- [ ] [Login](https://github.com/Seneca-CDOT/telescope/issues/1456). Depends on:
   - [ ] LoggedIn
   - [ ] LoggedOut
 - [ ] DesktopHeader. Depends on:
