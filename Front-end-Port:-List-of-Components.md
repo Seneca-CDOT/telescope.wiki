@@ -37,15 +37,15 @@ NOTE:
 - [ ] [Post](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
   - [ ] AdminButtons
   - [ ] Spinner
-- [ ] Timeline. Depends on:
+- [ ] Timeline. (**No Issue Page/No PR**) Depends on:
   - [ ] Post
   - [ ] Spinner
   - [ ] LoadAutoScroll
 - [ ] [Posts](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
   - [ ] Timeline
-- [ ] ExistingFeedList. Depends on:
+- [ ] ExistingFeedList. (**No Issue Page/No PR**) Depends on:
   - [ ] DeleteFeedDialogButton
-- [ ] HelpPopoverButton. Depends on:
+- [ ] HelpPopoverButton. (**No Issue Page/No PR**) Depends on:
   - PopupState (imported from ‘material-ui-popup-state’)
 - [ ] [Login](https://github.com/Seneca-CDOT/telescope/issues/1456). Depends on:
   - [ ] LoggedIn
