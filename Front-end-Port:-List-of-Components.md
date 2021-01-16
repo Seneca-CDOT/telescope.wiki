@@ -1,6 +1,6 @@
 ## Stand alone components: (components that only include MUI components)
 NOTE:
-- [x] _**means the component has been merge**_
+- [x] _**means the component has been merged**_
 ---
 - [ ] [Spinner](https://github.com/Seneca-CDOT/telescope/issues/1479)
 - [ ] SnackBar (Needs implementation)
@@ -20,7 +20,7 @@ NOTE:
 
 ## Components depending on other components: (Components that include both MUI components and other custom components) 
 NOTE:
-- [x] _**means the component has been merge**_
+- [x] _**means the component has been merged**_
 ---
 - [ ] SEO. Depends on: 
   - Helmet (imported from 'react-helmet'
