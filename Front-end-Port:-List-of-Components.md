@@ -1,5 +1,7 @@
 ## Stand alone components: (components that only include MUI components)
-- [x] _**means the component has been merge**_)
+NOTE:
+- [x] _**means the component has been merge**
+
 - [ ] Spinner
 - [ ] SnackBar
 - [ ] SearchHelp
@@ -17,6 +19,9 @@
 - [ ] PostSearchInput
 
 ## Components depending on other components: (Components that include both MUI components and other custom components) 
+NOTE:
+- [x] _**means the component has been merge**
+
 - [ ] SEO. Depends on: 
   - Helmet (imported from 'react-helmet'
 - [ ] BannerDynamicItems. Depends on:
