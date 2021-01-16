@@ -1,4 +1,5 @@
 ## Stand alone components: (components that only include MUI components)
+(NOTE:_**[x] means the component has been merge**_)
 - [ ] Spinner
 - [ ] SnackBar
 - [ ] SearchHelp
