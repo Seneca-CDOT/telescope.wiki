@@ -1,3 +1,12 @@
+## Hooks
+NOTE:
+- [x] _**means the component has been merge**_
+---
+- [ ] useFaviconBadge 
+- [ ] useSiteMetadata 
+- [ ] useTelescopeContributor
+- [ ] useVisibility
+
 ## Stand alone components: (components that only include MUI components)
 NOTE:
 - [x] _**means the component has been merge**_
