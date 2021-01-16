@@ -38,7 +38,7 @@
 - [ ] ExistingFeedList. Depends on:
   - [ ] DeleteFeedDialogButton
 - [ ] HelpPopoverButton. Depends on:
-  - PopupState (imported from ‘material-ui-popup-state’
+  - PopupState (imported from ‘material-ui-popup-state’)
 - [ ] Login. Depends on:
   - [ ] LoggedIn
   - [ ] LoggedOut
