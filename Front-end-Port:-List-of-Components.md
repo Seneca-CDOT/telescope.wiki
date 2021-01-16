@@ -17,55 +17,51 @@
 
 ## Components depending on other components: (Components that include both MUI components and other custom components) 
 - [ ] BannerDynamicItems. Depends on:
-  1. [ ] DynamicImage
+  - [ ] DynamicImage
 - [ ] Banner. Depends on:
-  - BannerDynamicItems
-  - ScrollAction
+  - [ ] BannerDynamicItems
+  - [ ] ScrollAction
 - [ ] AboutFooter. Depends on:
-  - LogoIcon
-  - GitHubContributorCard
+  - [ ] LogoIcon
+  - [ ] GitHubContributorCard
 - [ ] BackToTopButton. Depends on:
-  - ScrollAction
+  - [ ] ScrollAction
 - [ ] Post. Depends on:
-  - AdminButtons
-  - Spinner
+  - [ ] AdminButtons
+  - [ ] Spinner
 - [ ] Timeline. Depends on:
-  - Post
-  - Spinner
-  - LoadAutoScroll
+  - [ ] Post
+  - [ ] Spinner
+  - [ ] LoadAutoScroll
 - [ ] Posts. Depends on:
-  - Timeline
+  - [ ] Timeline
 - [ ] ExistingFeedList. Depends on:
-  - DeleteFeedDialogButton
+  - [ ] DeleteFeedDialogButton
 - [ ] HelpPopoverButton. Depends on:
   - PopupState (imported from ‘material-ui-popup-state’
 - [ ] Login. Depends on:
-  - LoggedIn
-  - LoggedOut
+  - [ ] LoggedIn
+  - [ ] LoggedOut
 - [ ] DesktopHeader. Depends on:
-  - LogoIcon
-  - Login
+  - [ ] LogoIcon
+  - [ ] Login
 - [ ] MobileHeader. Depends on:
-  - LogoIcon
-  - Login
-  - Footer
+  - [ ] LogoIcon
+  - [ ] Login
+  - [ ] Footer
 - [ ] Header. Depends on:
-  - MobileHeader
-  - DesktopHeader
+  - [ ] MobileHeader
+  - [ ] DesktopHeader
 - [ ] SearchInput. Depends on:
-  - AuthorSearchInput
-  - PostSearchInput
+  - [ ] AuthorSearchInput
+  - [ ] PostSearchInput
 - [ ] SearchBar. Depends on:
-  - SearhInput
-  - SearchHelp
+  - [ ] SearhInput
+  - [ ] SearchHelp
 - [ ] SearchResults. Depends on:
-  - Timeline
-  - Spinner
+  - [ ] Timeline
+  - [ ] Spinner
 - [ ] SearchPage. Depends on:
-  - SearchBar
-  - SearchResults
-  - BackToTopButton
-* Timeline. Depends on:
-* * Post
-* * Spinner
-* * LoadMoreButton
+  - [ ] SearchBar
+  - [ ] SearchResults
+  - [ ] BackToTopButton
