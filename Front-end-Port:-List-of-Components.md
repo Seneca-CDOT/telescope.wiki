@@ -1,7 +1,7 @@
 ## Stand alone components: (components that only include MUI components)
 NOTE:
 - [x] _**means the component has been merge**
-
+---
 - [ ] [Spinner](https://github.com/Seneca-CDOT/telescope/pull/1462)
 - [ ] SnackBar
 - [ ] SearchHelp
@@ -21,7 +21,7 @@ NOTE:
 ## Components depending on other components: (Components that include both MUI components and other custom components) 
 NOTE:
 - [x] _**means the component has been merge**
-
+---
 - [ ] SEO. Depends on: 
   - Helmet (imported from 'react-helmet'
 - [ ] BannerDynamicItems. Depends on:
