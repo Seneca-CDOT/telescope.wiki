@@ -8,8 +8,8 @@ NOTE:
 - [ ] AdminButtons (Needs implementation)
 - [ ] DeleteFeedDialogButton
 - [ ] [LogoIcon](https://github.com/Seneca-CDOT/telescope/pull/1513)
-- [ ] LoggedIn
-- [ ] LoggedOut
+- [ ] [LoggedIn](https://github.com/Seneca-CDOT/telescope/issues/1456)
+- [ ] [LoggedOut](https://github.com/Seneca-CDOT/telescope/issues/1456)
 - [ ] Footer
 - [ ] DynamicImage
 - [ ] GitHubContributorCard
