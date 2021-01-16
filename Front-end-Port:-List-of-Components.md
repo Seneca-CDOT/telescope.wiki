@@ -16,7 +16,7 @@
 - [ ] PostSearchInput
 
 ## Components depending on other components: (Components that include both MUI components and other custom components) 
-- [ ] BannerDynamicItems. Depends on:
+- [ ] @@ BannerDynamicItems @@ . Depends on:
   - [ ] DynamicImage
 - [ ] Banner. Depends on:
   - BannerDynamicItems
