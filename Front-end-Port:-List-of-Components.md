@@ -1,32 +1,32 @@
 ## Stand alone components: (components that only include MUI components)
 NOTE:
-- [x] _**means the component has been merged**_
+- [x] _**means the component has been merge**_
 ---
 - [ ] [Spinner](https://github.com/Seneca-CDOT/telescope/issues/1479)
-- [ ] SnackBar (Needs implementation)
+- [ ] SnackBar (No Issue Page/No PR)
 - [ ] [SearchHelp](https://github.com/Seneca-CDOT/telescope/issues/1507)
-- [ ] AdminButtons (Needs implementation)
-- [ ] DeleteFeedDialogButton (Needs implementation)
+- [ ] [AdminButtons](https://github.com/Seneca-CDOT/telescope/issues/1494)
+- [ ] DeleteFeedDialogButton (No Issue Page/No PR)
 - [ ] [LogoIcon](https://github.com/Seneca-CDOT/telescope/issues/1481)
 - [ ] [LoggedIn](https://github.com/Seneca-CDOT/telescope/issues/1456)
 - [ ] [LoggedOut](https://github.com/Seneca-CDOT/telescope/issues/1456)
 - [ ] [Footer](https://github.com/Seneca-CDOT/telescope/issues/1454)
-- [ ] DynamicImage (Needs implementation)
+- [ ] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492) (No PR)
 - [ ] [GitHubContributorCard](https://github.com/Seneca-CDOT/telescope/issues/1496)
-- [ ] LoadAutoScroll (Needs implementation)
+- [ ] LoadAutoScroll (No Issue Page/No PR)
 - [ ] [ScrollAction](https://github.com/Seneca-CDOT/telescope/issues/1469)
-- [ ] AuthorSearchInput (Needs implementation)
-- [ ] PostSearchInput (Needs implementation)
+- [ ] AuthorSearchInput (No Issue Page/No PR)
+- [ ] PostSearchInput (No Issue Page/No PR)
 
 ## Components depending on other components: (Components that include both MUI components and other custom components) 
 NOTE:
-- [x] _**means the component has been merged**_
+- [x] _**means the component has been merge**_
 ---
-- [ ] SEO. Depends on: 
+- [ ] [SEO](https://github.com/Seneca-CDOT/telescope/issues/1508). Depends on: 
   - Helmet (imported from 'react-helmet'
-- [ ] BannerDynamicItems. Depends on:
+- [ ] [BannerDynamicItems](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
   - [ ] DynamicImage
-- [ ] Banner. Depends on:
+- [ ] [Banner](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
   - [ ] BannerDynamicItems
   - [ ] ScrollAction
 - [ ] [AboutFooter](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
@@ -50,43 +50,43 @@ NOTE:
 - [ ] [Login](https://github.com/Seneca-CDOT/telescope/issues/1456). Depends on:
   - [ ] LoggedIn
   - [ ] LoggedOut
-- [ ] DesktopHeader. Depends on:
+- [ ] [DesktopHeader](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
   - [ ] LogoIcon
   - [ ] Login
-- [ ] MobileHeader. Depends on:
+- [ ] [MobileHeader](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
   - [ ] LogoIcon
   - [ ] Login
   - [ ] Footer
-- [ ] Header. Depends on:
+- [ ] [Header](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
   - [ ] MobileHeader
   - [ ] DesktopHeader
 - [ ] SearchInput. Depends on:
   - [ ] AuthorSearchInput
   - [ ] PostSearchInput
-- [ ] SearchBar. Depends on:
+- [ ] [SearchBar](https://github.com/Seneca-CDOT/telescope/issues/1470). Depends on:
   - [ ] SearhInput
   - [ ] SearchHelp
 - [ ] SearchResults. Depends on:
   - [ ] Timeline
   - [ ] Spinner
-- [ ] SearchPage. Depends on:
+- [ ] [SearchPage](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
   - [ ] SearchBar
   - [ ] SearchResults
   - [ ] BackToTopButton
 ### Page Components
-- [ ] PageBase. Depends on:
+- [ ] [PageBase](https://github.com/Seneca-CDOT/telescope/issues/1493) (**No PR**). Depends on:
   - [ ] Header
   - [ ] SEO
-- [ ] Main. Depends on:
+- [ ] [Main](https://github.com/Seneca-CDOT/telescope/issues/1358). Depends on:
   - [ ] Banner
   - [ ] PageBase
   - [ ] Posts
   - [ ] BackToTopButton
-- [ ] MyFeeds. Depends on:
+- [ ] [MyFeeds](https://github.com/Seneca-CDOT/telescope/issues/1491). Depends on:
   - [ ] PageBase
   - [ ] ExistingFeedList
   - [ ] HelpPopoverButton
   - [ ] SnackBar
-- [ ] Search. Depends on:
+- [ ] [Search](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
   - [ ] PageBase
   - [ ] SearchBase
