@@ -11,12 +11,12 @@ NOTE:
 - [ ] [LoggedIn](https://github.com/Seneca-CDOT/telescope/issues/1456)
 - [ ] [LoggedOut](https://github.com/Seneca-CDOT/telescope/issues/1456)
 - [ ] [Footer](https://github.com/Seneca-CDOT/telescope/issues/1454)
-- [ ] DynamicImage
-- [ ] GitHubContributorCard
-- [ ] LoadAutoScroll
-- [ ] ScrollAction
-- [ ] AuthorSearchInput
-- [ ] PostSearchInput
+- [ ] DynamicImage (Needs implementation)
+- [ ] [GitHubContributorCard](https://github.com/Seneca-CDOT/telescope/issues/1496)
+- [ ] LoadAutoScroll (Needs implementation)
+- [ ] [ScrollAction](https://github.com/Seneca-CDOT/telescope/issues/1469)
+- [ ] AuthorSearchInput (Needs implementation)
+- [ ] PostSearchInput (Needs implementation)
 
 ## Components depending on other components: (Components that include both MUI components and other custom components) 
 NOTE:
