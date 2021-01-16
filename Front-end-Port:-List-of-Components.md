@@ -6,11 +6,11 @@ NOTE:
 - [ ] SnackBar (Needs implementation)
 - [ ] [SearchHelp](https://github.com/Seneca-CDOT/telescope/issues/1507)
 - [ ] AdminButtons (Needs implementation)
-- [ ] DeleteFeedDialogButton
+- [ ] DeleteFeedDialogButton (Needs implementation)
 - [ ] [LogoIcon](https://github.com/Seneca-CDOT/telescope/issues/1481)
 - [ ] [LoggedIn](https://github.com/Seneca-CDOT/telescope/issues/1456)
 - [ ] [LoggedOut](https://github.com/Seneca-CDOT/telescope/issues/1456)
-- [ ] Footer
+- [ ] [Footer](https://github.com/Seneca-CDOT/telescope/issues/1454)
 - [ ] DynamicImage
 - [ ] GitHubContributorCard
 - [ ] LoadAutoScroll
