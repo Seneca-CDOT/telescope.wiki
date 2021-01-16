@@ -60,13 +60,13 @@ NOTE:
 - [ ] [Header](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
   - [ ] MobileHeader
   - [ ] DesktopHeader
-- [ ] SearchInput. Depends on:
+- [ ] SearchInput. (**No Issue Page/No PR**) Depends on:
   - [ ] AuthorSearchInput
   - [ ] PostSearchInput
 - [ ] [SearchBar](https://github.com/Seneca-CDOT/telescope/issues/1470). Depends on:
   - [ ] SearhInput
   - [ ] SearchHelp
-- [ ] SearchResults. Depends on:
+- [ ] SearchResults. (**No Issue Page/No PR**) Depends on:
   - [ ] Timeline
   - [ ] Spinner
 - [ ] [SearchPage](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
