@@ -2,7 +2,8 @@
 NOTE:
 - [x] _**means the hook has been merged**_
 ---
-- [ ] useFaviconBadge 
+- [ ] useFaviconBadge. Depends on:
+  - [ ] useVisibility
 - [ ] useSiteMetadata 
 - [ ] useTelescopeContributor
 - [ ] useVisibility
