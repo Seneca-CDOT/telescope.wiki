@@ -4,7 +4,7 @@ NOTE:
 ---
 - [ ] [Spinner](https://github.com/Seneca-CDOT/telescope/pull/1462)
 - [ ] SnackBar (_Unused? See_ [#1316](https://github.com/Seneca-CDOT/telescope/issues/1316))
-- [ ] SearchHelp
+- [ ] [SearchHelp](https://github.com/Seneca-CDOT/telescope/pull/1510)
 - [ ] AdminButtons
 - [ ] DeleteFeedDialogButton
 - [ ] [LogoIcon](https://github.com/Seneca-CDOT/telescope/pull/1513)
