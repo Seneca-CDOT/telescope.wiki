@@ -32,7 +32,7 @@ NOTE:
 - [ ] [AboutFooter](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
   - [ ] LogoIcon
   - [ ] GitHubContributorCard
-- [ ] BackToTopButton. (**No Issue Page/No PR**) Depends on:
+- [ ] [BackToTopButton](https://github.com/Seneca-CDOT/telescope/issues/1480) Depends on:
   - [ ] ScrollAction
 - [ ] [Post](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
   - [ ] AdminButtons
