@@ -3,7 +3,7 @@ NOTE:
 - [x] _**means the component has been merge**_
 ---
 - [ ] [Spinner](https://github.com/Seneca-CDOT/telescope/pull/1462)
-- [ ] SnackBar
+- [ ] SnackBar (_Unused? See_ [#1316](https://github.com/Seneca-CDOT/telescope/issues/1316))
 - [ ] SearchHelp
 - [ ] AdminButtons
 - [ ] DeleteFeedDialogButton
