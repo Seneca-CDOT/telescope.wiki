@@ -57,7 +57,7 @@ NOTE:
   - [ ] DeleteFeedDialogButton
 - [ ] HelpPopoverButton. (**No Issue Page/No PR**) Depends on:
   - PopupState (imported from ‘material-ui-popup-state’)
-- [ ] [Login](https://github.com/Seneca-CDOT/telescope/issues/1456). Depends on:
+- [ ] [Login](https://github.com/Seneca-CDOT/telescope/issues/1456)(**Contributor dropped issue, waiting for takeover**). Depends on:
   - [ ] LoggedIn
   - [ ] LoggedOut
 - [ ] [DesktopHeader](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
