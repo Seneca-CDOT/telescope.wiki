@@ -13,20 +13,20 @@ NOTE:
 - [x] _**means the component has been merged**_
 ---
 - [ ] [Spinner](https://github.com/Seneca-CDOT/telescope/issues/1479)
-- [ ] SnackBar (**No Issue Page/No PR**)
+- [ ] [SnackBar](https://github.com/Seneca-CDOT/telescope/issues/1538) 
 - [ ] [SearchHelp](https://github.com/Seneca-CDOT/telescope/issues/1507)
 - [ ] [AdminButtons](https://github.com/Seneca-CDOT/telescope/issues/1494)
-- [ ] DeleteFeedDialogButton (**No Issue Page/No PR**)
+- [ ] [DeleteFeedDialogButton](https://github.com/Seneca-CDOT/telescope/issues/1539) 
 - [ ] [LogoIcon](https://github.com/Seneca-CDOT/telescope/issues/1481)
 - [ ] [LoggedIn](https://github.com/Seneca-CDOT/telescope/issues/1456)
 - [ ] [LoggedOut](https://github.com/Seneca-CDOT/telescope/issues/1456)
 - [ ] [Footer](https://github.com/Seneca-CDOT/telescope/issues/1454)
-- [ ] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492) (**No PR**)
+- [ ] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492) 
 - [ ] [GitHubContributorCard](https://github.com/Seneca-CDOT/telescope/issues/1496)
 - [ ] LoadAutoScroll (**No Issue Page/No PR**)
 - [ ] [ScrollAction](https://github.com/Seneca-CDOT/telescope/issues/1469)
-- [ ] AuthorSearchInput (**No Issue Page/No PR**)
-- [ ] PostSearchInput (**No Issue Page/No PR**)
+- [ ] [AuthorSearchInput](https://github.com/Seneca-CDOT/telescope/issues/1541) 
+- [ ] [PostSearchInput](https://github.com/Seneca-CDOT/telescope/issues/1542)
 
 ## Components depending on other components: (Components that include both MUI components and other custom components) 
 NOTE:
@@ -47,13 +47,13 @@ NOTE:
 - [ ] [Post](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
   - [ ] AdminButtons
   - [ ] Spinner
-- [ ] Timeline. (**No Issue Page/No PR**) Depends on:
+- [ ] [Timeline](https://github.com/Seneca-CDOT/telescope/issues/1543) Depends on:
   - [ ] Post
   - [ ] Spinner
   - [ ] LoadAutoScroll
 - [ ] [Posts](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
   - [ ] Timeline
-- [ ] ExistingFeedList. (**No Issue Page/No PR**) Depends on:
+- [ ] [ExistingFeedList](https://github.com/Seneca-CDOT/telescope/issues/1544) Depends on:
   - [ ] DeleteFeedDialogButton
 - [ ] HelpPopoverButton. (**No Issue Page/No PR**) Depends on:
   - PopupState (imported from ‘material-ui-popup-state’)
@@ -70,13 +70,13 @@ NOTE:
 - [ ] [Header](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
   - [ ] MobileHeader
   - [ ] DesktopHeader
-- [ ] SearchInput. (**No Issue Page/No PR**) Depends on:
+- [ ] [SearchInput](https://github.com/Seneca-CDOT/telescope/issues/1545) Depends on:
   - [ ] AuthorSearchInput
   - [ ] PostSearchInput
 - [ ] [SearchBar](https://github.com/Seneca-CDOT/telescope/issues/1470) (**Contributor dropped issue, waiting for takeover**). Depends on:
   - [ ] SearhInput
   - [ ] SearchHelp
-- [ ] SearchResults. (**No Issue Page/No PR**) Depends on:
+- [ ] [SearchResults](https://github.com/Seneca-CDOT/telescope/issues/1546) Depends on:
   - [ ] Timeline
   - [ ] Spinner
 - [ ] [SearchPage](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
@@ -84,7 +84,7 @@ NOTE:
   - [ ] SearchResults
   - [ ] BackToTopButton
 ### Page Components
-- [ ] [PageBase](https://github.com/Seneca-CDOT/telescope/issues/1493) (**No PR**). Depends on:
+- [ ] [PageBase](https://github.com/Seneca-CDOT/telescope/issues/1493). Depends on:
   - [ ] Header
   - [ ] SEO
 - [ ] [Main](https://github.com/Seneca-CDOT/telescope/issues/1358). Depends on:
