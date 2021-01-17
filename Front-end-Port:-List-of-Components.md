@@ -55,7 +55,7 @@ NOTE:
   - [ ] Timeline
 - [ ] [ExistingFeedList](https://github.com/Seneca-CDOT/telescope/issues/1544) Depends on:
   - [ ] DeleteFeedDialogButton
-- [ ] HelpPopoverButton. (**No Issue Page/No PR**) Depends on:
+- [ ] [HelpPopoverButton](https://github.com/Seneca-CDOT/telescope/issues/1547) Depends on:
   - PopupState (imported from ‘material-ui-popup-state’)
 - [ ] [Login](https://github.com/Seneca-CDOT/telescope/issues/1456)(**Contributor dropped issue, waiting for takeover**). Depends on:
   - [ ] LoggedIn
