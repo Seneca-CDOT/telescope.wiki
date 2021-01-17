@@ -33,6 +33,7 @@ The 2.0 work will be done by a mix of current and former students, as well as th
 | Chris Pinkney | @Chris Pinkney | [chrispinkney](https://github.com/chrispinkney) | https://dev.to/chrispinkney |
 | Tony Vu | @Tony Vu | [tonyvugithub](https://github.com/tonyvugithub) | https://medium.com/@tonyknvu |
 | Jie Yang | @Jossie | [jossiey](https://github.com/jossiey) | https://jyangblogs.wordpress.com |
+| Pedro Fonseca | @Pedro Fonseca | [PedroFonsecaDEV](https://github.com/PedroFonsecaDEV) | https://medium.com/@pedrofonsecadev |
 
 ## Alumni
 
