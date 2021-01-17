@@ -23,7 +23,7 @@ NOTE:
 - [ ] [Footer](https://github.com/Seneca-CDOT/telescope/issues/1454)
 - [ ] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492) 
 - [ ] [GitHubContributorCard](https://github.com/Seneca-CDOT/telescope/issues/1496)
-- [ ] LoadAutoScroll (**No Issue Page/No PR**)
+- [ ] [LoadAutoScroll](https://github.com/Seneca-CDOT/telescope/issues/1540)
 - [ ] [ScrollAction](https://github.com/Seneca-CDOT/telescope/issues/1469)
 - [ ] [AuthorSearchInput](https://github.com/Seneca-CDOT/telescope/issues/1541) 
 - [ ] [PostSearchInput](https://github.com/Seneca-CDOT/telescope/issues/1542)
