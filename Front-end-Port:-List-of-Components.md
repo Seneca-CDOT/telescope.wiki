@@ -22,7 +22,7 @@ NOTE:
 - [ ] [LoggedOut](https://github.com/Seneca-CDOT/telescope/issues/1456)
 - [ ] [Footer](https://github.com/Seneca-CDOT/telescope/issues/1454)
 - [ ] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492) 
-- [ ] [GitHubContributorCard](https://github.com/Seneca-CDOT/telescope/issues/1496)
+- [ ] [GitHubContributorCard](https://github.com/Seneca-CDOT/telescope/issues/1496)(**Contributor dropped issue, waiting for takeover**)
 - [ ] [LoadAutoScroll](https://github.com/Seneca-CDOT/telescope/issues/1540)
 - [ ] [ScrollAction](https://github.com/Seneca-CDOT/telescope/issues/1469)
 - [ ] [AuthorSearchInput](https://github.com/Seneca-CDOT/telescope/issues/1541) 
@@ -42,7 +42,7 @@ NOTE:
 - [ ] [AboutFooter](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
   - [ ] LogoIcon
   - [ ] GitHubContributorCard
-- [ ] [BackToTopButton](https://github.com/Seneca-CDOT/telescope/issues/1480) Depends on:
+- [ ] [BackToTopButton](https://github.com/Seneca-CDOT/telescope/issues/1480)(**Contributor dropped issue, waiting for takeover**) Depends on:
   - [ ] ScrollAction
 - [ ] [Post](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
   - [ ] AdminButtons
