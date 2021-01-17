@@ -24,7 +24,7 @@ NOTE:
 - [ ] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492) 
 - [ ] [GitHubContributorCard](https://github.com/Seneca-CDOT/telescope/issues/1496)(**Contributor dropped issue, waiting for takeover**)
 - [ ] [LoadAutoScroll](https://github.com/Seneca-CDOT/telescope/issues/1540)
-- [ ] [ScrollAction](https://github.com/Seneca-CDOT/telescope/issues/1469)
+- [ ] [ScrollAction](https://github.com/Seneca-CDOT/telescope/issues/1469)(**Contributor dropped issue, waiting for takeover**)
 - [ ] [AuthorSearchInput](https://github.com/Seneca-CDOT/telescope/issues/1541) 
 - [ ] [PostSearchInput](https://github.com/Seneca-CDOT/telescope/issues/1542)
 
