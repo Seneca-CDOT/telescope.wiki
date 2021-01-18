@@ -13,7 +13,7 @@ NOTE:
 - [x] _**means the component has been merged**_
 ---
 - [ ] [Spinner](https://github.com/Seneca-CDOT/telescope/issues/1479)
-- [ ] [SnackBar](https://github.com/Seneca-CDOT/telescope/issues/1538) 
+- [x] [SnackBar](https://github.com/Seneca-CDOT/telescope/issues/1538) 
 - [ ] [SearchHelp](https://github.com/Seneca-CDOT/telescope/issues/1507)
 - [ ] [AdminButtons](https://github.com/Seneca-CDOT/telescope/issues/1494)
 - [ ] [DeleteFeedDialogButton](https://github.com/Seneca-CDOT/telescope/issues/1539) 
