@@ -17,7 +17,7 @@ NOTE:
 - [ ] [SearchHelp](https://github.com/Seneca-CDOT/telescope/issues/1507)
 - [ ] [AdminButtons](https://github.com/Seneca-CDOT/telescope/issues/1494)
 - [ ] [DeleteFeedDialogButton](https://github.com/Seneca-CDOT/telescope/issues/1539) 
-- [ ] [LogoIcon](https://github.com/Seneca-CDOT/telescope/issues/1481)
+- [x] [LogoIcon](https://github.com/Seneca-CDOT/telescope/issues/1481)
 - [ ] [LoggedIn](https://github.com/Seneca-CDOT/telescope/issues/1456)(**Contributor dropped issue, waiting for takeover**)
 - [ ] [LoggedOut](https://github.com/Seneca-CDOT/telescope/issues/1456)(**Contributor dropped issue, waiting for takeover**)
 - [ ] [Footer](https://github.com/Seneca-CDOT/telescope/issues/1454)
