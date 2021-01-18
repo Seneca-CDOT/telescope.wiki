@@ -26,7 +26,6 @@ The 2.0 work will be done by a mix of current and former students, as well as th
 | Anton Biriukov | @Anton Biriukov | [birtony](https://github.com/birtony) | https://medium.com/@birtony |
 | Abdulbasid Guled | @Abdulbasid Guled | [HyperTHD](https://github.com/HyperTHD) | https://dev.to/hyperthd |
 | Ilya Zhuravlev | @Ilya Zhuravlev | [izhuravlev](https://github.com/izhuravlev) | https://medium.com/@ilya.zhurik |
-| Stella Jung | @Stella Jung | [StellaJung-Student](https://github.com/StellaJung-Student) | https://sostellajung.blogspot.com | 
 | Mintae Kim | @Mintae Kim   | [sonechca](https://github.com/sonechca) | https://mintaedotblog.wordpress.com |
 | Yuan-Hsi Lee | @Yuan Lee   | [yuanLeeMidori](https://github.com/yuanLeeMidori) | https://dev.to/yuanleemidori |
 | Minh Huy Nguyen | @VietnameZe | [VietnameZe](https://github.com/VietnameZe) | https://x7z.net |
