@@ -61,7 +61,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Stella Jung |  | 
 | Mintae Kim |  |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/project-management-1gp4 |
-| Minh Huy Nguyen |  |
+| Minh Huy Nguyen | https://x7z.net/osd700-1 |
 | Chris Pinkney | https://dev.to/chrispinkney/new-horizons-with-open-source-development-30k5 |
 | Tony Vu |  |
 | Jie Yang | https://jyangblogs.wordpress.com/2021/01/17/some-thoughts-on-osd700/ |
