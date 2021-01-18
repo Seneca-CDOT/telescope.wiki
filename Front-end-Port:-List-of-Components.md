@@ -21,7 +21,6 @@ NOTE:
 - [ ] [LoggedIn](https://github.com/Seneca-CDOT/telescope/issues/1456)
 - [ ] [LoggedOut](https://github.com/Seneca-CDOT/telescope/issues/1456)
 - [ ] [Footer](https://github.com/Seneca-CDOT/telescope/issues/1454)
-- [ ] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492) 
 - [ ] [GitHubContributorCard](https://github.com/Seneca-CDOT/telescope/issues/1496)(**Contributor dropped issue, waiting for takeover**)
 - [ ] [LoadAutoScroll](https://github.com/Seneca-CDOT/telescope/issues/1540)
 - [ ] [ScrollAction](https://github.com/Seneca-CDOT/telescope/issues/1469)(**Contributor dropped issue, waiting for takeover**)
@@ -32,6 +31,8 @@ NOTE:
 NOTE:
 - [x] _**means the component has been merged**_
 ---
+- [ ] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492). Depends on:
+  - Image (imported from 'gatsby-image')
 - [ ] [SEO](https://github.com/Seneca-CDOT/telescope/issues/1508). Depends on: 
   - Helmet (imported from 'react-helmet'
 - [ ] [BannerDynamicItems](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
