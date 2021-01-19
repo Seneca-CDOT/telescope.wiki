@@ -39,12 +39,12 @@ NOTE:
   - [ ] DynamicImage
 - [ ] [Banner](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
   - [ ] BannerDynamicItems
-  - [ ] ScrollAction
+  - [x] ScrollAction
 - [ ] [AboutFooter](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
-  - [ ] LogoIcon
+  - [x] LogoIcon
   - [ ] GitHubContributorCard
 - [ ] [BackToTopButton](https://github.com/Seneca-CDOT/telescope/issues/1480)(**Contributor dropped issue, waiting for takeover**) Depends on:
-  - [ ] ScrollAction
+  - [x] ScrollAction
 - [ ] [Post](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
   - [ ] AdminButtons
   - [ ] Spinner
@@ -62,12 +62,12 @@ NOTE:
   - [ ] LoggedIn
   - [ ] LoggedOut
 - [ ] [DesktopHeader](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
-  - [ ] LogoIcon
+  - [x] LogoIcon
   - [ ] Login
 - [ ] [MobileHeader](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
-  - [ ] LogoIcon
+  - [x] LogoIcon
   - [ ] Login
-  - [ ] Footer
+  - [x] Footer
 - [ ] [Header](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
   - [ ] MobileHeader
   - [ ] DesktopHeader
@@ -97,7 +97,7 @@ NOTE:
   - [ ] PageBase
   - [ ] ExistingFeedList
   - [ ] HelpPopoverButton
-  - [ ] SnackBar
+  - [x] SnackBar
 - [ ] [Search](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
   - [ ] PageBase
   - [ ] SearchBase
