@@ -25,7 +25,7 @@ NOTE:
 - [ ] [LoadAutoScroll](https://github.com/Seneca-CDOT/telescope/issues/1540)
 - [x] [ScrollAction](https://github.com/Seneca-CDOT/telescope/issues/1469)
 - [ ] [AuthorSearchInput](https://github.com/Seneca-CDOT/telescope/issues/1541) 
-- [ ] [PostSearchInput](https://github.com/Seneca-CDOT/telescope/issues/1542)
+- [x] [PostSearchInput](https://github.com/Seneca-CDOT/telescope/issues/1542)
 
 ## Components depending on other components: (Components that include both MUI components and other custom components) 
 NOTE:
