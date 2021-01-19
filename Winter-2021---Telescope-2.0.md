@@ -58,7 +58,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-looking-into-the-future-4o3j |
 | Wei Jie Huang |  |
 | Stella Jung |  | 
-| Mintae Kim |  |
+| Mintae Kim | https://mintaedotblog.wordpress.com/2021/01/19/new-challenge-open-source/ |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/project-management-1gp4 |
 | Minh Huy Nguyen | https://x7z.net/osd700-1 |
 | Chris Pinkney | https://dev.to/chrispinkney/new-horizons-with-open-source-development-30k5 |
