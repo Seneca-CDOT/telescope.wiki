@@ -18,8 +18,8 @@ NOTE:
 - [ ] [AdminButtons](https://github.com/Seneca-CDOT/telescope/issues/1494)
 - [ ] [DeleteFeedDialogButton](https://github.com/Seneca-CDOT/telescope/issues/1539) 
 - [x] [LogoIcon](https://github.com/Seneca-CDOT/telescope/issues/1481)
-- [ ] [LoggedIn](https://github.com/Seneca-CDOT/telescope/issues/1456)(**Contributor dropped issue, waiting for takeover**)
-- [ ] [LoggedOut](https://github.com/Seneca-CDOT/telescope/issues/1456)(**Contributor dropped issue, waiting for takeover**)
+- [ ] [LoggedIn](https://github.com/Seneca-CDOT/telescope/issues/1456)(**Tony takeover**)
+- [ ] [LoggedOut](https://github.com/Seneca-CDOT/telescope/issues/1456)(**Tony takeover**)
 - [x] [Footer](https://github.com/Seneca-CDOT/telescope/issues/1454)
 - [x] [GitHubContributorCard](https://github.com/Seneca-CDOT/telescope/issues/1496)
 - [ ] [LoadAutoScroll](https://github.com/Seneca-CDOT/telescope/issues/1540)
@@ -58,7 +58,7 @@ NOTE:
   - [ ] DeleteFeedDialogButton
 - [ ] [HelpPopoverButton](https://github.com/Seneca-CDOT/telescope/issues/1547) Depends on:
   - PopupState (imported from ‘material-ui-popup-state’)
-- [ ] [Login](https://github.com/Seneca-CDOT/telescope/issues/1456)(**Contributor dropped issue, waiting for takeover**). Depends on:
+- [ ] [Login](https://github.com/Seneca-CDOT/telescope/issues/1456)(**Tony takeover**). Depends on:
   - [ ] LoggedIn
   - [ ] LoggedOut
 - [ ] [DesktopHeader](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
