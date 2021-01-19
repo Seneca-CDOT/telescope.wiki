@@ -2,11 +2,11 @@
 NOTE:
 - [x] _**means the hook has been merged**_
 ---
-- [ ] useFaviconBadge. Depends on:
-  - [ ] useVisibility
-- [ ] useSiteMetadata 
-- [ ] useTelescopeContributor
-- [ ] useVisibility
+- [x] useFaviconBadge. Depends on:
+  - [x] useVisibility
+- [x] useSiteMetadata 
+- [x] useTelescopeContributor
+- [x] useVisibility
 
 ## Stand alone components: (components that only include MUI components)
 NOTE:
