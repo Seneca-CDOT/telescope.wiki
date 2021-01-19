@@ -50,97 +50,91 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 
 ## OSD700/DPS911 Submissions
 ### Release 1.5
-|Name       |Blog Post (URL) |
-|-----------|----------------|
-| Royce Ayroso-Ong | https://roycedev.medium.com/a-new-year-brings-new-change-e78fe965afde |
-| Mohammed (Mo) Ahmed |  |
-| Anton Biriukov | https://birtony.medium.com/telescope-2-0-thoughts-and-ideas-d75518e8031e |
-| Abdulbasid Guled | https://dev.to/hyperthd/dps911-looking-into-the-future-4o3j |
-| Wei Jie Huang |  |
-| Stella Jung |  | 
-| Mintae Kim | https://mintaedotblog.wordpress.com/2021/01/19/new-challenge-open-source/ |
-| Yuan-Hsi Lee | https://dev.to/yuanleemidori/project-management-1gp4 |
-| Minh Huy Nguyen | https://x7z.net/osd700-1 |
-| Chris Pinkney | https://dev.to/chrispinkney/new-horizons-with-open-source-development-30k5 |
-| Tony Vu |  |
-| Jie Yang | https://jyangblogs.wordpress.com/2021/01/17/some-thoughts-on-osd700/ |
+|Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
+|-----------|------------------------|------------------------|
+| Royce Ayroso-Ong | https://roycedev.medium.com/a-new-year-brings-new-change-e78fe965afde |  |
+| Mohammed (Mo) Ahmed |  |  |
+| Anton Biriukov | https://birtony.medium.com/telescope-2-0-thoughts-and-ideas-d75518e8031e |  |
+| Abdulbasid Guled | https://dev.to/hyperthd/dps911-looking-into-the-future-4o3j |  |
+| Ilya Zhuravlev |  |  |
+| Mintae Kim | https://mintaedotblog.wordpress.com/2021/01/19/new-challenge-open-source/ |  |
+| Yuan-Hsi Lee | https://dev.to/yuanleemidori/project-management-1gp4 |  |
+| Minh Huy Nguyen | https://x7z.net/osd700-1 |  |
+| Chris Pinkney | https://dev.to/chrispinkney/new-horizons-with-open-source-development-30k5 |  |
+| Tony Vu |  |  |
+| Jie Yang | https://jyangblogs.wordpress.com/2021/01/17/some-thoughts-on-osd700/ |  |
 
 ### Release 1.6
-|Name       |Blog Post (URL) |
-|-----------|----------------|
-| Royce Ayroso-Ong |  |
-| Mohammed (Mo) Ahmed |  |
-| Anton Biriukov |  |
-| Abdulbasid Guled |  |
-| Wei Jie Huang |  |
-| Stella Jung |  | 
-| Mintae Kim |  |
-| Yuan-Hsi Lee |  |
-| Minh Huy Nguyen |  |
-| Chris Pinkney |  |
-| Tony Vu |  |
-| Jie Yang |  |
+|Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
+|-----------|------------------------|------------------------|
+| Royce Ayroso-Ong |  |  |
+| Mohammed (Mo) Ahmed |  |  |
+| Anton Biriukov |  |  |
+| Abdulbasid Guled |  |  |
+| Ilya Zhuravlev |  |  |
+| Mintae Kim |  |  |
+| Yuan-Hsi Lee |  |  |
+| Minh Huy Nguyen |  |  |
+| Chris Pinkney |  |  |
+| Tony Vu |  |  |
+| Jie Yang |  |  |
 
 ### Release 1.7
-|Name       |Blog Post (URL) |
-|-----------|----------------|
-| Royce Ayroso-Ong |  |
-| Mohammed (Mo) Ahmed |  |
-| Anton Biriukov |  |
-| Abdulbasid Guled |  |
-| Wei Jie Huang |  |
-| Stella Jung |  | 
-| Mintae Kim |  |
-| Yuan-Hsi Lee |  |
-| Minh Huy Nguyen |  |
-| Chris Pinkney |  |
-| Tony Vu |  |
-| Jie Yang |  |
+|Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
+|-----------|------------------------|------------------------|
+| Royce Ayroso-Ong |  |  |
+| Mohammed (Mo) Ahmed |  |  |
+| Anton Biriukov |  |  |
+| Abdulbasid Guled |  |  |
+| Ilya Zhuravlev |  |  |
+| Mintae Kim |  |  |
+| Yuan-Hsi Lee |  |  |
+| Minh Huy Nguyen |  |  |
+| Chris Pinkney |  |  |
+| Tony Vu |  |  |
+| Jie Yang |  |  |
 
 ### Release 1.8
-|Name       |Blog Post (URL) |
-|-----------|----------------|
-| Royce Ayroso-Ong |  |
-| Mohammed (Mo) Ahmed |  |
-| Anton Biriukov |  |
-| Abdulbasid Guled |  |
-| Wei Jie Huang |  |
-| Stella Jung |  | 
-| Mintae Kim |  |
-| Yuan-Hsi Lee |  |
-| Minh Huy Nguyen |  |
-| Chris Pinkney |  |
-| Tony Vu |  |
-| Jie Yang |  |
+|Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
+|-----------|------------------------|------------------------|
+| Royce Ayroso-Ong |  |  |
+| Mohammed (Mo) Ahmed |  |  |
+| Anton Biriukov |  |  |
+| Abdulbasid Guled |  |  |
+| Ilya Zhuravlev |  |  |
+| Mintae Kim |  |  |
+| Yuan-Hsi Lee |  |  |
+| Minh Huy Nguyen |  |  |
+| Chris Pinkney |  |  |
+| Tony Vu |  |  |
+| Jie Yang |  |  |
 
 ### Release 1.9
-|Name       |Blog Post (URL) |
-|-----------|----------------|
-| Royce Ayroso-Ong |  |
-| Mohammed (Mo) Ahmed |  |
-| Anton Biriukov |  |
-| Abdulbasid Guled |  |
-| Wei Jie Huang |  |
-| Stella Jung |  | 
-| Mintae Kim |  |
-| Yuan-Hsi Lee |  |
-| Minh Huy Nguyen |  |
-| Chris Pinkney |  |
-| Tony Vu |  |
-| Jie Yang |  |
+|Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
+|-----------|------------------------|------------------------|
+| Royce Ayroso-Ong |  |  |
+| Mohammed (Mo) Ahmed |  |  |
+| Anton Biriukov |  |  |
+| Abdulbasid Guled |  |  |
+| Ilya Zhuravlev |  |  |
+| Mintae Kim |  |  |
+| Yuan-Hsi Lee |  |  |
+| Minh Huy Nguyen |  |  |
+| Chris Pinkney |  |  |
+| Tony Vu |  |  |
+| Jie Yang |  |  |
 
 ### Release 2.0
-|Name       |Blog Post (URL) |
-|-----------|----------------|
-| Royce Ayroso-Ong |  |
-| Mohammed (Mo) Ahmed |  |
-| Anton Biriukov |  |
-| Abdulbasid Guled |  |
-| Wei Jie Huang |  |
-| Stella Jung |  | 
-| Mintae Kim |  |
-| Yuan-Hsi Lee |  |
-| Minh Huy Nguyen |  |
-| Chris Pinkney |  |
-| Tony Vu |  |
-| Jie Yang |  |
+|Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
+|-----------|------------------------|------------------------|
+| Royce Ayroso-Ong |  |  |
+| Mohammed (Mo) Ahmed |  |  |
+| Anton Biriukov |  |  |
+| Abdulbasid Guled |  |  |
+| Ilya Zhuravlev |  |  |
+| Mintae Kim |  |  |
+| Yuan-Hsi Lee |  |  |
+| Minh Huy Nguyen |  |  |
+| Chris Pinkney |  |  |
+| Tony Vu |  |  |
+| Jie Yang |  |  |
