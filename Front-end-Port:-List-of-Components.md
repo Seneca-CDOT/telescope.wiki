@@ -21,7 +21,7 @@ NOTE:
 - [ ] [LoggedIn](https://github.com/Seneca-CDOT/telescope/issues/1456)(**Contributor dropped issue, waiting for takeover**)
 - [ ] [LoggedOut](https://github.com/Seneca-CDOT/telescope/issues/1456)(**Contributor dropped issue, waiting for takeover**)
 - [x] [Footer](https://github.com/Seneca-CDOT/telescope/issues/1454)
-- [ ] [GitHubContributorCard](https://github.com/Seneca-CDOT/telescope/issues/1496)(**Contributor dropped issue, waiting for takeover**)
+- [x] [GitHubContributorCard](https://github.com/Seneca-CDOT/telescope/issues/1496)
 - [ ] [LoadAutoScroll](https://github.com/Seneca-CDOT/telescope/issues/1540)
 - [x] [ScrollAction](https://github.com/Seneca-CDOT/telescope/issues/1469)
 - [ ] [AuthorSearchInput](https://github.com/Seneca-CDOT/telescope/issues/1541) 
@@ -42,7 +42,7 @@ NOTE:
   - [x] ScrollAction
 - [ ] [AboutFooter](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
   - [x] LogoIcon
-  - [ ] GitHubContributorCard
+  - [x] GitHubContributorCard
 - [ ] [BackToTopButton](https://github.com/Seneca-CDOT/telescope/issues/1480)(**Contributor dropped issue, waiting for takeover**) Depends on:
   - [x] ScrollAction
 - [ ] [Post](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
