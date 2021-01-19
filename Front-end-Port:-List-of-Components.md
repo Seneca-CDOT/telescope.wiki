@@ -40,7 +40,7 @@ NOTE:
 - [ ] [Banner](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
   - [ ] BannerDynamicItems
   - [x] ScrollAction
-- [ ] [AboutFooter](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
+- [x] [AboutFooter](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
   - [x] LogoIcon
   - [x] GitHubContributorCard
 - [ ] [BackToTopButton](https://github.com/Seneca-CDOT/telescope/issues/1480)(**Contributor dropped issue, waiting for takeover**) Depends on:
@@ -100,4 +100,4 @@ NOTE:
   - [x] SnackBar
 - [ ] [Search](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
   - [ ] PageBase
-  - [ ] SearchBase
+  - [ ] SearchPage
