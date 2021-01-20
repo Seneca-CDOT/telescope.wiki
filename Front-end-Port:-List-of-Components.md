@@ -56,7 +56,7 @@ NOTE:
   - [ ] Timeline
 - [ ] [ExistingFeedList](https://github.com/Seneca-CDOT/telescope/issues/1544) Depends on:
   - [ ] DeleteFeedDialogButton
-- [ ] [HelpPopoverButton](https://github.com/Seneca-CDOT/telescope/issues/1547) Depends on:
+- [x] [HelpPopoverButton](https://github.com/Seneca-CDOT/telescope/issues/1547) Depends on:
   - PopupState (imported from ‘material-ui-popup-state’)
 - [ ] [Login](https://github.com/Seneca-CDOT/telescope/issues/1456)(**Tony takeover**). Depends on:
   - [ ] LoggedIn
@@ -96,7 +96,7 @@ NOTE:
 - [ ] [MyFeeds](https://github.com/Seneca-CDOT/telescope/issues/1491). Depends on:
   - [ ] PageBase
   - [ ] ExistingFeedList
-  - [ ] HelpPopoverButton
+  - [x] HelpPopoverButton
   - [x] SnackBar
 - [ ] [Search](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
   - [ ] PageBase
