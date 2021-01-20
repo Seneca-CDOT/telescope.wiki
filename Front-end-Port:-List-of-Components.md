@@ -73,7 +73,7 @@ NOTE:
   - [ ] DesktopHeader
 - [ ] [SearchInput](https://github.com/Seneca-CDOT/telescope/issues/1545) Depends on:
   - [ ] AuthorSearchInput
-  - [ ] PostSearchInput
+  - [x] PostSearchInput
 - [ ] [SearchBar](https://github.com/Seneca-CDOT/telescope/issues/1470) (**Contributor dropped issue, waiting for takeover**). Depends on:
   - [ ] SearhInput
   - [ ] SearchHelp
