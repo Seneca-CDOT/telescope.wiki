@@ -14,7 +14,7 @@ NOTE:
 ---
 - [ ] [Spinner](https://github.com/Seneca-CDOT/telescope/issues/1479)
 - [x] [SnackBar](https://github.com/Seneca-CDOT/telescope/issues/1538) 
-- [ ] [SearchHelp](https://github.com/Seneca-CDOT/telescope/issues/1507)
+- [x] [SearchHelp](https://github.com/Seneca-CDOT/telescope/issues/1507)
 - [ ] [AdminButtons](https://github.com/Seneca-CDOT/telescope/issues/1494)
 - [ ] [DeleteFeedDialogButton](https://github.com/Seneca-CDOT/telescope/issues/1539) 
 - [x] [LogoIcon](https://github.com/Seneca-CDOT/telescope/issues/1481)
@@ -24,7 +24,7 @@ NOTE:
 - [x] [GitHubContributorCard](https://github.com/Seneca-CDOT/telescope/issues/1496)
 - [ ] [LoadAutoScroll](https://github.com/Seneca-CDOT/telescope/issues/1540)
 - [x] [ScrollAction](https://github.com/Seneca-CDOT/telescope/issues/1469)
-- [ ] [AuthorSearchInput](https://github.com/Seneca-CDOT/telescope/issues/1541) 
+- [x] [AuthorSearchInput](https://github.com/Seneca-CDOT/telescope/issues/1541) 
 - [x] [PostSearchInput](https://github.com/Seneca-CDOT/telescope/issues/1542)
 
 ## Components depending on other components: (Components that include both MUI components and other custom components) 
