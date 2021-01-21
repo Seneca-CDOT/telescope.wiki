@@ -72,11 +72,11 @@ NOTE:
   - [ ] MobileHeader
   - [ ] DesktopHeader
 - [ ] [SearchInput](https://github.com/Seneca-CDOT/telescope/issues/1545) Depends on:
-  - [ ] AuthorSearchInput
+  - [x] AuthorSearchInput
   - [x] PostSearchInput
 - [ ] [SearchBar](https://github.com/Seneca-CDOT/telescope/issues/1470) (**Contributor dropped issue, waiting for takeover**). Depends on:
   - [ ] SearchInput
-  - [ ] SearchHelp
+  - [x] SearchHelp
 - [ ] [SearchResults](https://github.com/Seneca-CDOT/telescope/issues/1546) Depends on:
   - [ ] Timeline
   - [ ] Spinner
