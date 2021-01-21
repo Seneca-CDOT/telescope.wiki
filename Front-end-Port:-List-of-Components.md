@@ -12,7 +12,7 @@ NOTE:
 NOTE:
 - [x] _**means the component has been merged**_
 ---
-- [ ] [Spinner](https://github.com/Seneca-CDOT/telescope/issues/1479)
+- [x] [Spinner](https://github.com/Seneca-CDOT/telescope/issues/1479)
 - [x] [SnackBar](https://github.com/Seneca-CDOT/telescope/issues/1538) 
 - [x] [SearchHelp](https://github.com/Seneca-CDOT/telescope/issues/1507)
 - [ ] [AdminButtons](https://github.com/Seneca-CDOT/telescope/issues/1494)
@@ -47,10 +47,10 @@ NOTE:
   - [x] ScrollAction
 - [ ] [Post](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
   - [ ] AdminButtons
-  - [ ] Spinner
+  - [x] Spinner
 - [ ] [Timeline](https://github.com/Seneca-CDOT/telescope/issues/1543) Depends on:
   - [ ] Post
-  - [ ] Spinner
+  - [x] Spinner
   - [ ] LoadAutoScroll
 - [ ] [Posts](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
   - [ ] Timeline
@@ -79,7 +79,7 @@ NOTE:
   - [x] SearchHelp
 - [ ] [SearchResults](https://github.com/Seneca-CDOT/telescope/issues/1546) Depends on:
   - [ ] Timeline
-  - [ ] Spinner
+  - [x] Spinner
 - [ ] [SearchPage](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
   - [ ] SearchBar
   - [ ] SearchResults
