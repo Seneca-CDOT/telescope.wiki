@@ -83,7 +83,7 @@ NOTE:
 - [ ] [SearchPage](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
   - [ ] SearchBar
   - [ ] SearchResults
-  - [ ] BackToTopButton
+  - [x] BackToTopButton
 ### Page Components
 - [ ] [PageBase](https://github.com/Seneca-CDOT/telescope/issues/1548). Depends on:
   - [ ] Header
@@ -92,7 +92,7 @@ NOTE:
   - [ ] Banner
   - [ ] PageBase
   - [ ] Posts
-  - [ ] BackToTopButton
+  - [x] BackToTopButton
 - [ ] [MyFeeds](https://github.com/Seneca-CDOT/telescope/issues/1491). Depends on:
   - [ ] PageBase
   - [ ] ExistingFeedList
