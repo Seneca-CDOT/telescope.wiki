@@ -55,7 +55,7 @@ NOTE:
 - [ ] [Posts](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
   - [ ] Timeline
 - [ ] [ExistingFeedList](https://github.com/Seneca-CDOT/telescope/issues/1544) Depends on:
-  - [ ] DeleteFeedDialogButton
+  - [x] DeleteFeedDialogButton
 - [x] [HelpPopoverButton](https://github.com/Seneca-CDOT/telescope/issues/1547) Depends on:
   - PopupState (imported from ‘material-ui-popup-state’)
 - [x] [Login](https://github.com/Seneca-CDOT/telescope/issues/1456)(**Tony takeover**). Depends on:
@@ -71,17 +71,17 @@ NOTE:
 - [ ] [Header](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
   - [ ] MobileHeader
   - [ ] DesktopHeader
-- [ ] [SearchInput](https://github.com/Seneca-CDOT/telescope/issues/1545) Depends on:
+- [x] [SearchInput](https://github.com/Seneca-CDOT/telescope/issues/1545) Depends on:
   - [x] AuthorSearchInput
   - [x] PostSearchInput
-- [ ] [SearchBar](https://github.com/Seneca-CDOT/telescope/issues/1470) (**Contributor dropped issue, waiting for takeover**). Depends on:
-  - [ ] SearchInput
+- [x] [SearchBar](https://github.com/Seneca-CDOT/telescope/issues/1470) (**Contributor dropped issue, waiting for takeover**). Depends on:
+  - [x] SearchInput
   - [x] SearchHelp
 - [ ] [SearchResults](https://github.com/Seneca-CDOT/telescope/issues/1546) Depends on:
   - [ ] Timeline
   - [x] Spinner
 - [ ] [SearchPage](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
-  - [ ] SearchBar
+  - [x] SearchBar
   - [ ] SearchResults
   - [x] BackToTopButton
 ### Page Components
