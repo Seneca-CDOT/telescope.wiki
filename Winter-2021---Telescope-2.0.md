@@ -52,7 +52,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 ### Release 1.5
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
 |-----------|------------------------|------------------------|
-| Royce Ayroso-Ong | https://roycedev.medium.com/a-new-year-brings-new-change-e78fe965afde |  |
+| Royce Ayroso-Ong | https://roycedev.medium.com/a-new-year-brings-new-change-e78fe965afde | https://roycedev.medium.com/dusting-the-cobwebs-off-docker-d838b38581ee |
 | Mohammed (Mo) Ahmed |  |  |
 | Anton Biriukov | https://birtony.medium.com/telescope-2-0-thoughts-and-ideas-d75518e8031e |  |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-looking-into-the-future-4o3j |  |
