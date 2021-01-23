@@ -60,7 +60,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Mintae Kim | https://mintaedotblog.wordpress.com/2021/01/19/new-challenge-open-source/ |  |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/project-management-1gp4 |  |
 | Minh Huy Nguyen | https://x7z.net/osd700-1 |  |
-| Chris Pinkney | https://dev.to/chrispinkney/new-horizons-with-open-source-development-30k5 |  |
+| Chris Pinkney | https://dev.to/chrispinkney/new-horizons-with-open-source-development-30k5 | https://dev.to/chrispinkney/going-down-with-the-ship-p51 |
 | Tony Vu |  |  |
 | Jie Yang | https://jyangblogs.wordpress.com/2021/01/17/some-thoughts-on-osd700/ |  |
 
