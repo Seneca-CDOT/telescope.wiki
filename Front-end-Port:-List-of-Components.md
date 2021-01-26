@@ -80,7 +80,7 @@ NOTE:
 - [ ] [SearchResults](https://github.com/Seneca-CDOT/telescope/issues/1546) Depends on:
   - [x] Timeline
   - [x] Spinner
-- [ ] [SearchPage](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
+- [ ] [SearchPage](https://github.com/Seneca-CDOT/telescope/issues/1438). Depends on:
   - [x] SearchBar
   - [ ] SearchResults
   - [x] BackToTopButton
