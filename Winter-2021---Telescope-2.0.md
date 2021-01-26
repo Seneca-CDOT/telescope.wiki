@@ -27,7 +27,7 @@ The 2.0 work will be done by a mix of current and former students, as well as th
 | Abdulbasid Guled | @Abdulbasid Guled | [HyperTHD](https://github.com/HyperTHD) | https://dev.to/hyperthd |
 | Ilya Zhuravlev | @Ilya Zhuravlev | [izhuravlev](https://github.com/izhuravlev) | https://medium.com/@ilya.zhurik |
 | Yuan-Hsi Lee | @Yuan Lee   | [yuanLeeMidori](https://github.com/yuanLeeMidori) | https://dev.to/yuanleemidori |
-| Minh Huy Nguyen | @VietnameZe | [VietnameZe](https://github.com/VietnameZe) | https://x7z.net |
+| Minh Huy Nguyen | @foxviet| [foxviet](https://github.com/foxviet) | https://x7z.net |
 | Chris Pinkney | @Chris Pinkney | [chrispinkney](https://github.com/chrispinkney) | https://dev.to/chrispinkney |
 | Tony Vu | @Tony Vu | [tonyvugithub](https://github.com/tonyvugithub) | https://medium.com/@tonyknvu |
 | Pedro Fonseca | @Pedro Fonseca | [PedroFonsecaDEV](https://github.com/PedroFonsecaDEV) | https://medium.com/@pedrofonsecadev |
