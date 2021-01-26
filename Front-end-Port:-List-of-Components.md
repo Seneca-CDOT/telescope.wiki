@@ -22,7 +22,7 @@ NOTE:
 - [x] [LoggedOut](https://github.com/Seneca-CDOT/telescope/issues/1456)
 - [x] [Footer](https://github.com/Seneca-CDOT/telescope/issues/1454)
 - [x] [GitHubContributorCard](https://github.com/Seneca-CDOT/telescope/issues/1496)
-- [ ] [LoadAutoScroll](https://github.com/Seneca-CDOT/telescope/issues/1540)
+- [x] [LoadAutoScroll](https://github.com/Seneca-CDOT/telescope/issues/1540)
 - [x] [ScrollAction](https://github.com/Seneca-CDOT/telescope/issues/1469)
 - [x] [AuthorSearchInput](https://github.com/Seneca-CDOT/telescope/issues/1541) 
 - [x] [PostSearchInput](https://github.com/Seneca-CDOT/telescope/issues/1542)
@@ -45,15 +45,15 @@ NOTE:
   - [x] GitHubContributorCard
 - [x] [BackToTopButton](https://github.com/Seneca-CDOT/telescope/issues/1480). Depends on:
   - [x] ScrollAction
-- [ ] [Post](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
+- [x] [Post](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
   - [ ] AdminButtons
   - [x] Spinner
-- [ ] [Timeline](https://github.com/Seneca-CDOT/telescope/issues/1543) Depends on:
-  - [ ] Post
+- [x] [Timeline](https://github.com/Seneca-CDOT/telescope/issues/1543) Depends on:
+  - [x] Post
   - [x] Spinner
-  - [ ] LoadAutoScroll
-- [ ] [Posts](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
-  - [ ] Timeline
+  - [x] LoadAutoScroll
+- [x] [Posts](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
+  - [x] Timeline
 - [ ] [ExistingFeedList](https://github.com/Seneca-CDOT/telescope/issues/1544) Depends on:
   - [x] DeleteFeedDialogButton
 - [x] [HelpPopoverButton](https://github.com/Seneca-CDOT/telescope/issues/1547) Depends on:
@@ -91,7 +91,7 @@ NOTE:
 - [ ] [Main](https://github.com/Seneca-CDOT/telescope/issues/1358). Depends on:
   - [ ] Banner
   - [ ] PageBase
-  - [ ] Posts
+  - [x] Posts
   - [x] BackToTopButton
 - [ ] [MyFeeds](https://github.com/Seneca-CDOT/telescope/issues/1491). Depends on:
   - [ ] PageBase
