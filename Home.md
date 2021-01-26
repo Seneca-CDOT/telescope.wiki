@@ -6,6 +6,7 @@ Welcome to the Telescope wiki!
 
 ## Winter 2021 (Telescope 1.5 - 2.0)
 - [Winter 2021 - Telescope 2.0](https://github.com/Seneca-CDOT/telescope/wiki/Winter-2021---Telescope-2.0)
+- [Telescope 2.0 Planning](https://github.com/Seneca-CDOT/telescope/wiki/Telescope-2.0-Planning)
 - [Front end Port: List of Components](https://github.com/Seneca-CDOT/telescope/wiki/Front-end-Port:-List-of-Components)
 
 
