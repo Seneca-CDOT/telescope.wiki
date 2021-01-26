@@ -7,11 +7,11 @@ Pull Request [#1335](https://github.com/Seneca-CDOT/telescope/pull/1335):
 - c3ho hasn't been active in the PR
 - Wait until we port everything from gatsby?
 - Decided to set the Priority to 'Low', and added the 'Enhancement', 'Back-End' and 'Documentation' Tags
-- Notify c3ho on Slack talking about the maintainance of the PR
+- Notify c3ho on Slack talking about the maintenance of the PR
 
 
 Pull Request [#1373](https://github.com/Seneca-CDOT/telescope/pull/1373):
-- Previous Owner doesn't seem interested with coninuing work, reassignment
+- Previous Owner doesn't seem interested with continuing work, reassignment
 - Owner of PR deleted the Telescope
 - Assigned to Mo, pushed to Release 1.6/1.7
 - Set a moratorium on gatsby bug-fixing until Next port is complete
