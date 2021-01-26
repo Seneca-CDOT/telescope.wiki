@@ -3,7 +3,7 @@
 
 ## Triage Leaders: Anton (Main Leader), Mo (Writing/Logging)
 
-Pull Request [#1355](https://github.com/Seneca-CDOT/telescope/pull/1355):
+Pull Request [#1335](https://github.com/Seneca-CDOT/telescope/pull/1335):
 - c3ho hasn't been active in the PR
 - Wait until we port everything from gatsby?
 - Decided to set the Priority to 'Low', and added the 'Enhancement', 'Back-End' and 'Documentation' Tags
