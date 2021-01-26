@@ -78,7 +78,7 @@ NOTE:
   - [x] SearchInput
   - [x] SearchHelp
 - [ ] [SearchResults](https://github.com/Seneca-CDOT/telescope/issues/1546) Depends on:
-  - [ ] Timeline
+  - [x] Timeline
   - [x] Spinner
 - [ ] [SearchPage](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
   - [x] SearchBar
