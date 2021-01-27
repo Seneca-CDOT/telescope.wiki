@@ -85,7 +85,7 @@ NOTE:
   - [ ] SearchResults
   - [x] BackToTopButton
 ### Page Components
-- [ ] [PageBase](https://github.com/Seneca-CDOT/telescope/issues/1548). Depends on:
+- [x] [PageBase](https://github.com/Seneca-CDOT/telescope/issues/1548). Depends on:
   - [ ] Header
   - [ ] SEO
 - [ ] [Main](https://github.com/Seneca-CDOT/telescope/issues/1358). Depends on:
