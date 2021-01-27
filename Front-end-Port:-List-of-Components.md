@@ -37,7 +37,7 @@ NOTE:
   - Helmet (imported from 'react-helmet'
 - [x] [BannerDynamicItems](https://github.com/Seneca-CDOT/telescope/issues/1612). Depends on:
   - [ ] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492)
-- [ ] [Banner](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
+- [ ] [Banner](https://github.com/Seneca-CDOT/telescope/issues/1616). Depends on:
   - [x] [BannerDynamicItems](https://github.com/Seneca-CDOT/telescope/issues/1612)
   - [x] ScrollAction
 - [x] [AboutFooter](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
