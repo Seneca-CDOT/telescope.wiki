@@ -54,7 +54,7 @@ NOTE:
   - [x] LoadAutoScroll
 - [x] [Posts](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
   - [x] Timeline
-- [ ] [ExistingFeedList](https://github.com/Seneca-CDOT/telescope/issues/1544) Depends on:
+- [x] [ExistingFeedList](https://github.com/Seneca-CDOT/telescope/issues/1544) Depends on:
   - [x] DeleteFeedDialogButton
 - [x] [HelpPopoverButton](https://github.com/Seneca-CDOT/telescope/issues/1547) Depends on:
   - PopupState (imported from ‘material-ui-popup-state’)
@@ -95,7 +95,7 @@ NOTE:
   - [x] BackToTopButton
 - [ ] [MyFeeds](https://github.com/Seneca-CDOT/telescope/issues/1491). Depends on:
   - [ ] PageBase
-  - [ ] ExistingFeedList
+  - [x] ExistingFeedList
   - [x] HelpPopoverButton
   - [x] SnackBar
 - [ ] [Search](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
