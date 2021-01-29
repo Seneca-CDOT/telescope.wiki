@@ -15,7 +15,7 @@ NOTE:
 - [x] [Spinner](https://github.com/Seneca-CDOT/telescope/issues/1479)
 - [x] [SnackBar](https://github.com/Seneca-CDOT/telescope/issues/1538) 
 - [x] [SearchHelp](https://github.com/Seneca-CDOT/telescope/issues/1507)
-- [ ] [AdminButtons](https://github.com/Seneca-CDOT/telescope/issues/1494)
+- [x] [AdminButtons](https://github.com/Seneca-CDOT/telescope/issues/1494)
 - [x] [DeleteFeedDialogButton](https://github.com/Seneca-CDOT/telescope/issues/1539) 
 - [x] [LogoIcon](https://github.com/Seneca-CDOT/telescope/issues/1481)
 - [x] [LoggedIn](https://github.com/Seneca-CDOT/telescope/issues/1456)
@@ -46,7 +46,7 @@ NOTE:
 - [x] [BackToTopButton](https://github.com/Seneca-CDOT/telescope/issues/1480). Depends on:
   - [x] ScrollAction
 - [x] [Post](https://github.com/Seneca-CDOT/telescope/issues/1459). Depends on:
-  - [ ] AdminButtons
+  - [x] AdminButtons
   - [x] Spinner
 - [x] [Timeline](https://github.com/Seneca-CDOT/telescope/issues/1543) Depends on:
   - [x] Post
