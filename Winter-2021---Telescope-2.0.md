@@ -73,7 +73,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Mintae Kim |  |  |
 | Yuan-Hsi Lee |  |  |
 | Minh Huy Nguyen |  |  |
-| Chris Pinkney |  |  |
+| Chris Pinkney | https://dev.to/chrispinkney/an-uneventful-week-as-a-project-maintainer-before-a-crazy-one-1oej |  |
 | Tony Vu |  |  |
 | Jie Yang |  |  |
 
