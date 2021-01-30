@@ -33,8 +33,8 @@ NOTE:
 ---
 - [ ] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492). Depends on:
   - Image (imported from 'gatsby-image')
-- [ ] [SEO](https://github.com/Seneca-CDOT/telescope/issues/1508). Depends on: 
-  - Helmet (imported from 'react-helmet'
+- [x] [SEO](https://github.com/Seneca-CDOT/telescope/issues/1508). Depends on: 
+  - Head (imported from 'next/head')
 - [x] [BannerDynamicItems](https://github.com/Seneca-CDOT/telescope/issues/1612). Depends on:
   - [ ] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492)
 - [ ] [Banner](https://github.com/Seneca-CDOT/telescope/issues/1616). Depends on:
@@ -87,7 +87,7 @@ NOTE:
 ### Page Components
 - [x] [PageBase](https://github.com/Seneca-CDOT/telescope/issues/1548). Depends on:
   - [ ] Header
-  - [ ] SEO
+  - [x] SEO
 - [ ] [Main](https://github.com/Seneca-CDOT/telescope/issues/1358). Depends on:
   - [ ] Banner
   - [ ] PageBase
