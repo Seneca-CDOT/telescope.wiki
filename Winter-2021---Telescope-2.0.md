@@ -65,7 +65,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 ### Release 1.6
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
 |-----------|------------------------|------------------------|
-| Royce Ayroso-Ong |  |  |
+| Royce Ayroso-Ong | https://roycedev.medium.com/two-steps-forward-one-step-back-b0c105037a04 |  |
 | Mohammed (Mo) Ahmed |  |  |
 | Anton Biriukov |  |  |
 | Abdulbasid Guled |  |  |
