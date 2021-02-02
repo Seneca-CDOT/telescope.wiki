@@ -96,5 +96,5 @@ NOTE:
   - [x] HelpPopoverButton
   - [x] SnackBar
 - [ ] [Search](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
-  - [ ] PageBase
+  - [x] SEO
   - [ ] SearchPage
