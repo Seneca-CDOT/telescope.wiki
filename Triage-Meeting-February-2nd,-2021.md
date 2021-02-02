@@ -1,7 +1,7 @@
-### Present  
+## Present  
 Anton, Abdul, Mohammed, David, Chris, Yuan, Minh, Pedro, Ilya
-  
-### Triage Leaders: Abdul (Main Leader), Royce (Writing/Logging)
+
+## Triage Leaders: Abdul (Main Leader), Royce (Writing/Logging)
 #### Pull Request #1414:
 - Might be ready by Friday?
 - Focusing on another PR
@@ -13,6 +13,11 @@ Anton, Abdul, Mohammed, David, Chris, Yuan, Minh, Pedro, Ilya
 #### Pull Request #:
 - Needs last review
 #### Pull Request #1583:
+#### Pull Request #1524:
+- Needs to be tested
+- Mo can take ownership with help from David?
+- Related to a issue #1252, assignee abandoned
+- Mo taking ownership 
 #### Pull Request #1621:
 - Waiting on search page to be finished
 - Needs to be reviewed
