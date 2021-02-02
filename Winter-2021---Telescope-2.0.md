@@ -59,7 +59,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/project-management-1gp4 | https://dev.to/yuanleemidori/taking-the-first-challenge-with-nextjs-and-project-release-43hp |
 | Minh Huy Nguyen | https://x7z.net/osd700-1 |  |
 | Chris Pinkney | https://dev.to/chrispinkney/new-horizons-with-open-source-development-30k5 | https://dev.to/chrispinkney/going-down-with-the-ship-p51 |
-| Tony Vu |  |  |
+| Tony Vu | https://tonyknvu.medium.com/tonys-open-source-journey-chapter-2-cf13c1297820 | https://tonyknvu.medium.com/telescope-1-5-we-migrated-almost-the-whole-frontend-cba2c8f24567 |
 | Jie Yang | https://jyangblogs.wordpress.com/2021/01/17/some-thoughts-on-osd700/ |  |
 
 ### Release 1.6
@@ -74,7 +74,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/give-me-more-nextjs-4c9i |  |
 | Minh Huy Nguyen | https://x7z.net/osd700-3 |  |
 | Chris Pinkney | https://dev.to/chrispinkney/an-uneventful-week-as-a-project-maintainer-before-a-crazy-one-1oej |  |
-| Tony Vu |  |  |
+| Tony Vu | https://tonyknvu.medium.com/finishing-up-nextjs-migration-89458418a2e3 |  |
 | Jie Yang |  |  |
 
 ### Release 1.7
