@@ -85,16 +85,13 @@ NOTE:
   - [ ] SearchResults
   - [x] BackToTopButton
 ### Page Components
-- [x] [PageBase](https://github.com/Seneca-CDOT/telescope/issues/1548). Depends on:
-  - [ ] Header
-  - [x] SEO
 - [ ] [Main](https://github.com/Seneca-CDOT/telescope/issues/1358). Depends on:
   - [ ] Banner
   - [ ] PageBase
   - [x] Posts
   - [x] BackToTopButton
-- [ ] [MyFeeds](https://github.com/Seneca-CDOT/telescope/issues/1491). Depends on:
-  - [ ] PageBase
+- [x] [MyFeeds](https://github.com/Seneca-CDOT/telescope/issues/1491). Depends on:
+  - [x] SEO
   - [x] ExistingFeedList
   - [x] HelpPopoverButton
   - [x] SnackBar
