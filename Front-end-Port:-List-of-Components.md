@@ -87,7 +87,6 @@ NOTE:
 ### Page Components
 - [ ] [Main](https://github.com/Seneca-CDOT/telescope/issues/1358). Depends on:
   - [ ] Banner
-  - [ ] PageBase
   - [x] Posts
   - [x] BackToTopButton
 - [x] [MyFeeds](https://github.com/Seneca-CDOT/telescope/issues/1491). Depends on:
