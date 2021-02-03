@@ -77,12 +77,12 @@ NOTE:
 - [x] [SearchBar](https://github.com/Seneca-CDOT/telescope/issues/1470) (**Contributor dropped issue, waiting for takeover**). Depends on:
   - [x] SearchInput
   - [x] SearchHelp
-- [ ] [SearchResults](https://github.com/Seneca-CDOT/telescope/issues/1546) Depends on:
+- [x] [SearchResults](https://github.com/Seneca-CDOT/telescope/issues/1546) Depends on:
   - [x] Timeline
   - [x] Spinner
 - [ ] [SearchPage](https://github.com/Seneca-CDOT/telescope/issues/1438). Depends on:
   - [x] SearchBar
-  - [ ] SearchResults
+  - [x] SearchResults
   - [x] BackToTopButton
 ### Page Components
 - [ ] [Main](https://github.com/Seneca-CDOT/telescope/issues/1358). Depends on:
