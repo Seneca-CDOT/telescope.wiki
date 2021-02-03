@@ -31,12 +31,12 @@ NOTE:
 NOTE:
 - [x] _**means the component has been merged**_
 ---
-- [ ] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492). Depends on:
+- [x] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492). Depends on:
   - Image (imported from 'gatsby-image')
 - [x] [SEO](https://github.com/Seneca-CDOT/telescope/issues/1508). Depends on: 
   - Head (imported from 'next/head')
 - [x] [BannerDynamicItems](https://github.com/Seneca-CDOT/telescope/issues/1612). Depends on:
-  - [ ] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492)
+  - [x] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492)
 - [ ] [Banner](https://github.com/Seneca-CDOT/telescope/issues/1616). Depends on:
   - [x] [BannerDynamicItems](https://github.com/Seneca-CDOT/telescope/issues/1612)
   - [x] ScrollAction
