@@ -73,7 +73,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Mintae Kim |  |  |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/give-me-more-nextjs-4c9i |  |
 | Minh Huy Nguyen | https://x7z.net/osd700-3 |  |
-| Chris Pinkney | https://dev.to/chrispinkney/an-uneventful-week-as-a-project-maintainer-before-a-crazy-one-1oej |  |
+| Chris Pinkney | https://dev.to/chrispinkney/an-uneventful-week-as-a-project-maintainer-before-a-crazy-one-1oej | https://dev.to/chrispinkney/blogpost-968-b-2j74 |
 | Tony Vu | https://tonyknvu.medium.com/finishing-up-nextjs-migration-89458418a2e3 |  |
 | Jie Yang |  |  |
 
