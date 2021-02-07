@@ -68,7 +68,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Royce Ayroso-Ong | https://roycedev.medium.com/two-steps-forward-one-step-back-b0c105037a04 |  |
 | Mohammed (Mo) Ahmed |  |  |
 | Anton Biriukov | https://birtony.medium.com/technical-contributions-to-telescope-weeks-2-3-526a7ca9a4db |  |
-| Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-3-more-prs-and-reviews-incoming-28p5 |  |
+| Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-3-more-prs-and-reviews-incoming-28p5 | https://dev.to/hyperthd/dps911-blog-4-ports-are-nearly-done-now-comes-the-real-fun-1557 |
 | Ilya Zhuravlev |  |  |
 | Mintae Kim |  |  |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/give-me-more-nextjs-4c9i | [tech contribution](https://dev.to/yuanleemidori/package-version-update-or-not-update-16d8), [project management](https://dev.to/yuanleemidori/how-many-releases-do-we-need-87k) |
