@@ -61,16 +61,16 @@ NOTE:
 - [x] [Login](https://github.com/Seneca-CDOT/telescope/issues/1456)(**Tony takeover**). Depends on:
   - [x] LoggedIn
   - [x] LoggedOut
-- [ ] [DesktopHeader](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
+- [x] [DesktopHeader](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
   - [x] LogoIcon
   - [x] Login
-- [ ] [MobileHeader](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
+- [x] [MobileHeader](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
   - [x] LogoIcon
   - [x] Login
   - [x] Footer
-- [ ] [Header](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
-  - [ ] MobileHeader
-  - [ ] DesktopHeader
+- [x] [Header](https://github.com/Seneca-CDOT/telescope/issues/1446). Depends on:
+  - [x] MobileHeader
+  - [x] DesktopHeader
 - [x] [SearchInput](https://github.com/Seneca-CDOT/telescope/issues/1545) Depends on:
   - [x] AuthorSearchInput
   - [x] PostSearchInput
@@ -80,7 +80,7 @@ NOTE:
 - [x] [SearchResults](https://github.com/Seneca-CDOT/telescope/issues/1546) Depends on:
   - [x] Timeline
   - [x] Spinner
-- [ ] [SearchPage](https://github.com/Seneca-CDOT/telescope/issues/1438). Depends on:
+- [x] [SearchPage](https://github.com/Seneca-CDOT/telescope/issues/1438). Depends on:
   - [x] SearchBar
   - [x] SearchResults
   - [x] BackToTopButton
@@ -96,4 +96,4 @@ NOTE:
   - [x] SnackBar
 - [ ] [Search](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
   - [x] SEO
-  - [ ] SearchPage
+  - [x] SearchPage
