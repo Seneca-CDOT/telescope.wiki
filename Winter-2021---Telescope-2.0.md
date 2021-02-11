@@ -65,7 +65,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 ### Release 1.6
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
 |-----------|------------------------|------------------------|
-| Royce Ayroso-Ong | https://roycedev.medium.com/two-steps-forward-one-step-back-b0c105037a04 |  |
+| Royce Ayroso-Ong | https://roycedev.medium.com/two-steps-forward-one-step-back-b0c105037a04 | https://roycedev.medium.com/keeping-up-with-expectations-213fcc5736e6 |
 | Mohammed (Mo) Ahmed |  |  |
 | Anton Biriukov | https://birtony.medium.com/technical-contributions-to-telescope-weeks-2-3-526a7ca9a4db | https://birtony.medium.com/weekly-telescope-podcast-24f658d3e650 |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-3-more-prs-and-reviews-incoming-28p5 | https://dev.to/hyperthd/dps911-blog-4-ports-are-nearly-done-now-comes-the-real-fun-1557 |
