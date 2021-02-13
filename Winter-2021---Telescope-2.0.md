@@ -70,12 +70,10 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Anton Biriukov | https://birtony.medium.com/technical-contributions-to-telescope-weeks-2-3-526a7ca9a4db | https://birtony.medium.com/weekly-telescope-podcast-24f658d3e650 |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-3-more-prs-and-reviews-incoming-28p5 | https://dev.to/hyperthd/dps911-blog-4-ports-are-nearly-done-now-comes-the-real-fun-1557 |
 | Ilya Zhuravlev |  |  |
-| Mintae Kim |  |  |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/give-me-more-nextjs-4c9i | [tech contribution](https://dev.to/yuanleemidori/package-version-update-or-not-update-16d8), [project management](https://dev.to/yuanleemidori/how-many-releases-do-we-need-87k) |
 | Minh Huy Nguyen | https://x7z.net/osd700-3 | https://x7z.net/osd700-4 
 | Chris Pinkney | https://dev.to/chrispinkney/an-uneventful-week-as-a-project-maintainer-before-a-crazy-one-1oej | https://dev.to/chrispinkney/blogpost-968-b-2j74 |
 | Tony Vu | https://tonyknvu.medium.com/finishing-up-nextjs-migration-89458418a2e3 | https://tonyknvu.medium.com/very-short-blog-post-but-some-progress-f23f43fd5a17 |
-| Jie Yang |  |  |
 
 ### Release 1.7
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
@@ -85,12 +83,10 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Anton Biriukov |  |  |
 | Abdulbasid Guled |  |  |
 | Ilya Zhuravlev |  |  |
-| Mintae Kim |  |  |
 | Yuan-Hsi Lee |  |  |
 | Minh Huy Nguyen |  |  |
 | Chris Pinkney |  |  |
 | Tony Vu |  |  |
-| Jie Yang |  |  |
 
 ### Release 1.8
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
@@ -100,12 +96,10 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Anton Biriukov |  |  |
 | Abdulbasid Guled |  |  |
 | Ilya Zhuravlev |  |  |
-| Mintae Kim |  |  |
 | Yuan-Hsi Lee |  |  |
 | Minh Huy Nguyen |  |  |
 | Chris Pinkney |  |  |
 | Tony Vu |  |  |
-| Jie Yang |  |  |
 
 ### Release 1.9
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
@@ -115,12 +109,10 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Anton Biriukov |  |  |
 | Abdulbasid Guled |  |  |
 | Ilya Zhuravlev |  |  |
-| Mintae Kim |  |  |
 | Yuan-Hsi Lee |  |  |
 | Minh Huy Nguyen |  |  |
 | Chris Pinkney |  |  |
 | Tony Vu |  |  |
-| Jie Yang |  |  |
 
 ### Release 2.0
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
@@ -130,9 +122,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Anton Biriukov |  |  |
 | Abdulbasid Guled |  |  |
 | Ilya Zhuravlev |  |  |
-| Mintae Kim |  |  |
 | Yuan-Hsi Lee |  |  |
 | Minh Huy Nguyen |  |  |
 | Chris Pinkney |  |  |
 | Tony Vu |  |  |
-| Jie Yang |  |  |
