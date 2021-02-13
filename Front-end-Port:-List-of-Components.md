@@ -37,7 +37,7 @@ NOTE:
   - Head (imported from 'next/head')
 - [x] [BannerDynamicItems](https://github.com/Seneca-CDOT/telescope/issues/1612). Depends on:
   - [x] [DynamicImage](https://github.com/Seneca-CDOT/telescope/issues/1492)
-- [ ] [Banner](https://github.com/Seneca-CDOT/telescope/issues/1616). Depends on:
+- [x] [Banner](https://github.com/Seneca-CDOT/telescope/issues/1616). Depends on:
   - [x] [BannerDynamicItems](https://github.com/Seneca-CDOT/telescope/issues/1612)
   - [x] ScrollAction
 - [x] [AboutFooter](https://github.com/Seneca-CDOT/telescope/issues/1454). Depends on:
@@ -85,8 +85,8 @@ NOTE:
   - [x] SearchResults
   - [x] BackToTopButton
 ### Page Components
-- [ ] [Main](https://github.com/Seneca-CDOT/telescope/issues/1358). Depends on:
-  - [ ] Banner
+- [x] [Main](https://github.com/Seneca-CDOT/telescope/issues/1358). Depends on:
+  - [x] Banner
   - [x] Posts
   - [x] BackToTopButton
 - [x] [MyFeeds](https://github.com/Seneca-CDOT/telescope/issues/1491). Depends on:
@@ -94,6 +94,6 @@ NOTE:
   - [x] ExistingFeedList
   - [x] HelpPopoverButton
   - [x] SnackBar
-- [ ] [Search](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
+- [x] [Search](https://github.com/Seneca-CDOT/telescope/issues/1484). Depends on:
   - [x] SEO
   - [x] SearchPage
