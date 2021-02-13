@@ -85,7 +85,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Ilya Zhuravlev |  |  |
 | Yuan-Hsi Lee |  |  |
 | Minh Huy Nguyen |  |  |
-| Chris Pinkney |  |  |
+| Chris Pinkney | https://dev.to/chrispinkney/putting-the-micro-in-microbrain-4hp6 |  |
 | Tony Vu |  |  |
 
 ### Release 1.8
