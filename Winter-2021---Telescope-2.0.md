@@ -84,7 +84,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-5-lots-and-lots-of-writing-5a53 |  |
 | Ilya Zhuravlev |  |  |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/automatically-update-dependencies-3cic |  |
-| Minh Huy Nguyen |  |  |
+| Minh Huy Nguyen | https://x7z.net/osd700-5 |  |
 | Chris Pinkney | https://dev.to/chrispinkney/putting-the-micro-in-microbrain-4hp6 |  |
 | Tony Vu |  |  |
 
