@@ -80,7 +80,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 |-----------|------------------------|------------------------|
 | Royce Ayroso-Ong | https://roycedev.medium.com/making-my-own-way-19cc762829d5 |  |
 | Mohammed (Mo) Ahmed |  |  |
-| Anton Biriukov | https://birtony.medium.com/breaking-ci-with-dependabot-weekly-telescope-podcast-af9884214187 |  |
+| Anton Biriukov | https://birtony.medium.com/breaking-ci-with-dependabot-weekly-telescope-podcast-af9884214187 | https://birtony.medium.com/weekly-telescope-podcast-7191210f6bb2 |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-5-lots-and-lots-of-writing-5a53 |  |
 | Ilya Zhuravlev |  |  |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/automatically-update-dependencies-3cic |  |
