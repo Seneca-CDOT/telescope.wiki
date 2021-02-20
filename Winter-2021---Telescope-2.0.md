@@ -85,7 +85,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Ilya Zhuravlev |  |  |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/automatically-update-dependencies-3cic |  |
 | Minh Huy Nguyen | https://x7z.net/osd700-5 |  |
-| Chris Pinkney | https://dev.to/chrispinkney/putting-the-micro-in-microbrain-4hp6 |  |
+| Chris Pinkney | https://dev.to/chrispinkney/putting-the-micro-in-microbrain-4hp6 | https://dev.to/chrispinkney/il-meglio-e-l-inimico-del-bene-25f2 |
 | Tony Vu | https://tonyknvu.medium.com/improving-myself-in-the-world-of-react-hooks-fd1b764e1403 |  |
 
 ### Release 1.8
