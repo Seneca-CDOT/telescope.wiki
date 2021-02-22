@@ -78,7 +78,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 ### Release 1.7
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
 |-----------|------------------------|------------------------|
-| Royce Ayroso-Ong | https://roycedev.medium.com/making-my-own-way-19cc762829d5 |  |
+| Royce Ayroso-Ong | https://roycedev.medium.com/making-my-own-way-19cc762829d5 | https://roycedev.medium.com/where-we-are-and-where-to-next-62aa4e47dc1a |
 | Mohammed (Mo) Ahmed |  |  |
 | Anton Biriukov | https://birtony.medium.com/breaking-ci-with-dependabot-weekly-telescope-podcast-af9884214187 | https://birtony.medium.com/weekly-telescope-podcast-7191210f6bb2 |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-5-lots-and-lots-of-writing-5a53 | https://dev.to/hyperthd/dps911-blog-6-1-7-releases-no-more-playing-around-594a |
