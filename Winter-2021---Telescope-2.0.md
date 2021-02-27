@@ -93,7 +93,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 |-----------|------------------------|------------------------|
 | Royce Ayroso-Ong | https://roycedev.medium.com/working-on-the-1-8-release-5cca50c8d9f2 |  |
 | Mohammed (Mo) Ahmed |  |  |
-| Anton Biriukov |  |  |
+| Anton Biriukov | https://birtony.medium.com/weekly-telescope-podcast-2e22d5e00031 |  |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-8-the-possible-existence-of-unseen-microbial-life-aka-undiscovered-posts-cho |  |
 | Ilya Zhuravlev |  |  |
 | Yuan-Hsi Lee |  |  |
