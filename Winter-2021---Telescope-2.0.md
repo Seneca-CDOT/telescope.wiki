@@ -98,7 +98,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Ilya Zhuravlev |  |  |
 | Yuan-Hsi Lee |  |  |
 | Minh Huy Nguyen |  |  |
-| Chris Pinkney |  |  |
+| Chris Pinkney | https://dev.to/chrispinkney/insert-catchy-title-here-5436 |  |
 | Tony Vu |  |  |
 
 ### Release 1.9
