@@ -51,7 +51,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
 |-----------|------------------------|------------------------|
 | Royce Ayroso-Ong | https://roycedev.medium.com/a-new-year-brings-new-change-e78fe965afde | https://roycedev.medium.com/dusting-the-cobwebs-off-docker-d838b38581ee |
-| Mohammed (Mo) Ahmed |  |  |
+| Mohammed (Mo) Ahmed | https://moho472.medium.com/dps911-here-we-go-telescope-28e0b9a51f86 | https://moho472.medium.com/openttc-and-the-love-hate-relationship-of-xml-4244dc703c24 |
 | Anton Biriukov | https://birtony.medium.com/telescope-2-0-thoughts-and-ideas-d75518e8031e | https://birtony.medium.com/shipping-telescope-1-5-what-ive-learned-c3132e89be2a |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-looking-into-the-future-4o3j | https://dev.to/hyperthd/dps911-blog-2-telescope-1-5-ships-my-first-release-4a67 |
 | Ilya Zhuravlev |  |  |
@@ -66,7 +66,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
 |-----------|------------------------|------------------------|
 | Royce Ayroso-Ong | https://roycedev.medium.com/two-steps-forward-one-step-back-b0c105037a04 | https://roycedev.medium.com/keeping-up-with-expectations-213fcc5736e6 |
-| Mohammed (Mo) Ahmed |  |  |
+| Mohammed (Mo) Ahmed | https://moho472.medium.com/npm-issues-yay-legacy-time-8fac1084dab1 | https://moho472.medium.com/loggers-its-audit-time-b8fe046851b2 |
 | Anton Biriukov | https://birtony.medium.com/technical-contributions-to-telescope-weeks-2-3-526a7ca9a4db | https://birtony.medium.com/weekly-telescope-podcast-24f658d3e650 |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-3-more-prs-and-reviews-incoming-28p5 | https://dev.to/hyperthd/dps911-blog-4-ports-are-nearly-done-now-comes-the-real-fun-1557 |
 | Ilya Zhuravlev |  |  |
@@ -79,7 +79,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
 |-----------|------------------------|------------------------|
 | Royce Ayroso-Ong | https://roycedev.medium.com/making-my-own-way-19cc762829d5 | https://roycedev.medium.com/where-we-are-and-where-to-next-62aa4e47dc1a |
-| Mohammed (Mo) Ahmed |  |  |
+| Mohammed (Mo) Ahmed | https://moho472.medium.com/remove-spaces-clear-stuff-in-paragraphs-9e81c8e0370f | https://moho472.medium.com/openttc-subway-service-times-c6a2757e41d7 |
 | Anton Biriukov | https://birtony.medium.com/breaking-ci-with-dependabot-weekly-telescope-podcast-af9884214187 | https://birtony.medium.com/weekly-telescope-podcast-7191210f6bb2 |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-5-lots-and-lots-of-writing-5a53 | https://dev.to/hyperthd/dps911-blog-6-1-7-releases-no-more-playing-around-594a |
 | Ilya Zhuravlev |  |  |
