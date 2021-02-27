@@ -91,7 +91,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 ### Release 1.8
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
 |-----------|------------------------|------------------------|
-| Royce Ayroso-Ong |  |  |
+| Royce Ayroso-Ong | https://roycedev.medium.com/working-on-the-1-8-release-5cca50c8d9f2 |  |
 | Mohammed (Mo) Ahmed |  |  |
 | Anton Biriukov |  |  |
 | Abdulbasid Guled |  |  |
