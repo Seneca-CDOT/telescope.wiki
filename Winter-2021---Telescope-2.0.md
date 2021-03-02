@@ -25,7 +25,7 @@ The 2.0 work will be done by a mix of current and former students, as well as th
 | Mohammed (Mo) Ahmed | @Mohammed Ahmed | [Metropass](https://github.com/Metropass) | https://medium.com/@moho472 |
 | Anton Biriukov | @Anton Biriukov | [birtony](https://github.com/birtony) | https://medium.com/@birtony |
 | Abdulbasid Guled | @Abdulbasid Guled | [HyperTHD](https://github.com/HyperTHD) | https://dev.to/hyperthd |
-| Ilya Zhuravlev | @Ilya Zhuravlev | [izhuravlev](https://github.com/izhuravlev) | https://medium.com/@ilya.zhurik |
+| Ilya Zhuravlev | @Ilya Zhuravlev | [izhuravlev](https://github.com/izhuravlev) | https://ilya-zhurik.medium.com/ |
 | Yuan-Hsi Lee | @Yuan Lee   | [yuanLeeMidori](https://github.com/yuanLeeMidori) | https://dev.to/yuanleemidori |
 | Minh Huy Nguyen | @foxviet| [foxviet](https://github.com/foxviet) | https://x7z.net |
 | Chris Pinkney | @Chris Pinkney | [chrispinkney](https://github.com/chrispinkney) | https://dev.to/chrispinkney |
@@ -69,7 +69,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Mohammed (Mo) Ahmed | https://moho472.medium.com/npm-issues-yay-legacy-time-8fac1084dab1 | https://moho472.medium.com/loggers-its-audit-time-b8fe046851b2 |
 | Anton Biriukov | https://birtony.medium.com/technical-contributions-to-telescope-weeks-2-3-526a7ca9a4db | https://birtony.medium.com/weekly-telescope-podcast-24f658d3e650 |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-3-more-prs-and-reviews-incoming-28p5 | https://dev.to/hyperthd/dps911-blog-4-ports-are-nearly-done-now-comes-the-real-fun-1557 |
-| Ilya Zhuravlev |  |  |
+| Ilya Zhuravlev |  | TBD |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/give-me-more-nextjs-4c9i | [tech contribution](https://dev.to/yuanleemidori/package-version-update-or-not-update-16d8), [project management](https://dev.to/yuanleemidori/how-many-releases-do-we-need-87k) |
 | Minh Huy Nguyen | https://x7z.net/osd700-3 | https://x7z.net/osd700-4 
 | Chris Pinkney | https://dev.to/chrispinkney/an-uneventful-week-as-a-project-maintainer-before-a-crazy-one-1oej | https://dev.to/chrispinkney/blogpost-968-b-2j74 |
@@ -82,7 +82,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Mohammed (Mo) Ahmed | https://moho472.medium.com/remove-spaces-clear-stuff-in-paragraphs-9e81c8e0370f | https://moho472.medium.com/openttc-subway-service-times-c6a2757e41d7 |
 | Anton Biriukov | https://birtony.medium.com/breaking-ci-with-dependabot-weekly-telescope-podcast-af9884214187 | https://birtony.medium.com/weekly-telescope-podcast-7191210f6bb2 |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-5-lots-and-lots-of-writing-5a53 | https://dev.to/hyperthd/dps911-blog-6-1-7-releases-no-more-playing-around-594a |
-| Ilya Zhuravlev |  |  |
+| Ilya Zhuravlev | TBD | TBD |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/automatically-update-dependencies-3cic | https://dev.to/yuanleemidori/update-dependencies-by-human-and-dependabot-5b4d |
 | Minh Huy Nguyen | https://x7z.net/osd700-5 | https://x7z.net/osd700-6 |
 | Chris Pinkney | https://dev.to/chrispinkney/putting-the-micro-in-microbrain-4hp6 | https://dev.to/chrispinkney/il-meglio-e-l-inimico-del-bene-25f2 |
@@ -95,7 +95,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Mohammed (Mo) Ahmed |  |  |
 | Anton Biriukov | https://birtony.medium.com/weekly-telescope-podcast-2e22d5e00031 |  |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-8-the-possible-existence-of-unseen-microbial-life-aka-undiscovered-posts-cho |  |
-| Ilya Zhuravlev |  |  |
+| Ilya Zhuravlev | https://ilya-zhurik.medium.com/hello-again-94df64c90926 |  |
 | Yuan-Hsi Lee |  |  |
 | Minh Huy Nguyen |  |  |
 | Chris Pinkney | https://dev.to/chrispinkney/insert-catchy-title-here-5436 |  |
