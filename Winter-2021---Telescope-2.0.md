@@ -69,7 +69,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Mohammed (Mo) Ahmed | https://moho472.medium.com/npm-issues-yay-legacy-time-8fac1084dab1 | https://moho472.medium.com/loggers-its-audit-time-b8fe046851b2 |
 | Anton Biriukov | https://birtony.medium.com/technical-contributions-to-telescope-weeks-2-3-526a7ca9a4db | https://birtony.medium.com/weekly-telescope-podcast-24f658d3e650 |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-3-more-prs-and-reviews-incoming-28p5 | https://dev.to/hyperthd/dps911-blog-4-ports-are-nearly-done-now-comes-the-real-fun-1557 |
-| Ilya Zhuravlev |  | TBD |
+| Ilya Zhuravlev |  | https://ilya-zhurik.medium.com/bye-gatsby-episode-1-3fd63db08aa1 |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/give-me-more-nextjs-4c9i | [tech contribution](https://dev.to/yuanleemidori/package-version-update-or-not-update-16d8), [project management](https://dev.to/yuanleemidori/how-many-releases-do-we-need-87k) |
 | Minh Huy Nguyen | https://x7z.net/osd700-3 | https://x7z.net/osd700-4 
 | Chris Pinkney | https://dev.to/chrispinkney/an-uneventful-week-as-a-project-maintainer-before-a-crazy-one-1oej | https://dev.to/chrispinkney/blogpost-968-b-2j74 |
