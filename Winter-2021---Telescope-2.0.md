@@ -99,7 +99,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Yuan-Hsi Lee |  |  |
 | Minh Huy Nguyen |  |  |
 | Chris Pinkney | https://dev.to/chrispinkney/insert-catchy-title-here-5436 |  |
-| Tony Vu |  |  |
+| Tony Vu | https://tonyknvu.medium.com/first-solo-attempt-in-the-world-of-microservices-b99bfbc2d502 |  |
 
 ### Release 1.9
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
