@@ -82,7 +82,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Mohammed (Mo) Ahmed | https://moho472.medium.com/remove-spaces-clear-stuff-in-paragraphs-9e81c8e0370f | https://moho472.medium.com/openttc-subway-service-times-c6a2757e41d7 |
 | Anton Biriukov | https://birtony.medium.com/breaking-ci-with-dependabot-weekly-telescope-podcast-af9884214187 | https://birtony.medium.com/weekly-telescope-podcast-7191210f6bb2 |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-5-lots-and-lots-of-writing-5a53 | https://dev.to/hyperthd/dps911-blog-6-1-7-releases-no-more-playing-around-594a |
-| Ilya Zhuravlev | TBD | TBD |
+| Ilya Zhuravlev | https://ilya-zhurik.medium.com/bye-gatsby-episode-2-ce808cf18c9d | TBD |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/automatically-update-dependencies-3cic | https://dev.to/yuanleemidori/update-dependencies-by-human-and-dependabot-5b4d |
 | Minh Huy Nguyen | https://x7z.net/osd700-5 | https://x7z.net/osd700-6 |
 | Chris Pinkney | https://dev.to/chrispinkney/putting-the-micro-in-microbrain-4hp6 | https://dev.to/chrispinkney/il-meglio-e-l-inimico-del-bene-25f2 |
