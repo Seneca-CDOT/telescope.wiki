@@ -96,7 +96,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Anton Biriukov | https://birtony.medium.com/weekly-telescope-podcast-2e22d5e00031 |  |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-8-the-possible-existence-of-unseen-microbial-life-aka-undiscovered-posts-cho |  |
 | Ilya Zhuravlev | https://ilya-zhurik.medium.com/hello-again-94df64c90926 |  |
-| Yuan-Hsi Lee |  |  |
+| Yuan-Hsi Lee | https://dev.to/yuanleemidori/telescope-1-8-release-2ho0 |  |
 | Minh Huy Nguyen |  |  |
 | Chris Pinkney | https://dev.to/chrispinkney/insert-catchy-title-here-5436 |  |
 | Tony Vu | https://tonyknvu.medium.com/first-solo-attempt-in-the-world-of-microservices-b99bfbc2d502 |  |
