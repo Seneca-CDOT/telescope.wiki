@@ -91,7 +91,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 ### Release 1.8
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
 |-----------|------------------------|------------------------|
-| Royce Ayroso-Ong | https://roycedev.medium.com/working-on-the-1-8-release-5cca50c8d9f2 |  |
+| Royce Ayroso-Ong | https://roycedev.medium.com/working-on-the-1-8-release-5cca50c8d9f2 | https://roycedev.medium.com/tinkering-with-ui-d5c12c7024a4 |
 | Mohammed (Mo) Ahmed |  |  |
 | Anton Biriukov | https://birtony.medium.com/weekly-telescope-podcast-2e22d5e00031 |  |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-8-the-possible-existence-of-unseen-microbial-life-aka-undiscovered-posts-cho | https://dev.to/hyperthd/dps911-blog-9-the-joy-of-writing-services-2436 |
