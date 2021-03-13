@@ -98,7 +98,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Ilya Zhuravlev | https://ilya-zhurik.medium.com/hello-again-94df64c90926 |  |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/telescope-1-8-release-2ho0 |  |
 | Minh Huy Nguyen |  |  |
-| Chris Pinkney | https://dev.to/chrispinkney/insert-catchy-title-here-5436 |  |
+| Chris Pinkney | https://dev.to/chrispinkney/insert-catchy-title-here-5436 | https://dev.to/chrispinkney/the-shippening-part-1-8-micro-madness-517p |
 | Tony Vu | https://tonyknvu.medium.com/first-solo-attempt-in-the-world-of-microservices-b99bfbc2d502 |  |
 
 ### Release 1.9
