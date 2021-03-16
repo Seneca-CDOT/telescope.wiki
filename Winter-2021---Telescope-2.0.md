@@ -27,7 +27,7 @@ The 2.0 work will be done by a mix of current and former students, as well as th
 | Abdulbasid Guled | @Abdulbasid Guled | [HyperTHD](https://github.com/HyperTHD) | https://dev.to/hyperthd |
 | Ilya Zhuravlev | @Ilya Zhuravlev | [izhuravlev](https://github.com/izhuravlev) | https://ilya-zhurik.medium.com/ |
 | Yuan-Hsi Lee | @Yuan Lee   | [yuanLeeMidori](https://github.com/yuanLeeMidori) | https://dev.to/yuanleemidori |
-| Minh Huy Nguyen | @foxviet| [foxviet](https://github.com/foxviet) | https://x7z.net |
+| Huy Nguyen | @huynguyez | [huynguyez](https://github.com/huynguyez) | https://x7z.net |
 | Chris Pinkney | @Chris Pinkney | [chrispinkney](https://github.com/chrispinkney) | https://dev.to/chrispinkney |
 | Tony Vu | @Tony Vu | [tonyvugithub](https://github.com/tonyvugithub) | https://medium.com/@tonyknvu |
 | Pedro Fonseca | @Pedro Fonseca | [PedroFonsecaDEV](https://github.com/PedroFonsecaDEV) | https://medium.com/@pedrofonsecadev |
@@ -97,7 +97,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-8-the-possible-existence-of-unseen-microbial-life-aka-undiscovered-posts-cho | https://dev.to/hyperthd/dps911-blog-9-the-joy-of-writing-services-2436 |
 | Ilya Zhuravlev | https://ilya-zhurik.medium.com/hello-again-94df64c90926 |  |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/telescope-1-8-release-2ho0 | https://dev.to/yuanleemidori/telescope-1-8-release-6j |
-| Minh Huy Nguyen |  |  |
+| Minh Huy Nguyen | https://x7z.net/osd700-7 | https://x7z.net/osd700-8 |
 | Chris Pinkney | https://dev.to/chrispinkney/insert-catchy-title-here-5436 | https://dev.to/chrispinkney/the-shippening-part-1-8-micro-madness-517p |
 | Tony Vu | https://tonyknvu.medium.com/first-solo-attempt-in-the-world-of-microservices-b99bfbc2d502 | https://tonyknvu.medium.com/working-on-feedbacks-and-improve-my-service-f7510803fdbb https://tonyknvu.medium.com/mock-it-until-it-is-real-enough-98ddd4ceb1c4|
 
