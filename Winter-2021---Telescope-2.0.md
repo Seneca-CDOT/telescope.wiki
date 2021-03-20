@@ -106,7 +106,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 |-----------|------------------------|------------------------|
 | Royce Ayroso-Ong | https://roycedev.medium.com/iterative-progress-eaa0c53c3209 |  |
 | Mohammed (Mo) Ahmed |  |  |
-| Anton Biriukov |  |  |
+| Anton Biriukov | https://birtony.medium.com/search-engine-optimization-with-next-js-7cf0ac6e8f45 |  |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-9-services-services-services-3odl |  |
 | Ilya Zhuravlev |  |  |
 | Yuan-Hsi Lee |  |  |
