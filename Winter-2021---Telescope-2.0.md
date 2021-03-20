@@ -104,7 +104,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 ### Release 1.9
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
 |-----------|------------------------|------------------------|
-| Royce Ayroso-Ong |  |  |
+| Royce Ayroso-Ong | https://roycedev.medium.com/iterative-progress-eaa0c53c3209 |  |
 | Mohammed (Mo) Ahmed |  |  |
 | Anton Biriukov |  |  |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-9-services-services-services-3odl |  |
