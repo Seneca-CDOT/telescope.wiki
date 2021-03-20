@@ -107,7 +107,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Royce Ayroso-Ong |  |  |
 | Mohammed (Mo) Ahmed |  |  |
 | Anton Biriukov |  |  |
-| Abdulbasid Guled |  |  |
+| Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-9-services-services-services-3odl |  |
 | Ilya Zhuravlev |  |  |
 | Yuan-Hsi Lee |  |  |
 | Minh Huy Nguyen |  |  |
