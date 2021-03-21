@@ -109,7 +109,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Anton Biriukov | https://birtony.medium.com/search-engine-optimization-with-next-js-7cf0ac6e8f45 |  |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-9-services-services-services-3odl |  |
 | Ilya Zhuravlev |  |  |
-| Yuan-Hsi Lee |  |  |
+| Yuan-Hsi Lee | https://dev.to/yuanleemidori/what-are-users-thinking-1jk9 |  |
 | Minh Huy Nguyen |  |  |
 | Chris Pinkney | https://dev.to/chrispinkney/perseverance-43a1 |  |
 | Tony Vu |  |  |
