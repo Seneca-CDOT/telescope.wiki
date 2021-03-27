@@ -101,7 +101,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Chris Pinkney | https://dev.to/chrispinkney/insert-catchy-title-here-5436 | https://dev.to/chrispinkney/the-shippening-part-1-8-micro-madness-517p |
 | Tony Vu | https://tonyknvu.medium.com/first-solo-attempt-in-the-world-of-microservices-b99bfbc2d502 | https://tonyknvu.medium.com/working-on-feedbacks-and-improve-my-service-f7510803fdbb https://tonyknvu.medium.com/mock-it-until-it-is-real-enough-98ddd4ceb1c4|
 
-### Release 1.9
+### Release 1.9.1
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
 |-----------|------------------------|------------------------|
 | Royce Ayroso-Ong | https://roycedev.medium.com/iterative-progress-eaa0c53c3209 |  |
@@ -111,7 +111,20 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Ilya Zhuravlev |  |  |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/what-are-users-thinking-1jk9 |  |
 | Minh Huy Nguyen |  |  |
-| Chris Pinkney | https://dev.to/chrispinkney/perseverance-43a1 |  |
+| Chris Pinkney | https://dev.to/chrispinkney/perseverance-43a1 | https://dev.to/chrispinkney/another-week-1301 |
+| Tony Vu |  |  |
+
+### Release 1.9.5
+|Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
+|-----------|------------------------|------------------------|
+| Royce Ayroso-Ong |  |  |
+| Mohammed (Mo) Ahmed |  |  |
+| Anton Biriukov |  |  |
+| Abdulbasid Guled |  |  |
+| Ilya Zhuravlev |  |  |
+| Yuan-Hsi Lee |  |  |
+| Minh Huy Nguyen |  |  |
+| Chris Pinkney |  |  |
 | Tony Vu |  |  |
 
 ### Release 2.0
