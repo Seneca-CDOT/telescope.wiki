@@ -112,7 +112,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/what-are-users-thinking-1jk9 | https://dev.to/yuanleemidori/user-accessibility-and-developer-experience-251g |
 | Minh Huy Nguyen | https://x7z.net/osd700-9 | https://x7z.net/osd700-92 |
 | Chris Pinkney | https://dev.to/chrispinkney/perseverance-43a1 | https://dev.to/chrispinkney/another-week-1301 |
-| Tony Vu |  |  |
+| Tony Vu | https://tonyknvu.medium.com/dark-theme-as-an-essential-factor-to-developers-success-14939be5e267 |  |
 
 ### Release 1.9.5
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
