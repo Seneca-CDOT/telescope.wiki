@@ -68,7 +68,18 @@ Pull Request [#2005]:
 - Custom CSS allows for our style but trades the benefit of active maintenance from Material.UI
 - Abdul will work with Minh on a solution
 - Our current search design is not good on Mobile, a new design needs to be implemented
-- Minh Huy's design allows for more use out of Elastic Search (e.g. searching within a date range)
+- Twitter's advanced serach design allows for more use out of Elastic Search (e.g. searching within a date range)
+
+Pull Request [#1826]:
+- WIP
+- Bug needs to be filed 
+- Waiting on Calvin to get back to the reviews
+
+Pull Request [#1802]:
+- Ilya will start working on it
+
+
+
 
 
 
