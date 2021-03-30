@@ -47,6 +47,32 @@ Pull Request [#2026]:
 
 Pull Request [#2022]:
 - Possible move to Satellite?
+- Let Chris finish the PR and push it before extracting it to Satellite
+
+Pull Request [#2020]:
+- Decided to close the PR and simply modify the existing environment setup documents
+
+Pull Request [#2012]:
+- Blocked on waiting for a PR, but it is a quick fix
+
+Pull Request [#2011]:
+- Anton will review and comment on the chore
+
+Pull Request [#2000]:
+- Just needs another approval and it will be good to go
+- Abdul will review since he says the original issue is still not fixed
+
+Pull Request [#2005]:
+- Minh Huy is unsure whether his work is in the right direction
+- Doesn't want to use Material.UI as suggested because it looks like a dropdown menu (not the intended look)
+- Custom CSS allows for our style but trades the benefit of active maintenance from Material.UI
+- Abdul will work with Minh on a solution
+- Our current search design is not good on Mobile, a new design needs to be implemented
+- Minh Huy's design allows for more use out of Elastic Search (e.g. searching within a date range)
+
+
+
+
 
 
 
