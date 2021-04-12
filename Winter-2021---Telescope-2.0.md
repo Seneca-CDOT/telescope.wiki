@@ -122,7 +122,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Anton Biriukov |  |  |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-11-the-importance-of-patience-31ld | https://dev.to/hyperthd/dps911-blog-12-the-beginning-of-the-end-2pic |
 | Ilya Zhuravlev |  |  |
-| Yuan-Hsi Lee | https://dev.to/yuanleemidori/prepare-for-telescope-2-0-em8 |  |
+| Yuan-Hsi Lee | https://dev.to/yuanleemidori/prepare-for-telescope-2-0-em8 | https://dev.to/yuanleemidori/first-attempt-at-intersection-observer-129i |
 | Minh Huy Nguyen |  |  |
 | Chris Pinkney | https://dev.to/chrispinkney/this-horrifying-force-the-desire-to-merge-3gg8 | https://dev.to/chrispinkney/human-murmuration-4h8l |
 | Tony Vu |  |  |
