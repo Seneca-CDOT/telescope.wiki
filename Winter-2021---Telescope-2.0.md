@@ -125,7 +125,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/prepare-for-telescope-2-0-em8 | https://dev.to/yuanleemidori/first-attempt-at-intersection-observer-129i |
 | Minh Huy Nguyen | https://x7z.net/osd700-101 | https://x7z.net/osd700-102 |
 | Chris Pinkney | https://dev.to/chrispinkney/this-horrifying-force-the-desire-to-merge-3gg8 | https://dev.to/chrispinkney/human-murmuration-4h8l |
-| Tony Vu |  |  |
+| Tony Vu | https://tonyknvu.medium.com/second-attempt-in-pwa-success-well-kind-of-2f4a8938e9a3 |  |
 
 ### Release 2.0
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
