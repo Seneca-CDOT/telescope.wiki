@@ -130,7 +130,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 ### Release 2.0
 |Name       | Week 1 Blog Post (URL) | Week 2 Blog Post (URL) |
 |-----------|------------------------|------------------------|
-| Royce Ayroso-Ong |  |  |
+| Royce Ayroso-Ong | https://roycedev.medium.com/returning-to-where-it-all-began-1a8fa836f2ba |  |
 | Mohammed (Mo) Ahmed |  |  |
 | Anton Biriukov |  |  |
 | Abdulbasid Guled |  |  |
