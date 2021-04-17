@@ -137,5 +137,5 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Ilya Zhuravlev |  |  |
 | Yuan-Hsi Lee |  |  |
 | Minh Huy Nguyen |  |  |
-| Chris Pinkney |  |  |
+| Chris Pinkney | https://dev.to/chrispinkney/dawn-of-the-final-week-again-ee6 |  |
 | Tony Vu |  |  |
