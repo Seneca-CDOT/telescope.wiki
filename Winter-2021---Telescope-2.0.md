@@ -135,7 +135,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Anton Biriukov |  |  |
 | Abdulbasid Guled |  |  |
 | Ilya Zhuravlev |  |  |
-| Yuan-Hsi Lee |  |  |
+| Yuan-Hsi Lee | https://dev.to/yuanleemidori/keep-working-on-accessibility-5176 |  |
 | Minh Huy Nguyen |  |  |
 | Chris Pinkney | https://dev.to/chrispinkney/dawn-of-the-final-week-again-ee6 |  |
 | Tony Vu |  |  |
