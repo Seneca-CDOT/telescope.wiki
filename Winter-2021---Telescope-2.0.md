@@ -138,4 +138,4 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/keep-working-on-accessibility-5176 |  |
 | Minh Huy Nguyen |  |  |
 | Chris Pinkney | https://dev.to/chrispinkney/dawn-of-the-final-week-again-ee6 |  |
-| Tony Vu |  |  |
+| Tony Vu | https://tonyknvu.medium.com/telescope-2021-a-pwa-2019f4f88533 |  |
