@@ -136,6 +136,6 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-13-one-more-step-until-the-finish-line-2b79 |  |
 | Ilya Zhuravlev |  |  |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/keep-working-on-accessibility-5176 |  |
-| Minh Huy Nguyen |  |  |
+| Minh Huy Nguyen | https://x7z.net/osd700-111 | https://x7z.net/osd700-112 |
 | Chris Pinkney | https://dev.to/chrispinkney/dawn-of-the-final-week-again-ee6 |  |
 | Tony Vu | https://tonyknvu.medium.com/telescope-2021-a-pwa-2019f4f88533 | https://tonyknvu.medium.com/taking-new-initiative-in-open-source-development-313a673bce8d |
