@@ -132,7 +132,7 @@ A number of students have contributed significantly to Telescope's 1.0, and are 
 |-----------|------------------------|------------------------|
 | Royce Ayroso-Ong | https://roycedev.medium.com/returning-to-where-it-all-began-1a8fa836f2ba |  |
 | Mohammed (Mo) Ahmed |  |  |
-| Anton Biriukov |  |  |
+| Anton Biriukov |  | https://birtony.medium.com/telescope-2-0-18a3aed9a3cd |
 | Abdulbasid Guled | https://dev.to/hyperthd/dps911-blog-13-one-more-step-until-the-finish-line-2b79 |  |
 | Ilya Zhuravlev |  |  |
 | Yuan-Hsi Lee | https://dev.to/yuanleemidori/keep-working-on-accessibility-5176 |  |
