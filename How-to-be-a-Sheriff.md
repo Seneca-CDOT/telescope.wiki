@@ -25,7 +25,9 @@ The single most important responsibility of a Sheriff is to be available to the 
 - Helping with git issues (e.g., squashing, rebasing)
 - Making sure that CI is green.  If something breaks, Sheriffs file issues and help lead an investigation, pulling in whoever the experts are in a particular area.
 - Backing-out changes that can't be fixed (i.e., `git revert`).  Sheriffs make sure that the rest of the team isn't blocked on a failed push or CI build.
+- Helping to communicate changes to the team when a breaking change lands (e.g., being able to point devs to docs or PRs that help explain how to adjust their environment/code to recent changes on `master`).
+- Running meetings, including weekly triage. This includes documenting the outcomes of these meetings.
 
-If something goes wrong, the Sheriff is the one to call on first.
+If something goes wrong, the Sheriff is the one to call on first. Sheriffs know what's landed recently, and what's about to land, and can talk about the state of the tree at any point.
 
 Sheriffs are encouraged to change their Slack name to add "Sheriff", so that devs can quickly find them when needed.  They can also pin communication to the #telescope channel, indicating who is on-call.
