@@ -1,12 +1,12 @@
 ## Overview
 
-Sheriffs help steward and manage the project's infrastructure and make sure that the team can function optimally.  Their primary role is to help developers shepherd their code through the review process so that it can be landed cleanly, and to do so without breaking any tests, CI automation, or infrastructure.  While Telescope is a community effort, the Sheriffs play a crucial role in helping to maintain quality, keep operations running smoothly, and to help deal with fallout from any unexpected situations.
+Sheriffs help steward and manage the project's infrastructure, and make sure that the team can function optimally at all times.  Their primary role is to help developers shepherd their code through the review process so that it can be landed cleanly, and to do so without breaking any tests, CI automation, or infrastructure.
 
-At any given time, two Sheriffs are on-call, with a third on backup as needed.  We always maintain at least two so that we can get changes and reviews done quickly if necessary.
-
-Sheriffs are encouraged to change their Slack name to add "Sheriff", so that devs can quickly find them when needed.  They can also pin communication to the #telescope channel, indicating who is on-call.
+While Telescope is a community effort, the Sheriffs play a crucial role in helping to maintain quality, keep operations running smoothly, and to help deal with fallout from any unexpected situations.  Sheriffs aren't "in charge" or responsible for fixing any problem.  Instead, they are our first line of defense, helping to shine a light on problems, coordinate efforts to make fixes, and helping to make decisions quickly.
 
 ## Schedule
+
+At any given time, two Sheriffs are on-call, with a third on backup as needed.  We always maintain at least two so that we can get changes and reviews done quickly if necessary.
 
 The current [Sheriff Schedule is located in the Winter 2022 Telescope 3.0 page](https://github.com/Seneca-CDOT/telescope/wiki/Winter-2022---Telescope-3.0#sheriff-schedule).  Everyone on the team is required to take regular rotations as one of the Sheriffs.  If you haven't already done so, please add your name to the schedule so that it is full.
 
@@ -27,3 +27,5 @@ The single most important responsibility of a Sheriff is to be available to the 
 - Backing-out changes that can't be fixed (i.e., `git revert`).  Sheriffs make sure that the rest of the team isn't blocked on a failed push or CI build.
 
 If something goes wrong, the Sheriff is the one to call on first.
+
+Sheriffs are encouraged to change their Slack name to add "Sheriff", so that devs can quickly find them when needed.  They can also pin communication to the #telescope channel, indicating who is on-call.
