@@ -1,0 +1,131 @@
+# Winter 2022 - Telescope 3.0
+
+The Seneca community develops and maintains the Telescope project. Over the past few years, this has included managing and shipping major releases [1.0](https://blog.humphd.org/telescope-1-0-0-or-dave-is-once-again-asking-for-a-blog/) and [2.0](https://blog.humphd.org/telescope-2-0/) via the DPS911 and OSD700 course.  During the Winter 2022 semester, we will continue this trend, as we work on shipping Telescope [versions 2.5 through 3.0](https://github.com/Seneca-CDOT/telescope/milestones?direction=asc&sort=due_date&state=open).
+
+## Milestones
+
+We will be doing a release roughly every two weeks on a Thursday:
+
+1. [2.5 Release](https://github.com/Seneca-CDOT/telescope/milestone/11) Jan 20, 2022
+1. [2.6 Release](https://github.com/Seneca-CDOT/telescope/milestone/12) Feb 3, 2022
+1. [2.7 Release](https://github.com/Seneca-CDOT/telescope/milestone/13) Feb 17, 2022
+1. [2.8 Release](https://github.com/Seneca-CDOT/telescope/milestone/14) Mar 10, 2022
+1. [2.9 Release](https://github.com/Seneca-CDOT/telescope/milestone/15) Mar 24, 2022
+1. [3.0-alpha Release](https://github.com/Seneca-CDOT/telescope/milestone/16) Apr 7, 2022
+1. [3.0 Release](https://github.com/Seneca-CDOT/telescope/milestone/17) Apr 21, 2022
+
+## Sheriff Schedule
+
+Each week, two people are put on-call as Sheriff, overseeing the project's issues, PRs, CI, infrastructure, and leading meetings.  A third backup Sheriff is also available in case of illness or other circumstances.
+
+Everyone on the team is required to take regular rotations as Sheriff and Backup, please sign-up and make sure every slot is filled.
+
+| Week | Date   | Sheriff        | Sheriff        | Backup         |
+|------|--------|----------------|----------------|----------------|
+|1     | Jan 10 | David Humphrey |                |                |
+|2     | Jan 17 |                |                | David Humphrey |
+|3     | Jan 24 |                |                |                |
+|4     | Jan 31 |                |                |                |          
+|5     | Feb 7  |                |                |                |          
+|6     | Feb 14 |                |                |                |          
+|7     | Feb 21 |                |                |                |          
+|Study Week  | Feb 28 |                |                |                |          
+|8     | Mar 7  |                |                |                |          
+|9     | Mar 14 |                |                |                |          
+|10    | Mar 21 |                |                |                |          
+|11    | Mar 28 |                |                |                |          
+|12    | Apr 4  |                |                |                |          
+|13    | Apr 11 |                |                |                |          
+|14    | Apr 18 |                |                |                |          
+
+## People
+
+The 3.0 development work will be done by a mix of current and former students, as well as through community contributions.  If you are actively contributing to Telescope, please add your name to the table below.
+
+| Name           | AKA  | Slack Username | GitHub                             | Blog                    |
+|----------------|------|----------------|------------------------------------|-------------------------|
+| David Humphrey | Dave | @humphd        |[humphd](https://github.com/humphd) | https://blog.humphd.org |
+|Gerardo Enrique Arriaga Rendon| Jerry | @Jerry | [JerryHue](https://github.com/JerryHue) | https://dev.to/jerryhue |
+| Joel Azwar | | @Joel Azwar | [joelazwar](https://github.com/joelazwar) | https://joelazwaros.blogspot.com/ |
+| Diana Belokon | | @Diana B. | [dbelokon](https://github.com/dbelokon) | https://dev.to/belokond |
+| Duc Bui Manh | | @Duc Bui Manh | [Dukemanh](https://github.com/Dukemanh) | https://dev.to/dukemanh |
+| Xiongye Jiang | Derek | @Xiongye Jiang  | [Derekjxy](https://github.com/Derekjxy) | https://dev.to/derekjxy |
+| Suhhee Kim | | @Suhhee Kim | [suhhee1011](https://github.com/suhhee1011) | https://dev.to/suhhee1011 |
+| Roxanne Lee | | @Roxanne Lee | [rclee91](https://github.com/rclee91) | https://medium.com/@Roxanne.Lee |
+| James Mai | | @James Mai | [BeAmazedVariable](https://github.com/BeAmazedVariable) | https://dev.to/beamazedvariable |   
+| Francesco Menghi | | @Francesco | [menghif](https://github.com/menghif) | https://dev.to/menghif |
+| Amasia Nalbandian | | @Amasia | [AmasiaNalbandian](https://github.com/AmasiaNalbandian) | https://dev.to/amasianalbandian |
+| Hung Nguyen | | @Hung Nguyen | [nguyenhung15913](https://github.com/nguyenhung15913) | https://dev.to/nguyenhung15913 |
+| Minh Quan Nguyen | Luke | @Luke Nguyen | [mqnguyen5](https://github.com/mqnguyen5) | https://dev.to/mqnguyen |
+| Minh Hang Nguyen | Jenny | @Minh Hang Nguyen | [minhhang107](https://github.com/minhhang107) | https://dev.to/minhhang107 |
+| Tue Nguyen | | @Tue Nguyen | [TueNguyen2911](https://github.com/TueNguyen2911) | https://dev.to/tuenguyen2911_67 |
+| Manan Patel | | @Manan311 | [Manan311](https://github.com/Manan311) | https://manan-patels-blog.blogspot.com/ |
+| Emily Phan | | @Emily | [hphan9](https://github.com/hphan9) | https://dev.to/hphan9 |
+| Tim Roberts | | @Tim Roberts| [TDDR](https://github.com/TDDR) | https://dps909tddr.tech.blog |
+| Omid Rokay | Ahmad | @Ahmad Rokay | [a-rokay](https://github.com/a-rokay) | https://dev.to/ar |
+| Alex Romanova | | @Alex Romanova / Sirinoks | [sirinoks](https://github.com/sirinoks) | https://dev.to/sirinoks |  
+| Anatoliy Serputov | | @Anatoliy Serputov | [aserputov](https://github.com/aserputov) | https://medium.com/@aserputov | 
+| Thanh Cong Van | Steven | @Thanh Van | [tcvan0707](https://github.com/tcvan0707) | https://dev.to/tcvan0707 |
+| Kevan Yang |  | @Kevan Yang | [Kevan-Y](https://github.com/Kevan-Y) | https://dev.to/pandanoxes |
+| Luigi Zaccagnini | | @Luigi Zaccagnini | [LuigiZaccagnini](https://github.com/LuigiZaccagnini) | https://dev.to/luigizaccagnini |
+
+## Alumni
+
+A number of students have contributed significantly to Telescope's 1.0 and 2.0 releases, and are either still actively involved, or contribute sporadically.  These people are a tremendous resource, since they know so much about the existing code (e.g., for questions, reviews, etc):
+
+|Name       |Slack Username | GitHub                             |Blog        |
+|-----------|---------------|------------------------------------|------------|
+| Ana Garcia| @A Garcia     | [agarcia-caicedo](https://github.com/agarcia-caicedo) | https://semortea.wordpress.com |
+| Josue Quilon Barrios | @Josue | [manekenpix](https://github.com/manekenpix) | https://whataboutopensource.blogspot.com/ |
+| Calvin Ho | @c3ho | [c3ho](https://github.com/c3ho) | https://c3ho.blogspot.com/ |
+| Ray Gervais | @RayGervais | [raygervais](https://github.com/raygervais) | https://raygervais.dev/articles/ |
+| James Inkster | @James Inkster | [grommers00](https://github.com/grommers00) | https://grommers.wordpress.com/ |
+| Cindy Le | @Cindy Le | [cindyledev](https://github.com/cindyledev) | https://cindyledev.wordpress.com/ |
+| Matthew Clifford | @smilegodly | [smilegodly](https://github.com/smilegodly) | https://awesomeresponsibility.wordpress.com/ |
+| Royce Ayroso-Ong | @Royce   |[rjayroso](https://github.com/rjayroso) | https://medium.com/@roycedev |
+| Mohammed (Mo) Ahmed | @Mohammed Ahmed | [Metropass](https://github.com/Metropass) | https://medium.com/@moho472 |
+| Anton Biriukov | @Anton Biriukov | [birtony](https://github.com/birtony) | https://medium.com/@birtony |
+| Abdulbasid Guled | @Abdulbasid Guled | [HyperTHD](https://github.com/HyperTHD) | https://dev.to/hyperthd |
+| Ilya Zhuravlev | @Ilya Zhuravlev | [izhuravlev](https://github.com/izhuravlev) | https://ilya-zhurik.medium.com/ |
+| Yuan-Hsi Lee | @Yuan Lee   | [yuanLeeMidori](https://github.com/yuanLeeMidori) | https://dev.to/yuanleemidori |
+| Huy Nguyen | @huynguyez | [huynguyez](https://github.com/huynguyez) | https://x7z.net |
+| Chris Pinkney | @Chris Pinkney | [chrispinkney](https://github.com/chrispinkney) | https://dev.to/chrispinkney |
+| Tony Vu | @Tony Vu | [tonyvugithub](https://github.com/tonyvugithub) | https://medium.com/@tonyknvu |
+| Pedro Fonseca | @Pedro Fonseca | [PedroFonsecaDEV](https://github.com/PedroFonsecaDEV) | https://medium.com/@pedrofonsecadev |
+
+## OSD700/DPS911 Submissions
+
+### Release 2.5
+
+| Name      | Blog Posts (URLs) | PRs (URLs) |
+|-----------|-------------------|------------|
+
+### Release 2.6
+
+| Name      | Blog Posts (URLs) | PRs (URLs) |
+|-----------|-------------------|------------|
+
+### Release 2.7
+
+| Name      | Blog Posts (URLs) | PRs (URLs) |
+|-----------|-------------------|------------|
+
+### Release 2.8
+
+| Name      | Blog Posts (URLs) | PRs (URLs) |
+|-----------|-------------------|------------|
+
+### Release 2.9
+
+| Name      | Blog Posts (URLs) | PRs (URLs) |
+|-----------|-------------------|------------|
+
+### Release 3.0-alpha
+
+| Name      | Blog Posts (URLs) | PRs (URLs) |
+|-----------|-------------------|------------|
+
+### Release 3.0
+
+| Name      | Blog Posts (URLs) | PRs (URLs) |
+|-----------|-------------------|------------|
