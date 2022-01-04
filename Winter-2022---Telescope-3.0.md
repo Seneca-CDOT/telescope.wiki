@@ -76,7 +76,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 |Name       |Slack Username | GitHub                             |Blog        |
 |-----------|---------------|------------------------------------|------------|
 | Ana Garcia| @A Garcia     | [agarcia-caicedo](https://github.com/agarcia-caicedo) | https://semortea.wordpress.com |
-| Josue Quilon Barrios | @Josue | [manekenpix](https://github.com/manekenpix) | https://whataboutopensource.blogspot.com/ |
+| Josue Quilon Barrios | @Josue | [manekenpix](https://github.com/manekenpix) | https://dev.to/manekenpix |
 | Calvin Ho | @c3ho | [c3ho](https://github.com/c3ho) | https://c3ho.blogspot.com/ |
 | Ray Gervais | @RayGervais | [raygervais](https://github.com/raygervais) | https://raygervais.dev/articles/ |
 | James Inkster | @James Inkster | [grommers00](https://github.com/grommers00) | https://grommers.wordpress.com/ |
