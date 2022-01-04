@@ -10,6 +10,8 @@ We need to help keep the Telescope project in a healthy state.  This needs to ha
 
 # Ideas for Running the Weekly Meeting 
 
+Each week we hold a Triage Meeting.  The meeting is run by the [Sheriffs](https://github.com/Seneca-CDOT/telescope/wiki/How-to-be-a-Sheriff), who also record notes about attendance, what was discussed, and any decisions that were made (e.g., who is working on what?).
+
 ## Roles
 
 - One person should be in charge of taking notes, which need to be made public at the end of the meeting (e.g., in the wiki)
