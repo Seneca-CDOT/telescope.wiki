@@ -3,12 +3,16 @@ Welcome to the Telescope wiki!
 ## General
 - [How to Run a Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/How-To-Run-a-Triage-Meeting)
 - [How to Review Pull Requests](https://github.com/Seneca-CDOT/telescope/wiki/How-to-Review-Pull-Requests)
+- [How to be a Sheriff](https://github.com/Seneca-CDOT/telescope/wiki/How-to-be-a-Sheriff)
+
+## Winter 2022 (Telescope 2.5 - 3.0)
+- [Winter 2022 - Telescope 3.0](https://github.com/Seneca-CDOT/telescope/wiki/Winter-2022---Telescope-3.0)
+- [Telescope 3.0 Planning](https://github.com/Seneca-CDOT/telescope/discussions/2586)
 
 ## Winter 2021 (Telescope 1.5 - 2.0)
 - [Winter 2021 - Telescope 2.0](https://github.com/Seneca-CDOT/telescope/wiki/Winter-2021---Telescope-2.0)
 - [Telescope 2.0 Planning](https://github.com/Seneca-CDOT/telescope/wiki/Telescope-2.0-Planning)
 - [Front end Port: List of Components](https://github.com/Seneca-CDOT/telescope/wiki/Front-end-Port:-List-of-Components)
-
 
 ## 2020 (Telescope 0.5 - 1.4)
 | Document | Description |
