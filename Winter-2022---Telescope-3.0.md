@@ -16,7 +16,7 @@ We will be doing a release roughly every two weeks on a Thursday:
 
 ## Sheriff Schedule
 
-Each week, two people are put on-call as Sheriff, overseeing the project's issues, PRs, CI, infrastructure, and leading meetings.  A third backup Sheriff is also available in case of illness or other circumstances.
+Each week, two people are put on-call as Sheriff, overseeing the project's issues, PRs, CI, infrastructure, and leading meetings.  A third backup Sheriff is also available in case of illness or other circumstances.  See [How to be a Sheriff](https://github.com/Seneca-CDOT/telescope/wiki/How-to-be-a-Sheriff).
 
 Everyone on the team is required to take regular rotations as Sheriff and Backup, please sign-up and make sure every slot is filled.
 
