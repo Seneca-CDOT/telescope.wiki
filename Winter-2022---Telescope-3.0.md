@@ -51,8 +51,7 @@ The 3.0 development work will be done by a mix of current and former students, a
 | Duc Bui Manh | | @Duc Bui Manh | [Dukemanh](https://github.com/Dukemanh) | https://dev.to/dukemanh |
 | Xiongye Jiang | Derek | @Xiongye Jiang  | [Derekjxy](https://github.com/Derekjxy) | https://dev.to/derekjxy |
 | Suhhee Kim | | @Suhhee Kim | [suhhee1011](https://github.com/suhhee1011) | https://dev.to/suhhee1011 |
-| Roxanne Lee | | @Roxanne Lee | [rclee91](https://github.com/rclee91) | https://medium.com/@Roxanne.Lee |
-| James Mai | | @James Mai | [BeAmazedVariable](https://github.com/BeAmazedVariable) | https://dev.to/beamazedvariable |   
+| Roxanne Lee | | @Roxanne Lee | [rclee91](https://github.com/rclee91) | https://medium.com/@Roxanne.Lee |  
 | Francesco Menghi | | @Francesco | [menghif](https://github.com/menghif) | https://dev.to/menghif |
 | Amasia Nalbandian | | @Amasia | [AmasiaNalbandian](https://github.com/AmasiaNalbandian) | https://dev.to/amasianalbandian |
 | Hung Nguyen | | @Hung Nguyen | [nguyenhung15913](https://github.com/nguyenhung15913) | https://dev.to/nguyenhung15913 |
