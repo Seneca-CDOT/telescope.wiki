@@ -58,7 +58,7 @@ The 3.0 development work will be done by a mix of current and former students, a
 | Hung Nguyen | | @Hung Nguyen | [nguyenhung15913](https://github.com/nguyenhung15913) | https://dev.to/nguyenhung15913 |
 | Minh Quan Nguyen | Luke | @Luke Nguyen | [mqnguyen5](https://github.com/mqnguyen5) | https://dev.to/mqnguyen |
 | Minh Hang Nguyen | Jenny | @Minh Hang Nguyen | [minhhang107](https://github.com/minhhang107) | https://dev.to/minhhang107 |
-| Tue Nguyen | | @Tue Nguyen | [TueNguyen2911](https://github.com/TueNguyen2911) | https://dev.to/tuenguyen2911_67 |
+| Tue Nguyen | | @Tue Nguyen | [TueeNguyen](https://github.com/TueeNguyen) | https://dev.to/tuenguyen2911_67 |
 | Manan Patel | | @Manan311 | [Manan311](https://github.com/Manan311) | https://manan-patels-blog.blogspot.com/ |
 | Emily Phan | | @Emily | [hphan9](https://github.com/hphan9) | https://dev.to/hphan9 |
 | Tim Roberts | | @Tim Roberts| [TDDR](https://github.com/TDDR) | https://dps909tddr.tech.blog |
