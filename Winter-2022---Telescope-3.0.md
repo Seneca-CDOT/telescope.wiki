@@ -28,9 +28,9 @@ Everyone on the team is required to take regular rotations as Sheriff and Backup
 |4     | Jan 31 |                |                |                |          
 |5     | Feb 7  |                |                |                |          
 |6     | Feb 14 |                |                |                |          
-|7     | Feb 21 |                |                |                |          
+|7     | Feb 21 | A Serputov     |                |                |          
 |Study Week  | Feb 28 |                |                |                |          
-|8     | Mar 7  |                |                |                |          
+|8     | Mar 7  |                |                | A Serputov     |          
 |9     | Mar 14 |                |                |                |          
 |10    | Mar 21 |                |                |                |          
 |11    | Mar 28 |                |                |                |          
