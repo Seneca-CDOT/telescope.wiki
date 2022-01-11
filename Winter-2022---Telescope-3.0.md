@@ -23,15 +23,15 @@ Everyone on the team is required to take regular rotations as Sheriff and Backup
 | Week | Date   | Sheriff        | Sheriff        | Backup         |
 |------|--------|----------------|----------------|----------------|
 |1     | Jan 10 | David Humphrey |                |                |
-|2     | Jan 17 |                |                | David Humphrey |
+|2     | Jan 17 | Tim Roberts    |                | David Humphrey |
 |3     | Jan 24 |                |                |                |
-|4     | Jan 31 | Luigi Zaccagnini |                |  Kevan Yang |          
-|5     | Feb 7  | Kevan Yang |                |                |          
-|6     | Feb 14 |                |                |     |          
+|4     | Jan 31 | Luigi Zaccagnini |                |                |          
+|5     | Feb 7  |                |                |                |          
+|6     | Feb 14 |                |                |                |          
 |7     | Feb 21 | A Serputov     |                | Luigi Zaccagnini |          
 |Study Week  | Feb 28 |                |                |                |          
 |8     | Mar 7  |                |                | A Serputov     |          
-|9     | Mar 14 |                |                |                |          
+|9     | Mar 14 |                |                | Tim Roberts    |          
 |10    | Mar 21 |                |                |                |          
 |11    | Mar 28 |                |                |                |          
 |12    | Apr 4  |                |                |                |          
