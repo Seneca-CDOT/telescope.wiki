@@ -61,7 +61,6 @@ The 3.0 development work will be done by a mix of current and former students, a
 | Manan Patel | | @Manan311 | [Manan311](https://github.com/Manan311) | https://manan-patels-blog.blogspot.com/ |
 | Emily Phan | | @Emily | [hphan9](https://github.com/hphan9) | https://dev.to/hphan9 |
 | Tim Roberts | | @Tim Roberts| [TDDR](https://github.com/TDDR) | https://dps909tddr.tech.blog |
-| Omid Rokay | Ahmad | @Ahmad Rokay | [a-rokay](https://github.com/a-rokay) | https://dev.to/ar |
 | Alex Romanova | | @Alex Romanova / Sirinoks | [sirinoks](https://github.com/sirinoks) | https://dev.to/sirinoks |  
 | Anatoliy Serputov | | @Anatoliy Serputov | [aserputov](https://github.com/aserputov) | https://medium.com/@aserputov | 
 | Thanh Cong Van | Steven | @Thanh Van | [tcvan0707](https://github.com/tcvan0707) | https://dev.to/tcvan0707 |
