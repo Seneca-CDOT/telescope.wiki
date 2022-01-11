@@ -24,7 +24,7 @@ Everyone on the team is required to take regular rotations as Sheriff and Backup
 |------|--------|----------------|----------------|----------------|
 |1     | Jan 10 | David Humphrey |                |                |
 |2     | Jan 17 | Tim Roberts    |                | David Humphrey |
-|3     | Jan 24 | Duc Bui Manh   |                |                |
+|3     | Jan 24 | Duc Bui Manh   |AmasiaNalbandian|                |
 |4     | Jan 31 | Luigi Zaccagnini |                | Duc Bui Manh   |          
 |5     | Feb 7  | Francesco Menghi |                | Kevan Yang               |          
 |6     | Feb 14 | Kevan Yang               |                | Francesco Menghi |          
@@ -32,7 +32,7 @@ Everyone on the team is required to take regular rotations as Sheriff and Backup
 |Study Week  | Feb 28 |                |                |                |          
 |8     | Mar 7  |                |                | A Serputov     |          
 |9     | Mar 14 |                |                | Tim Roberts    |          
-|10    | Mar 21 |                |                |                |          
+|10    | Mar 21 | Amasia Nalbandian                |                |                |          
 |11    | Mar 28 |                |                |                |          
 |12    | Apr 4  |                |                |                |          
 |13    | Apr 11 |                |                |                |          
