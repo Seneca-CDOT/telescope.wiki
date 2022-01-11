@@ -24,8 +24,8 @@ Everyone on the team is required to take regular rotations as Sheriff and Backup
 |------|--------|----------------|----------------|----------------|
 |1     | Jan 10 | David Humphrey |                |                |
 |2     | Jan 17 | Tim Roberts    |                | David Humphrey |
-|3     | Jan 24 |                |                |                |
-|4     | Jan 31 | Luigi Zaccagnini |                |                |          
+|3     | Jan 24 | Duc Bui Manh   |                |                |
+|4     | Jan 31 | Luigi Zaccagnini |                | Duc Bui Manh   |          
 |5     | Feb 7  | Francesco Menghi |                | Kevan Yang               |          
 |6     | Feb 14 | Kevan Yang               |                | Francesco Menghi |          
 |7     | Feb 21 | A Serputov     |                | Luigi Zaccagnini |          
