@@ -67,6 +67,7 @@ The 3.0 development work will be done by a mix of current and former students, a
 | Kevan Yang |  | @Kevan Yang | [Kevan-Y](https://github.com/Kevan-Y) | https://dev.to/pandanoxes |
 | Luigi Zaccagnini | | @Luigi Zaccagnini | [LuigiZaccagnini](https://github.com/LuigiZaccagnini) | https://dev.to/luigizaccagnini |
 | James Mai | James | @tpmai22 | [tpmai22](https://github.com/tpmai22) | https://dev.to/beamazedvariable |
+| Jia Hua Zou|  | @Jia Hua Zou  | [JiaHua-Zou](https://github.com/JiaHua-Zou) | https://medium.com/@jhzou| 
 
 ## Alumni
 
