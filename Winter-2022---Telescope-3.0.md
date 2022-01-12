@@ -35,7 +35,7 @@ Everyone on the team is required to take regular rotations as Sheriff and Backup
 |10    | Mar 21 | Amasia Nalbandian                | Gerardo Enrique Arriaga Rendon |                |          
 |11    | Mar 28 |                |                | Gerardo Enrique Arriaga Rendon |          
 |12    | Apr 4  | Diana Belokon  |                |                |          
-|13    | Apr 11 |                |                |                |          
+|13    | Apr 11 |                |                | Diana Belokon  |          
 |14    | Apr 18 |                |                |                |          
 
 ## People
