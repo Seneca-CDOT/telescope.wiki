@@ -32,8 +32,8 @@ Everyone on the team is required to take regular rotations as Sheriff and Backup
 |Study Week  | Feb 28 |                |                |                |          
 |8     | Mar 7  |                |                | A Serputov     |          
 |9     | Mar 14 |   Joel Azwar       |                | Tim Roberts    |          
-|10    | Mar 21 | Amasia Nalbandian                |                |                |          
-|11    | Mar 28 |                |                |                |          
+|10    | Mar 21 | Amasia Nalbandian                | Gerardo Enrique Arriaga Rendon |                |          
+|11    | Mar 28 |                |                | Gerardo Enrique Arriaga Rendon |          
 |12    | Apr 4  |                |                |                |          
 |13    | Apr 11 |                |                |                |          
 |14    | Apr 18 |                |                |                |          
