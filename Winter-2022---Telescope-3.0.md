@@ -31,7 +31,7 @@ Everyone on the team is required to take regular rotations as Sheriff and Backup
 |7     | Feb 21 | A Serputov     |   Xiongye Jiang             | Luigi Zaccagnini |          
 |Study Week  | Feb 28 |                |                |                |          
 |8     | Mar 7  |   James Mai             | Duc Bui Manh  | A Serputov     |        
-|9     | Mar 14 |   Joel Azwar       |                | Tim Roberts    |          
+|9     | Mar 14 |   Joel Azwar       | Roxanne Lee | Tim Roberts    |          
 |10    | Mar 21 | Amasia Nalbandian                | Gerardo Enrique Arriaga Rendon |    Xiongye Jiang              |          
 |11    | Mar 28 | Hung Nguyen               | Tue Nguyen               | Gerardo Enrique Arriaga Rendon |          
 |12    | Apr 4  |                | Diana Belokon  |              |          
