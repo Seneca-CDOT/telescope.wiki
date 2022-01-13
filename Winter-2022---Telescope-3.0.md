@@ -25,7 +25,7 @@ Everyone on the team is required to take regular rotations as Sheriff and Backup
 |1     | Jan 10 | David Humphrey |                |                |
 |2     | Jan 17 | Tim Roberts    |                | David Humphrey |
 |3     | Jan 24 | Duc Bui Manh   |AmasiaNalbandian| Tue Nguyen     |
-|4     | Jan 31 | Luigi Zaccagnini |             | Duc Bui Manh   |          
+|4     | Jan 31 | Luigi Zaccagnini | Alex Romanova | Duc Bui Manh   |          
 |5     | Feb 7  | Francesco Menghi |   Joel Azwar  | Kevan Yang               |          
 |6     | Feb 14 | Kevan Yang               | Tue Nguyen | Francesco Menghi |          
 |7     | Feb 21 | A Serputov     |   Xiongye Jiang             | Luigi Zaccagnini |          
@@ -35,7 +35,7 @@ Everyone on the team is required to take regular rotations as Sheriff and Backup
 |10    | Mar 21 | Amasia Nalbandian                | Gerardo Enrique Arriaga Rendon |    Xiongye Jiang              |          
 |11    | Mar 28 | Hung Nguyen               | Tue Nguyen               | Gerardo Enrique Arriaga Rendon |          
 |12    | Apr 4  |                | Diana Belokon  |              |          
-|13    | Apr 11 |                |                | Diana Belokon  |          
+|13    | Apr 11 |                |                | Diana Belokon  | Alex Romanova         
 |14    | Apr 18 |                |                |                |          
 
 ## People
