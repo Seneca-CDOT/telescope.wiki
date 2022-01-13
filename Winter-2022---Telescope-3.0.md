@@ -35,7 +35,7 @@ Everyone on the team is required to take regular rotations as Sheriff and Backup
 |10    | Mar 21 | Amasia Nalbandian                | Gerardo Enrique Arriaga Rendon |    Xiongye Jiang              |          
 |11    | Mar 28 | Hung Nguyen               | Tue Nguyen               | Gerardo Enrique Arriaga Rendon |          
 |12    | Apr 4  |    Thanh Cong Van | Diana Belokon  | Alex Romanova |          
-|13    | Apr 11 |                |                | Diana Belokon  |       
+|13    | Apr 11 |                | Thanh Cong Van | Diana Belokon  |       
 |14    | Apr 18 |                |                | Thanh Cong Van |          
 
 ## People
