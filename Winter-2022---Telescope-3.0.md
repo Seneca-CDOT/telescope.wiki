@@ -80,7 +80,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Calvin Ho | @c3ho | [c3ho](https://github.com/c3ho) | https://c3ho.blogspot.com/ |
 | Ray Gervais | @RayGervais | [raygervais](https://github.com/raygervais) | https://raygervais.dev/articles/ |
 | James Inkster | @James Inkster | [grommers00](https://github.com/grommers00) | https://grommers.wordpress.com/ |
-| Cindy Le | @Cindy Le | [cindyledev](https://github.com/cindyledev) | https://cindyledev.wordpress.com/ |
+| Cindy Le | @Cindy Le | [cindyledev](https://github.com/cindyledev) | https://dev.to/cindyledev |
 | Matthew Clifford | @smilegodly | [smilegodly](https://github.com/smilegodly) | https://awesomeresponsibility.wordpress.com/ |
 | Royce Ayroso-Ong | @Royce   |[rjayroso](https://github.com/rjayroso) | https://medium.com/@roycedev |
 | Mohammed (Mo) Ahmed | @Mohammed Ahmed | [Metropass](https://github.com/Metropass) | https://medium.com/@moho472 |
