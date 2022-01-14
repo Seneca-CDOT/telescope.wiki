@@ -102,6 +102,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Alex Romanova | [Week 1](https://dev.to/sirinoks/telescope-40f) | - |
 | Francesco Menghi | [Week 1](https://dev.to/menghif/osd700-goals-5ek3) | - |
 | Tue Nguyen | [Week1](https://dev.to/tuenguyen2911_67/my-goals-in-dps911-5h5a) | - |
+| Kevan Yang |[Week 1 Blog](https://dev.to/pandanoxes/osd700-game-plan-345j)| - |
 
 ### Release 2.6
 
