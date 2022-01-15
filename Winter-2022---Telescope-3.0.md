@@ -28,11 +28,11 @@ Everyone on the team is required to take regular rotations as Sheriff and Backup
 |4     | Jan 31 | Luigi Zaccagnini | Alex Romanova | Duc Bui Manh   |          
 |5     | Feb 7  | Francesco Menghi |   Joel Azwar  | Kevan Yang               |          
 |6     | Feb 14 | Kevan Yang               | Tue Nguyen | Francesco Menghi |          
-|7     | Feb 21 | A Serputov     |   Xiongye Jiang             | Luigi Zaccagnini |          
+|7     | Feb 21 | A Serputov     |               | Luigi Zaccagnini |          
 |Study Week  | Feb 28 |                |                |                |          
 |8     | Mar 7  |   James Mai             | Duc Bui Manh  | A Serputov     |        
 |9     | Mar 14 |   Joel Azwar       | Roxanne Lee | Tim Roberts    |          
-|10    | Mar 21 | Amasia Nalbandian                | Gerardo Enrique Arriaga Rendon |    Xiongye Jiang              |          
+|10    | Mar 21 | Amasia Nalbandian                | Gerardo Enrique Arriaga Rendon |               |          
 |11    | Mar 28 | Hung Nguyen               | Tue Nguyen               | Gerardo Enrique Arriaga Rendon |          
 |12    | Apr 4  |    Thanh Cong Van | Diana Belokon  | Alex Romanova |          
 |13    | Apr 11 |                | Thanh Cong Van | Diana Belokon  |       
