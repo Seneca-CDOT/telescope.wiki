@@ -105,6 +105,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Kevan Yang |[Week 1 Blog](https://dev.to/pandanoxes/osd700-game-plan-345j)| - |
 | Tim Roberts | [Week 1](https://dps909tddr.tech.blog/open-source-round-2/) | - |
 | Luigi Zaccagnini | [Week 1](https://dev.to/luigizaccagnini/getting-telescopes-react-native-app-2h1a) | - |
+| Diana Belokon | [Blog:3](https://dev.to/belokond/first-pr-of-the-yeard-5f1h) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/2596), [PR2](https://github.com/Seneca-CDOT/telescope/pull/2581) |
 
 ### Release 2.6
 
