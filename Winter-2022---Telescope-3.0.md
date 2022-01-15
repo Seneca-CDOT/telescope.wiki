@@ -104,6 +104,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Tue Nguyen | [Week1](https://dev.to/tuenguyen2911_67/my-goals-in-dps911-5h5a) | - |
 | Kevan Yang |[Week 1 Blog](https://dev.to/pandanoxes/osd700-game-plan-345j)| - |
 | Tim Roberts | [Week 1](https://dps909tddr.tech.blog/open-source-round-2/) | - |
+| Luigi Zaccagnini | [Week 1](https://dev.to/luigizaccagnini/getting-telescopes-react-native-app-2h1a) | - |
 
 ### Release 2.6
 
