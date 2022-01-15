@@ -108,7 +108,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Diana Belokon | [Blog:3](https://dev.to/belokond/first-pr-of-the-yeard-5f1h) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/2596), [PR2](https://github.com/Seneca-CDOT/telescope/pull/2581) |
 | Gerardo Enrique Arriaga Rendon | [Week 1 Blog Post](https://dev.to/jerryhue/coming-back-to-telescope-4o3h) | - |
 | Roxanne Lee | [Week 1](https://dev.to/rclee/back-for-more-osd-36kl) | - |
-| Hung Nguyen } [week 1](https://dev.to/nguyenhung15913/another-journey-to-open-source-world-22nl) | - |
+| Hung Nguyen | [week 1](https://dev.to/nguyenhung15913/another-journey-to-open-source-world-22nl) | - |
 
 ### Release 2.6
 
