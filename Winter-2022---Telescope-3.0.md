@@ -67,7 +67,7 @@ The 3.0 development work will be done by a mix of current and former students, a
 | Kevan Yang |  | @Kevan Yang | [Kevan-Y](https://github.com/Kevan-Y) | https://dev.to/pandanoxes |
 | Luigi Zaccagnini | | @Luigi Zaccagnini | [LuigiZaccagnini](https://github.com/LuigiZaccagnini) | https://dev.to/luigizaccagnini |
 | Phuoc Mai | James | @James Mai | [tpmai22](https://github.com/tpmai22) | https://dev.to/beamazedvariable |
-| Jia Hua Zou|  | @Jia Hua Zou  | [JiaHua-Zou](https://github.com/JiaHua-Zou) | https://medium.com/@jhzou| 
+| Jia Hua Zou|  | @Jia Hua Zou  | [JiaHua-Zou](https://github.com/JiaHua-Zou) | https://dev.to/jiahuazou | 
 
 ## Alumni
 
@@ -109,6 +109,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Gerardo Enrique Arriaga Rendon | [Week 1 Blog Post](https://dev.to/jerryhue/coming-back-to-telescope-4o3h) | - |
 | Roxanne Lee | [Week 1](https://dev.to/rclee/back-for-more-osd-36kl) | - |
 | Hung Nguyen | [week 1](https://dev.to/nguyenhung15913/another-journey-to-open-source-world-22nl) | - |
+| Jia Hua Zou | [Week 1}(https://dev.to/jiahuazou/coming-back-for-more-osd700-2cl) | - |
 
 ### Release 2.6
 
