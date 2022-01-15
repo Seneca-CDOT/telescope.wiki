@@ -109,7 +109,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Gerardo Enrique Arriaga Rendon | [Week 1 Blog Post](https://dev.to/jerryhue/coming-back-to-telescope-4o3h) | - |
 | Roxanne Lee | [Week 1](https://dev.to/rclee/back-for-more-osd-36kl) | - |
 | Hung Nguyen | [week 1](https://dev.to/nguyenhung15913/another-journey-to-open-source-world-22nl) | - |
-| Jia Hua Zou | [Week 1}(https://dev.to/jiahuazou/coming-back-for-more-osd700-2cl) | - |
+| Jia Hua Zou | [Week 1](https://dev.to/jiahuazou) | - |
 
 ### Release 2.6
 
