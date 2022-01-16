@@ -50,16 +50,12 @@ The 3.0 development work will be done by a mix of current and former students, a
 | Diana Belokon | | @Diana B. | [dbelokon](https://github.com/dbelokon) | https://dev.to/belokond |
 | Duc Bui Manh | | @Duc Bui Manh | [Dukemanh](https://github.com/Dukemanh) | https://dev.to/dukemanh |
 | Xiongye Jiang | Derek | @Xiongye Jiang  | [Derekjxy](https://github.com/Derekjxy) | https://dev.to/derekjxy |
-| Suhhee Kim | | @Suhhee Kim | [suhhee1011](https://github.com/suhhee1011) | https://dev.to/suhhee1011 |
 | Roxanne Lee | | @Roxanne Lee | [rclee91](https://github.com/rclee91) | https://dev.to/rclee |  
 | Francesco Menghi | | @Francesco | [menghif](https://github.com/menghif) | https://dev.to/menghif |
 | Amasia Nalbandian | | @Amasia | [AmasiaNalbandian](https://github.com/AmasiaNalbandian) | https://dev.to/amasianalbandian |
 | Hung Nguyen | | @Hung Nguyen | [nguyenhung15913](https://github.com/nguyenhung15913) | https://dev.to/nguyenhung15913 |
-| Minh Quan Nguyen | Luke | @Luke Nguyen | [mqnguyen5](https://github.com/mqnguyen5) | https://dev.to/mqnguyen |
-| Minh Hang Nguyen | Jenny | @Minh Hang Nguyen | [minhhang107](https://github.com/minhhang107) | https://dev.to/minhhang107 |
 | Tue Nguyen | | @Tue Nguyen | [TueeNguyen](https://github.com/TueeNguyen) | https://dev.to/tuenguyen2911_67 |
 | Manan Patel | | @Manan311 | [Manan311](https://github.com/Manan311) | https://manan-patels-blog.blogspot.com/ |
-| Emily Phan | | @Emily | [hphan9](https://github.com/hphan9) | https://dev.to/hphan9 |
 | Tim Roberts | | @Tim Roberts| [TDDR](https://github.com/TDDR) | https://dps909tddr.tech.blog |
 | Alex Romanova | | @Alex Romanova / Sirinoks | [sirinoks](https://github.com/sirinoks) | https://dev.to/sirinoks |  
 | Anatoliy Serputov | | @Anatoliy Serputov | [aserputov](https://github.com/aserputov) | https://medium.com/@aserputov | 
