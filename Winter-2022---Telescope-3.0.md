@@ -110,6 +110,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Roxanne Lee | [Week 1](https://dev.to/rclee/back-for-more-osd-36kl) | - |
 | Hung Nguyen | [week 1](https://dev.to/nguyenhung15913/another-journey-to-open-source-world-22nl) | - |
 | Jia Hua Zou | [Week 1](https://dev.to/jiahuazou/coming-back-for-more-osd700-2cl) | - |
+| Thanh Cong Van | [Week 1](https://dev.to/tcvan0707/current-journey-osd700-2456) | - |
 
 ### Release 2.6
 
