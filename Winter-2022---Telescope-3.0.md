@@ -109,7 +109,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Thanh Cong Van | [Week 1](https://dev.to/tcvan0707/current-journey-osd700-2456) | - |
 | James Mai | [Week 1](https://dev.to/beamazedvariable/osd700-maintaining-telescope-397f) | - |
 | Amasia Nalbandian | [Continuing Open Source](https://dev.to/amasianalbandian/continuing-open-source-1bff) | - |
-
+| Anatoliy Serputov | [Week 1](https://dev.to/aserputov/telescope-2907) | - |
 ### Release 2.6
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
