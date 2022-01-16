@@ -111,6 +111,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Hung Nguyen | [week 1](https://dev.to/nguyenhung15913/another-journey-to-open-source-world-22nl) | - |
 | Jia Hua Zou | [Week 1](https://dev.to/jiahuazou/coming-back-for-more-osd700-2cl) | - |
 | Thanh Cong Van | [Week 1](https://dev.to/tcvan0707/current-journey-osd700-2456) | - |
+| James Mai | [Week 1](https://dev.to/beamazedvariable/osd700-maintaining-telescope-397f) | - |
 
 ### Release 2.6
 
