@@ -110,6 +110,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | James Mai | [Week 1](https://dev.to/beamazedvariable/osd700-maintaining-telescope-397f) | - |
 | Amasia Nalbandian | [Continuing Open Source](https://dev.to/amasianalbandian/continuing-open-source-1bff) | - |
 | Anatoliy Serputov | [Week 1](https://dev.to/aserputov/telescope-2907) | - |
+| Duc Bui Manh | [Week 1](https://dev.to/dukemanh/osd700-winter-2022-d0b) | - |
 ### Release 2.6
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
