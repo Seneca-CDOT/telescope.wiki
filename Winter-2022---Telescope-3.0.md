@@ -65,6 +65,8 @@ The 3.0 development work will be done by a mix of current and former students, a
 | Phuoc Mai | James | @James Mai | [tpmai22](https://github.com/tpmai22) | https://dev.to/beamazedvariable |
 | Jia Hua Zou|  | @Jia Hua Zou  | [JiaHua-Zou](https://github.com/JiaHua-Zou) | https://dev.to/jiahuazou | 
 
+The [initial list of priorities, and areas of interest by person](https://github.com/Seneca-CDOT/telescope/wiki/Telescope-3.0-Priorities) for Telescope 3.0 is also available.
+
 ## Alumni
 
 A number of students have contributed significantly to Telescope's 1.0 and 2.0 releases, and are either still actively involved, or contribute sporadically.  These people are a tremendous resource, since they know so much about the existing code (e.g., for questions, reviews, etc):
