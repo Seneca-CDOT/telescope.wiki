@@ -82,6 +82,10 @@ The following is a summary of the priorities expressed by team members in their 
   - sign-up, sign-in flow
   - React Server-Side Rendering (SSR)
   - visualize dependencies
+- Joel Azwar
+  - Front-end, next.js
+  - Back-end
+  - Redis
 
 ## Initial Priorities and People by Area
 
@@ -98,6 +102,7 @@ The following is a summary of the priorities expressed by team members in their 
   - Amasia Nalbandian
   - Duc Bui Manh
   - Thanh Cong Van
+  - Joel Azwar
 - Microservice back-end APIs
   - Tue Nguyen
   - Diana Belokon
@@ -106,6 +111,7 @@ The following is a summary of the priorities expressed by team members in their 
   - Thanh Cong Van
   - James Mai
   - Amasia Nalbandian
+  - Joel Azwar
 - React Native front-end
   - Luigi Zaccagnini
   - Roxanne Lee
@@ -141,4 +147,3 @@ The following is a summary of the priorities expressed by team members in their 
   - Thanh Cong Van
   - Anatoliy Serputov
   - Duc Bui Manh
-
