@@ -1,0 +1,144 @@
+# Telescope 3.0 Priorities
+
+The following is a summary of the priorities expressed by team members in their [first week blog post](https://github.com/Seneca-CDOT/telescope/wiki/Winter-2022---Telescope-3.0#release-25) and the [Telescope 3.0 discussion](https://github.com/Seneca-CDOT/telescope/discussions/2586).  These are meant to help define our areas of focus and identify which team members are working on them.  This list will evolve, and is only meant as a guide. 
+
+## Initial Priorities by People
+
+- Tim Roberts
+  - Docker
+  - React
+  - Kubernetes
+  - Improve git skills and workflows
+- Alex Romanova
+  - community
+  - Docker
+  - front-end, design, small UX changes, not React
+  - cloud
+  - documentation
+  - visual overview of Telescope project
+- Francesco Menghi
+  - React
+  - tooling, automation
+  - Docker
+- Tue Nguyen
+  - microservices, Parser service
+  - React, TS, React Native
+  - Docker
+  - overview of Telescope project (walk-through, video, etc)
+- Kevan Yang
+  - Turborepo, monorepo management
+  - Docker, cloud
+  - React, next.js
+- Luigi Zaccagnini
+  - React Native
+  - cloud, Kubernetes
+- Diana Belokon
+  - Telescope Feature work
+    - Video/podcast integration
+    - Search
+    - sign-up, sign-in flow
+  - React Native
+- Gerardo Enrique Arriaga Rendon
+  - Supply Chain and Dependency Graph
+  - JS and Web Technologies
+  - Bug fixing
+- Roxanne Lee
+  - React
+  - React Native
+  - Microservices
+  - Search
+  - GitHub API and data mining
+  - Docker
+  - Supply Chain
+- Hung Nguyen
+  - React, front-end, TS
+  - Docker
+- Jia Hua Zou
+  - Back-end
+- Thanh Cong Van
+  - Docker
+  - React
+  - Back-end
+  - Community
+  - Project Management
+- James Mai
+  - Developer Experience
+  - tooling
+  - React
+  - back-end
+  - cloud
+- Amasia Nalbandian
+  - Search, Elasticsearch
+  - React, front-end
+  - Learn new areas of the code
+- Anatoliy Serputov
+  - cloud
+  - React Native
+  - GitHub Data Integration
+  - Dashboard
+- Duc Bui Manh
+  - cloud, deployment, serverless
+  - containers
+  - sign-up, sign-in flow
+  - React Server-Side Rendering (SSR)
+  - visualize dependencies
+
+## Initial Priorities and People by Area
+
+- React, TS, next.js, web front-end
+  - Tim Roberts
+  - Alex Romanova
+  - Francesco Menghi
+  - Tue Nguyen
+  - Kevan Yang
+  - Diana Belokon
+  - Roxanne Lee
+  - Hung Nguyen
+  - James Mai
+  - Amasia Nalbandian
+  - Duc Bui Manh
+  - Thanh Cong Van
+- Microservice back-end APIs
+  - Tue Nguyen
+  - Diana Belokon
+  - Roxanne Lee
+  - Hung Mguyen
+  - Thanh Cong Van
+  - James Mai
+  - Amasia Nalbandian
+- React Native front-end
+  - Luigi Zaccagnini
+  - Roxanne Lee
+  - Anatoliy Serputov
+  - Tue Nguyen
+  - Diana Belokon
+- tooling, automation
+  - Francesco Menghi
+  - Kevan Yang
+  - James Mai
+  - Duc Bui Manh
+- Docker, microservices, cloud, etc.
+  - Tim Roberts
+  - Alex Romanova
+  - Francesco Menghi
+  - Tue Nguyen
+  - Kevan Yang
+  - Roxanne Lee
+  - Thanh Cong Van
+  - James Mai
+  - Anatoliy Serputov
+  - Duc Bui Manh
+  - Luigi Zaccagnini
+- Documentation, Developer Experience, On-boarding
+  - Alex Romanova
+  - Thanh Cong Van
+  - James Mai
+  - Tue Nguyen
+- Dashboard, Project Visualization, GitHub Data
+  - Alex Romanova
+  - Gerardo Enrique Arriaga Rendon
+  - Roxanne Lee
+  - Thanh Cong Van
+  - Anatoliy Serputov
+  - Duc Bui Manh
+
