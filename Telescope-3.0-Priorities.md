@@ -40,7 +40,9 @@ The following is a summary of the priorities expressed by team members in their 
   - React Native
 - Gerardo Enrique Arriaga Rendon
   - Supply Chain and Dependency Graph
+  - Documentation
   - JS and Web Technologies
+  - API back-end
   - Bug fixing
 - Roxanne Lee
   - React
@@ -137,6 +139,7 @@ The following is a summary of the priorities expressed by team members in their 
 - Documentation, Developer Experience, On-boarding
   - Alex Romanova
   - Thanh Cong Van
+  - Gerardo Enrique Arriaga Rendon
   - James Mai
   - Tue Nguyen
 - Dashboard, Project Visualization, GitHub Data
