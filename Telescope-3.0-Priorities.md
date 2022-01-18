@@ -22,7 +22,7 @@ The following is a summary of the priorities expressed by team members in their 
   - Docker
 - Tue Nguyen
   - microservices, Parser service
-  - React, TS, React Native
+  - React, TS
   - Docker
   - overview of Telescope project (walk-through, video, etc)
 - Kevan Yang
@@ -116,7 +116,6 @@ The following is a summary of the priorities expressed by team members in their 
   - Luigi Zaccagnini
   - Roxanne Lee
   - Anatoliy Serputov
-  - Tue Nguyen
   - Diana Belokon
 - tooling, automation
   - Francesco Menghi
