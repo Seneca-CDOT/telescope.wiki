@@ -32,7 +32,7 @@ Everyone on the team is required to take regular rotations as Sheriff and Backup
 |Study Week  | Feb 28 |                |                |                |          
 |8     | Mar 7  |   James Mai             | Duc Bui Manh  | A Serputov     |        
 |9     | Mar 14 |   Joel Azwar       | Roxanne Lee | Tim Roberts    |          
-|10    | Mar 21 | Amasia Nalbandian                | Gerardo Enrique Arriaga Rendon |               |          
+|10    | Mar 21 | Amasia Nalbandian                | Gerardo Enrique Arriaga Rendon | Jia Hua Zou |          
 |11    | Mar 28 | Hung Nguyen               | Tue Nguyen               | Gerardo Enrique Arriaga Rendon |          
 |12    | Apr 4  |    Thanh Cong Van | Diana Belokon  | Alex Romanova |          
 |13    | Apr 11 |                | Thanh Cong Van | Diana Belokon  |       
