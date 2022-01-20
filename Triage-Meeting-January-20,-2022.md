@@ -1,3 +1,7 @@
+Sheriff for this week:
+* Tim Roberts
+* Jia Hua Zou
+
 ## PRs
 
 [#2183](https://github.com/Seneca-CDOT/telescope/pull/2183) , [#2199](https://github.com/Seneca-CDOT/telescope/pull/2199)
