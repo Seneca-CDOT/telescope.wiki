@@ -117,6 +117,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
 |-----------|-------------------|------------|
+| Alex Romanova | [Week 2](https://dev.to/sirinoks/ui-git-communication-tasks-4g21) | - |
 
 ### Release 2.7
 
