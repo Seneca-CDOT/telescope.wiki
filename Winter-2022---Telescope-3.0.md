@@ -101,7 +101,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Tue Nguyen | [Week1](https://dev.to/tuenguyen2911_67/my-goals-in-dps911-5h5a), [Week 2](https://dev.to/tuenguyen2911_67/getting-up-to-speed-20m7) | - |
 | Kevan Yang |[Week 1 Blog](https://dev.to/pandanoxes/osd700-game-plan-345j), [Week 2 Blog](https://dev.to/pandanoxes/second-week-of-osd700-825)| [#2652](https://github.com/Seneca-CDOT/telescope/pull/2652) |
 | Tim Roberts | [Week 1](https://dps909tddr.tech.blog/open-source-round-2/), [Week 2](https://dps909tddr.tech.blog/theres-a-new-sheriff-in-town/) | [#2668]( https://github.com/Seneca-CDOT/telescope/pull/2668), [#2684](https://github.com/Seneca-CDOT/telescope/pull/2684) |
-| Luigi Zaccagnini | [Week 1](https://dev.to/luigizaccagnini/getting-telescopes-react-native-app-2h1a) | - |
+| Luigi Zaccagnini | [Week 1](https://dev.to/luigizaccagnini/getting-telescopes-react-native-app-2h1a), [Week 2](https://dev.to/luigizaccagnini/first-week-of-telescope-4f1o) | - |
 | Diana Belokon | [Blog:3](https://dev.to/belokond/first-pr-of-the-yeard-5f1h) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/2596), [PR2](https://github.com/Seneca-CDOT/telescope/pull/2581) |
 | Gerardo Enrique Arriaga Rendon | [Week 1 Blog Post](https://dev.to/jerryhue/coming-back-to-telescope-4o3h) | - |
 | Roxanne Lee | [Week 1](https://dev.to/rclee/back-for-more-osd-36kl), [Week 2](https://dev.to/rclee/wrapping-up-250-3amc) | [#2681](https://github.com/Seneca-CDOT/telescope/pull/2681) |
