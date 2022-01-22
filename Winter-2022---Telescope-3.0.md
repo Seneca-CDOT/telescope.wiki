@@ -108,7 +108,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Hung Nguyen | [week 1](https://dev.to/nguyenhung15913/another-journey-to-open-source-world-22nl) | - |
 | Jia Hua Zou | [Week 1](https://dev.to/jiahuazou/coming-back-for-more-osd700-2cl) | - |
 | Thanh Cong Van | [Week 1](https://dev.to/tcvan0707/current-journey-osd700-2456), [Week 2](https://dev.to/tcvan0707/quick-update-on-v250-progress-3oi3) | [#2693](https://github.com/Seneca-CDOT/telescope/pull/2693) |
-| James Mai | [Week 1](https://dev.to/beamazedvariable/osd700-maintaining-telescope-397f) | - |
+| James Mai | [Week 1](https://dev.to/beamazedvariable/osd700-maintaining-telescope-397f) [Week 2](https://dev.to/beamazedvariable/week-2-a-lot-of-opportunity-ahead-15on) | [PR-1](https://github.com/Seneca-CDOT/telescope/pull/2665) [PR-2](https://github.com/Seneca-CDOT/telescope/pull/2706) |
 | Amasia Nalbandian | [Continuing Open Source](https://dev.to/amasianalbandian/continuing-open-source-1bff), [Pathway to Tel 3.0](https://dev.to/amasianalbandian/pathway-to-telescope-30-24pb) | [PR 1](https://github.com/Seneca-CDOT/telescope/pull/2617) [My oopsie PR](https://github.com/Seneca-CDOT/telescope/pull/2699) |
 | Anatoliy Serputov | [Week 1](https://dev.to/aserputov/telescope-2907) | - |
 | Duc Bui Manh | [Week 1](https://dev.to/dukemanh/osd700-winter-2022-d0b) | - |
