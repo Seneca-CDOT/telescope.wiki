@@ -107,7 +107,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Roxanne Lee | [Week 1](https://dev.to/rclee/back-for-more-osd-36kl), [Week 2](https://dev.to/rclee/wrapping-up-250-3amc) | [#2681](https://github.com/Seneca-CDOT/telescope/pull/2681) |
 | Hung Nguyen | [week 1](https://dev.to/nguyenhung15913/another-journey-to-open-source-world-22nl) | - |
 | Jia Hua Zou | [Week 1](https://dev.to/jiahuazou/coming-back-for-more-osd700-2cl) | - |
-| Thanh Cong Van | [Week 1](https://dev.to/tcvan0707/current-journey-osd700-2456) | - |
+| Thanh Cong Van | [Week 1](https://dev.to/tcvan0707/current-journey-osd700-2456), [Week 2](https://dev.to/tcvan0707/quick-update-on-v250-progress-3oi3) | [#2693](https://github.com/Seneca-CDOT/telescope/pull/2693) |
 | James Mai | [Week 1](https://dev.to/beamazedvariable/osd700-maintaining-telescope-397f) | - |
 | Amasia Nalbandian | [Continuing Open Source](https://dev.to/amasianalbandian/continuing-open-source-1bff) | - |
 | Anatoliy Serputov | [Week 1](https://dev.to/aserputov/telescope-2907) | - |
