@@ -103,8 +103,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Tim Roberts | [Week 1](https://dps909tddr.tech.blog/open-source-round-2/), [Week 2](https://dps909tddr.tech.blog/theres-a-new-sheriff-in-town/) | [#2668]( https://github.com/Seneca-CDOT/telescope/pull/2668), [#2684](https://github.com/Seneca-CDOT/telescope/pull/2684) |
 | Luigi Zaccagnini | [Week 1](https://dev.to/luigizaccagnini/getting-telescopes-react-native-app-2h1a), [Week 2](https://dev.to/luigizaccagnini/first-week-of-telescope-4f1o) | - |
 | Diana Belokon | [Blog:3](https://dev.to/belokond/first-pr-of-the-yeard-5f1h) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/2596), [PR2](https://github.com/Seneca-CDOT/telescope/pull/2581) |
-| Gerardo Enrique Arriaga Rendon | * [Week 1 Blog Post](https://dev.to/jerryhue/coming-back-to-telescope-4o3h)
-* [Week 2 Blog Post](https://dev.to/jerryhue/future-ideas-for-telescope-3a4) | [#2654](https://github.com/Seneca-CDOT/telescope/pull/2654), [#2656](https://github.com/Seneca-CDOT/telescope/pull/2656) |
+| Gerardo Enrique Arriaga Rendon | [Week 1 Blog Post](https://dev.to/jerryhue/coming-back-to-telescope-4o3h), [Week 2 Blog Post](https://dev.to/jerryhue/future-ideas-for-telescope-3a4) | [#2654](https://github.com/Seneca-CDOT/telescope/pull/2654), [#2656](https://github.com/Seneca-CDOT/telescope/pull/2656) |
 | Roxanne Lee | [Week 1](https://dev.to/rclee/back-for-more-osd-36kl), [Week 2](https://dev.to/rclee/wrapping-up-250-3amc) | [#2681](https://github.com/Seneca-CDOT/telescope/pull/2681) |
 | Hung Nguyen | [week 1](https://dev.to/nguyenhung15913/another-journey-to-open-source-world-22nl) | - |
 | Jia Hua Zou | [Week 1](https://dev.to/jiahuazou/coming-back-for-more-osd700-2cl) | - |
