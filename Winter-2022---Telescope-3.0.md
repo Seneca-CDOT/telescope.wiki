@@ -98,7 +98,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 |-----------|-------------------|------------|
 | Alex Romanova | [Week 1](https://dev.to/sirinoks/telescope-40f), [Week 2](https://dev.to/sirinoks/ui-git-communication-tasks-4g21) | - |
 | Francesco Menghi | [Week 1](https://dev.to/menghif/osd700-goals-5ek3) | - |
-| Tue Nguyen | [Week1](https://dev.to/tuenguyen2911_67/my-goals-in-dps911-5h5a) | - |
+| Tue Nguyen | [Week1](https://dev.to/tuenguyen2911_67/my-goals-in-dps911-5h5a), [Week 2](https://dev.to/tuenguyen2911_67/getting-up-to-speed-20m7) | - |
 | Kevan Yang |[Week 1 Blog](https://dev.to/pandanoxes/osd700-game-plan-345j)| - |
 | Tim Roberts | [Week 1](https://dps909tddr.tech.blog/open-source-round-2/), [Week 2](https://dps909tddr.tech.blog/theres-a-new-sheriff-in-town/) | [#2668]( https://github.com/Seneca-CDOT/telescope/pull/2668), [#2684](https://github.com/Seneca-CDOT/telescope/pull/2684) |
 | Luigi Zaccagnini | [Week 1](https://dev.to/luigizaccagnini/getting-telescopes-react-native-app-2h1a) | - |
