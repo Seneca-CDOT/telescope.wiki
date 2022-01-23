@@ -7,11 +7,9 @@
 - Add support for YouTube channel feeds to the sign-up flow
 - Make links in YouTube descriptions clickable https://github.com/Seneca-CDOT/telescope/pull/2706 
 - Make sure the feed-discovery service supports YouTube RSS feeds
-- Start an MVP for including Twitch/YouTube Live streams in Telescope
+- Start an MVP for including Twitch streams in Telescope
   - Twitch API integration in back-end?
   - MVP of Twitch component for front-end
-  - Other options: YouTube Live API or Teams integration?
-  - 
 
 # React Native Client
 
@@ -62,7 +60,6 @@
 
 - Finish mobile view for GitHub info
 - Implement better dark-mode code colours with Highlight.js
-
 
 # Maintenance
 
