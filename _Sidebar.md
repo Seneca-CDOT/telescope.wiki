@@ -4,7 +4,7 @@
 ### [Telescope 3.0](https://github.com/Seneca-CDOT/telescope/wiki/Winter-2022---Telescope-3.0)  
 [2.6 Planning](https://github.com/Seneca-CDOT/telescope/wiki/Release-2.6-Planning)  
 [Priorities](https://github.com/Seneca-CDOT/telescope/wiki/Telescope-3.0-Priorities)  
-[Planning](https://github.com/Seneca-CDOT/telescope/discussions/2586)
+[3.0 Planning](https://github.com/Seneca-CDOT/telescope/discussions/2586)
 
 How to:
 - [Run a Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/How-To-Run-a-Triage-Meeting)
