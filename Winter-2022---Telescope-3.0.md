@@ -97,7 +97,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Name      | Blog Posts (URLs) | PRs (URLs) |
 |-----------|-------------------|------------|
 | Alex Romanova | [Week 1](https://dev.to/sirinoks/telescope-40f), [Week 2](https://dev.to/sirinoks/ui-git-communication-tasks-4g21) | - |
-| Francesco Menghi | [Week 1](https://dev.to/menghif/osd700-goals-5ek3), [Week 2](https://dev.to/menghif/telescope-25-update-4lcd) | - |
+| Francesco Menghi | [Week 1](https://dev.to/menghif/osd700-goals-5ek3), [Week 2](https://dev.to/menghif/telescope-25-update-4lcd) | [#2660](https://github.com/Seneca-CDOT/telescope/pull/2660) [#2692](https://github.com/Seneca-CDOT/telescope/pull/2692) |
 | Tue Nguyen | [Week1](https://dev.to/tuenguyen2911_67/my-goals-in-dps911-5h5a), [Week 2](https://dev.to/tuenguyen2911_67/getting-up-to-speed-20m7) | - |
 | Kevan Yang |[Week 1 Blog](https://dev.to/pandanoxes/osd700-game-plan-345j), [Week 2 Blog](https://dev.to/pandanoxes/second-week-of-osd700-825)| [#2652](https://github.com/Seneca-CDOT/telescope/pull/2652) |
 | Tim Roberts | [Week 1](https://dps909tddr.tech.blog/open-source-round-2/), [Week 2](https://dps909tddr.tech.blog/theres-a-new-sheriff-in-town/) | [#2668]( https://github.com/Seneca-CDOT/telescope/pull/2668), [#2684](https://github.com/Seneca-CDOT/telescope/pull/2684) |
