@@ -7,7 +7,7 @@ The Seneca community develops and maintains the Telescope project. Over the past
 We will be doing a release roughly every two weeks on a Thursday:
 
 1. [2.5 Release](https://github.com/Seneca-CDOT/telescope/milestone/11) Jan 20, 2022
-1. [2.6 Release](https://github.com/Seneca-CDOT/telescope/milestone/12) Feb 3, 2022
+1. [2.6 Release](https://github.com/Seneca-CDOT/telescope/milestone/12) Feb 3, 2022 - [Planning](https://github.com/Seneca-CDOT/telescope/wiki/Release-2.6-Planning)
 1. [2.7 Release](https://github.com/Seneca-CDOT/telescope/milestone/13) Feb 17, 2022
 1. [2.8 Release](https://github.com/Seneca-CDOT/telescope/milestone/14) Mar 10, 2022
 1. [2.9 Release](https://github.com/Seneca-CDOT/telescope/milestone/15) Mar 24, 2022
