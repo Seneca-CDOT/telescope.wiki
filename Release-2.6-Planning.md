@@ -4,7 +4,7 @@
 @dbelokon, @JerryHue?, 
 > Multimedia integration: after working on the YouTube video aggregation feature, I kind of got attached to the overall feature set that was brought up in issue #1026. I kind of want to see the streaming preview to be on the actual website for real! I also need to extend the current YouTube aggregation that make it more usable. [blog post](https://dev.to/belokond/heading-for-telescope-26-4602)
 
-- [Add support for YouTube channel feeds to the sign-up flow](https://github.com/Seneca-CDOT/telescope/issues/2727)
+- [Add support for YouTube channel feeds to the sign-up flow](https://github.com/Seneca-CDOT/telescope/issues/2676)
 - [Make links in YouTube descriptions clickable](https://github.com/Seneca-CDOT/telescope/pull/2706) - [PR Opened - not ready](https://github.com/Seneca-CDOT/telescope/pull/2706)
 - [Make sure the feed-discovery service supports YouTube RSS feeds PR merged](https://github.com/Seneca-CDOT/telescope/issues/2723)
 - [Start an MVP for including Twitch streams in Telescope](https://github.com/Seneca-CDOT/telescope/issues/2728)
