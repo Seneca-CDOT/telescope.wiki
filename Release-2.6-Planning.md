@@ -33,7 +33,7 @@
 
 # Dependency Visualization
 
-- Back-end code to gather dependencies from `pnpm` data
+- [Back-end code to gather dependencies from `pnpm` data](https://github.com/Seneca-CDOT/telescope/issues/2738)
 
 # Documentation
 @sirinoks?
