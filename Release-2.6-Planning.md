@@ -11,14 +11,15 @@
   - Twitch API integration in back-end?
   - MVP of Twitch component for front-end
 
-# React Native Client
-@LuigiZaccagnini, @nguyenhung15913?
+# React Native Client 
+@LuigiZaccagnini, @nguyenhung15913?, @tpmai22, @aserputov
 - [Discussion Opened](https://github.com/Seneca-CDOT/telescope/discussions/2667)
 - Integrate RN project into monorepo, integrate with existing project tooling
 - Start an Expo CLI based project
 - Get UI library installed
 - Bare minimum feature set for a 2.6 RN client (think small!)
 - Focus on how we ship this to Android and iOS devices (what has to be done for deployment?)
+(we have so many people interested! lets get it rolling.)
 
 # Sign-up, Sign-in
 @joelazwar, @AmasiaNalbandian, @DukeManh
@@ -34,7 +35,7 @@
 - Back-end code to gather dependencies from `pnpm` data
 
 # Documentation
-@sirinoks
+@sirinoks?
 - What should we focus on?
 - What actually needs to be documented?
 - REST APIs
@@ -47,8 +48,8 @@
 
 
 # Tooling
-@menghif, @DukeManh
-- [x] [Decide on a monorepo tool: turborepo or rushjs](https://github.com/Seneca-CDOT/telescope/issues/1778): [PR2721](https://github.com/Seneca-CDOT/telescope/pull/2721)
+@menghif, @DukeManh, @Kevan-Y (drag in his issues from blog)
+- [Decide on a monorepo tool: turborepo or rushjs](https://github.com/Seneca-CDOT/telescope/issues/1778): [PR2721 - ready!](https://github.com/Seneca-CDOT/telescope/pull/2721)
 - Start migrating our monorepo to use it.  How can we do this in stages?  Where to start?
 - [See if we can bring Satellite into the Telescope repo](https://github.com/Seneca-CDOT/telescope/issues/2677)
 
@@ -64,12 +65,12 @@
 - [Implement better dark-mode code colours with Highlight.js](https://github.com/Seneca-CDOT/telescope/issues/2377)
 
 # Maintenance
-@tcvan0707, @sirinoks, @JerryHue
+@tcvan0707, @sirinoks, @JerryHue, @TDDR
 - [Bugs with Git and GitHub version info on Telescope home page](https://github.com/Seneca-CDOT/telescope/issues/2650), and [wrong commit SHA in staging](https://github.com/Seneca-CDOT/telescope/issues/2697)
 - [GitHub rate limiting in Dashboard](https://github.com/Seneca-CDOT/telescope/issues/2591)
 - Dependency updates for Telescope and Satellite
 - [Extract ElasticSearch and expose from Satellite to all microservices](https://github.com/Seneca-CDOT/telescope/issues/2578)
 - Create GitHub Projects for the areas of work we'll be focused on in the coming releases, triage issues/PRs into them
 [Discussion Opened](https://github.com/Seneca-CDOT/telescope/discussions/2704)
-
-
+- [Slimming Telescopes Docker Images](https://github.com/Seneca-CDOT/telescope/issues/2526)
+- [Automate Docker builds with ACtions](https://github.com/Seneca-CDOT/telescope/issues/1743)
