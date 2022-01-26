@@ -112,7 +112,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Amasia Nalbandian | [Continuing Open Source](https://dev.to/amasianalbandian/continuing-open-source-1bff), [Pathway to Tel 3.0](https://dev.to/amasianalbandian/pathway-to-telescope-30-24pb) | [PR 1](https://github.com/Seneca-CDOT/telescope/pull/2617) [My oopsie PR](https://github.com/Seneca-CDOT/telescope/pull/2699) |
 | Anatoliy Serputov | [Week 1](https://dev.to/aserputov/telescope-2907), [Week 2](https://dev.to/aserputov/telescope-w2-50g5) | - |
 | Duc Bui Manh | [Week 1](https://dev.to/dukemanh/osd700-winter-2022-d0b) | - |
-| Joel Azwar | [Week 1](https://joelazwaros.blogspot.com/2022/01/osd700-preface.html) | - |
+| Joel Azwar | [Week 1](https://joelazwaros.blogspot.com/2022/01/osd700-preface.html), [Week 2.5](https://joelazwaros.blogspot.com/2022/01/osd700-so-far.html) | - |
 ### Release 2.6
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
