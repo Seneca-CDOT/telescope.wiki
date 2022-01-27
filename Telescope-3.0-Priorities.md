@@ -45,8 +45,6 @@ The following is a summary of the priorities expressed by team members in their 
   - API back-end
   - Bug fixing
 - Roxanne Lee
-  - React
-  - React Native
   - Microservices
   - Search
   - GitHub API and data mining
@@ -98,7 +96,6 @@ The following is a summary of the priorities expressed by team members in their 
   - Tue Nguyen
   - Kevan Yang
   - Diana Belokon
-  - Roxanne Lee
   - Hung Nguyen
   - James Mai
   - Amasia Nalbandian
@@ -116,7 +113,6 @@ The following is a summary of the priorities expressed by team members in their 
   - Joel Azwar
 - React Native front-end
   - Luigi Zaccagnini
-  - Roxanne Lee
   - Anatoliy Serputov
   - Diana Belokon
 - tooling, automation
