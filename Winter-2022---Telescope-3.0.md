@@ -25,7 +25,7 @@ Everyone on the team is required to take regular rotations as Sheriff and Backup
 |1     | Jan 10 | David Humphrey |                |                |
 |2     | Jan 17 | Tim Roberts    | Jia Hua Zou | David Humphrey |
 |3     | Jan 24 | Duc Bui Manh   |AmasiaNalbandian| Tue Nguyen     |
-|4     | Jan 31 |  | Alex Romanova | Duc Bui Manh   |          
+|4     | Jan 31 | A Serputov | Alex Romanova | Duc Bui Manh   |          
 |5     | Feb 7  | Francesco Menghi |   Joel Azwar  | Kevan Yang               |          
 |6     | Feb 14 | Kevan Yang               | Tue Nguyen | Francesco Menghi |          
 |7     | Feb 21 | A Serputov     |               |  |          
