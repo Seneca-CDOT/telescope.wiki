@@ -118,6 +118,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Name      | Blog Posts (URLs) | PRs (URLs) |
 |-----------|-------------------|------------|
 | Alex Romanova | [Week 3](https://dev.to/sirinoks/testing-many-reposissues-1jg) | [#2716](https://github.com/Seneca-CDOT/telescope/pull/2716) [#2740](https://github.com/Seneca-CDOT/telescope/pull/2740) |
+| Tim Roberts | [Week 3](https://dps909tddr.tech.blog/this-blog-contains-no-images-yet/)|-|
 
 ### Release 2.7
 
