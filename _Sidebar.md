@@ -17,7 +17,9 @@ How to:
 <hr />
 
 Latest Triage meeting:  
+- [27 January 2022](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-January-27,-2022---Release-2.6)
 - [20 January 2022](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-January-20,-2022)
+
 
 Older Triage meetings:
 - [13 April 2021](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-on-April-13th,-2021)
