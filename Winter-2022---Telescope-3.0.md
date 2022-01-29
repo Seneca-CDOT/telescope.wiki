@@ -121,7 +121,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Tim Roberts | [Week 3](https://dps909tddr.tech.blog/this-blog-contains-no-images-yet/)|-|
 | A Serputov  | [Week 3](https://dev.to/aserputov/how-to-be-a-maintainer-of-the-huge-open-source-project-33ef)|-|
 | Diana Belokon | [Week 3](https://dev.to/belokond/a-quick-update-for-telescope-26-32fm) | - |
-| Roxanne Lee |[Week 3](https://dev.to/rclee/260-pre-al) | [2753](https://github.com/Seneca-CDOT/telescope/pull/2753), [2759](https://github.com/Seneca-CDOT/telescope/pull/2759), [2771](https://github.com/Seneca-CDOT/telescope/pull/2771) |
+| Roxanne Lee |[Week 3](https://dev.to/rclee/260-pre-al) | [#2753](https://github.com/Seneca-CDOT/telescope/pull/2753) [#2759](https://github.com/Seneca-CDOT/telescope/pull/2759) [#2771](https://github.com/Seneca-CDOT/telescope/pull/2771) |
 
 ### Release 2.7
 
