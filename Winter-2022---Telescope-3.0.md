@@ -123,7 +123,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Diana Belokon | [Week 3](https://dev.to/belokond/a-quick-update-for-telescope-26-32fm) | - |
 | Roxanne Lee |[Week 3](https://dev.to/rclee/260-pre-al) | [#2753](https://github.com/Seneca-CDOT/telescope/pull/2753) [#2759](https://github.com/Seneca-CDOT/telescope/pull/2759) [#2771](https://github.com/Seneca-CDOT/telescope/pull/2771) |
 | Kevan Yang |[Week 3](https://dev.to/pandanoxes/mid-way-before-release-26-15fe) | [#25](https://github.com/Seneca-CDOT/satellite/pull/25), [#37](https://github.com/Seneca-CDOT/satellite/pull/37), [#26](https://github.com/Seneca-CDOT/satellite/pull/26), [#2700](https://github.com/Seneca-CDOT/telescope/pull/2700), [#40](https://github.com/Seneca-CDOT/satellite/pull/40), [#2751](https://github.com/Seneca-CDOT/telescope/pull/2751)|
-| Francesco Menghi | [Week 3](https://dev.to/menghif/turborepo-react-native-and-more-2m0h) | [#2772](https://github.com/Seneca-CDOT/telescope/pull/2772), [#2726](https://github.com/Seneca-CDOT/telescope/pull/2726), [#2749](https://github.com/Seneca-CDOT/telescope/pull/2749), [#2721](https://github.com/Seneca-CDOT/telescope/pull/2721), [#2744](https://github.com/Seneca-CDOT/telescope/pull/2744) |
+| Francesco Menghi | [Week 3](https://dev.to/menghif/turborepo-react-native-and-more-2m0h) | [#2726](https://github.com/Seneca-CDOT/telescope/pull/2726), [#2749](https://github.com/Seneca-CDOT/telescope/pull/2749), [#2721](https://github.com/Seneca-CDOT/telescope/pull/2721), [#2744](https://github.com/Seneca-CDOT/telescope/pull/2744) |
 | Gerardo Enrique Arriaga Rendon | [Week 3](https://dev.to/jerryhue/collecting-dependency-information-for-telescope-26-1nd) | - |
 
 ### Release 2.7
