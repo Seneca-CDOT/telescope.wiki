@@ -126,6 +126,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Francesco Menghi | [Week 3](https://dev.to/menghif/turborepo-react-native-and-more-2m0h) | [#2726](https://github.com/Seneca-CDOT/telescope/pull/2726), [#2749](https://github.com/Seneca-CDOT/telescope/pull/2749), [#2721](https://github.com/Seneca-CDOT/telescope/pull/2721), [#2744](https://github.com/Seneca-CDOT/telescope/pull/2744) |
 | Gerardo Enrique Arriaga Rendon | [Week 3](https://dev.to/jerryhue/collecting-dependency-information-for-telescope-26-1nd) | - |
 | Joel Azwar | - | [#2758](https://github.com/Seneca-CDOT/telescope/pull/2758) |
+| Tue Nguyen | [Week3](https://dev.to/tuenguyen2911_67/working-towards-26-release-4o1i) | [#2716](https://github.com/Seneca-CDOT/telescope/pull/2716) |
 
 ### Release 2.7
 
