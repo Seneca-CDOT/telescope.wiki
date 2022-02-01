@@ -127,6 +127,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Gerardo Enrique Arriaga Rendon | [Week 3](https://dev.to/jerryhue/collecting-dependency-information-for-telescope-26-1nd) | - |
 | Joel Azwar | [Week 3](https://joelazwaros.blogspot.com/2022/01/road-to-260.html) | [#2758](https://github.com/Seneca-CDOT/telescope/pull/2758) |
 | Tue Nguyen | [Week3](https://dev.to/tuenguyen2911_67/working-towards-26-release-4o1i) | [#2716](https://github.com/Seneca-CDOT/telescope/pull/2716) |
+| James Mai | [Week3](https://dev.to/beamazedvariable/week-3-testing-procedure-h7) | [#2665](https://github.com/Seneca-CDOT/telescope/pull/2665) [#2750](https://github.com/Seneca-CDOT/telescope/pull/2750) [#2706](https://github.com/Seneca-CDOT/telescope/pull/2706) |
 
 ### Release 2.7
 
