@@ -128,6 +128,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Joel Azwar | [Week 3](https://joelazwaros.blogspot.com/2022/01/road-to-260.html) | [#2758](https://github.com/Seneca-CDOT/telescope/pull/2758) |
 | Tue Nguyen | [Week3](https://dev.to/tuenguyen2911_67/working-towards-26-release-4o1i) | [#2716](https://github.com/Seneca-CDOT/telescope/pull/2716) |
 | James Mai | [Week3](https://dev.to/beamazedvariable/week-3-testing-procedure-h7) | [#2665](https://github.com/Seneca-CDOT/telescope/pull/2665) [#2750](https://github.com/Seneca-CDOT/telescope/pull/2750) [#2706](https://github.com/Seneca-CDOT/telescope/pull/2706) |
+| Duc Bui Manh | [2.6](https://dev.to/dukemanh/telescope-26-update-5bee) | [1](https://github.com/Seneca-CDOT/telescope/pull/2743),[2](https://github.com/Seneca-CDOT/telescope/pull/2780),[3](https://github.com/Seneca-CDOT/telescope/pull/2779), [4](https://github.com/Seneca-CDOT/telescope/pull/2754)|
 
 ### Release 2.7
 
