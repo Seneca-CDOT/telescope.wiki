@@ -91,7 +91,6 @@ The following is a summary of the priorities expressed by team members in their 
 
 - React, TS, next.js, web front-end
   - Tim Roberts
-  - Alex Romanova
   - Francesco Menghi
   - Tue Nguyen
   - Kevan Yang
