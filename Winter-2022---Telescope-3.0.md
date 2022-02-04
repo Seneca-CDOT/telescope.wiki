@@ -117,7 +117,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
 |-----------|-------------------|------------|
-| Alex Romanova | [Week 3](https://dev.to/sirinoks/testing-many-reposissues-1jg) | [#2716](https://github.com/Seneca-CDOT/telescope/pull/2716) [#2740](https://github.com/Seneca-CDOT/telescope/pull/2740), [#2820](https://github.com/Seneca-CDOT/telescope/pull/2820) |
+| Alex Romanova | [Week 3](https://dev.to/sirinoks/testing-many-reposissues-1jg), [Week 4](https://dev.to/sirinoks/sheriff-week-2iei) | [#2716](https://github.com/Seneca-CDOT/telescope/pull/2716) [#2740](https://github.com/Seneca-CDOT/telescope/pull/2740), [#2820](https://github.com/Seneca-CDOT/telescope/pull/2820) |
 | Tim Roberts | [Week 3](https://dps909tddr.tech.blog/this-blog-contains-no-images-yet/)|-|
 | A Serputov  | [Week 3](https://dev.to/aserputov/how-to-be-a-maintainer-of-the-huge-open-source-project-33ef)|-|
 | Diana Belokon | [Week 3](https://dev.to/belokond/a-quick-update-for-telescope-26-32fm) | - |
