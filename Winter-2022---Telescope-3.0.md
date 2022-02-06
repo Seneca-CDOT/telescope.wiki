@@ -132,6 +132,9 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Amasia Nalbandian | [Taking Lead in Telescope](https://dev.to/amasianalbandian/taking-lead-in-telescope-i8o), [Setbacks are expected](https://dev.to/amasianalbandian/setbacks-are-expected-2f14)| [#2798](https://github.com/Seneca-CDOT/telescope/pull/2798),[#2790](https://github.com/Seneca-CDOT/telescope/pull/2790), [2793](https://github.com/Seneca-CDOT/telescope/pull/2795), [2786](https://github.com/Seneca-CDOT/telescope/pull/2787), [2742](https://github.com/Seneca-CDOT/telescope/pull/2742)|
 | Thanh Cong Van | [Week 3](https://dev.to/tcvan0707/update-for-telescope-26-16gl), [Week 4](https://dev.to/tcvan0707/quick-update-for-telescope-v260-gdi) | |
 | Hung Nguyen | [Week 3](https://dev.to/nguyenhung15913/preparing-for-telescope-26-3745) | https://github.com/Seneca-CDOT/telescope/pull/2824 |
+|Jia Hua Zou | [Week3](https://dev.to/jiahuazou/prerelease-26-2imh) |
+
+
 ### Release 2.7
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
