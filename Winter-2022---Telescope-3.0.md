@@ -54,13 +54,13 @@ The 3.0 development work will be done by a mix of current and former students, a
 | Amasia Nalbandian | | @Amasia | [AmasiaNalbandian](https://github.com/AmasiaNalbandian) | https://dev.to/amasianalbandian |
 | Hung Nguyen | | @Hung Nguyen | [nguyenhung15913](https://github.com/nguyenhung15913) | https://dev.to/nguyenhung15913 |
 | Tue Nguyen | | @Tue Nguyen | [TueeNguyen](https://github.com/TueeNguyen) | https://dev.to/tuenguyen2911_67 |
-| Manan Patel | | @Manan311 | [Manan311](https://github.com/Manan311) | https://manan-patels-blog.blogspot.com/ |
+| Manan Patel (?) | | @Manan311 | [Manan311](https://github.com/Manan311) | https://manan-patels-blog.blogspot.com/ |
 | Tim Roberts | | @Tim Roberts| [TDDR](https://github.com/TDDR) | https://dps909tddr.tech.blog |
 | Alex Romanova | | @Alex Romanova / Sirinoks | [sirinoks](https://github.com/sirinoks) | https://dev.to/sirinoks |  
 | Anatoliy Serputov | | @Anatoliy Serputov | [aserputov](https://github.com/aserputov) | https://dev.to/aserputov | 
 | Thanh Cong Van | Steven | @Thanh Van | [tcvan0707](https://github.com/tcvan0707) | https://dev.to/tcvan0707 |
 | Kevan Yang |  | @Kevan Yang | [Kevan-Y](https://github.com/Kevan-Y) | https://dev.to/pandanoxes |
-| Luigi Zaccagnini | | @Luigi Zaccagnini | [LuigiZaccagnini](https://github.com/LuigiZaccagnini) | https://dev.to/luigizaccagnini |
+| Luigi Zaccagnini (Left)| | @Luigi Zaccagnini | [LuigiZaccagnini](https://github.com/LuigiZaccagnini) | https://dev.to/luigizaccagnini |
 | Phuoc Mai | James | @James Mai | [tpmai22](https://github.com/tpmai22) | https://dev.to/beamazedvariable |
 | Jia Hua Zou|  | @Jia Hua Zou  | [JiaHua-Zou](https://github.com/JiaHua-Zou) | https://dev.to/jiahuazou | 
 
