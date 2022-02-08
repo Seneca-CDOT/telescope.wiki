@@ -139,6 +139,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
 |-----------|-------------------|------------|
+| Tim Roberts | [Week 5](https://dev.to/tddr/a-glimpse-into-my-future-40ka) |-|
 
 ### Release 2.8
 
