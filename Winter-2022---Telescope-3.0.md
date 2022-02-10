@@ -28,7 +28,7 @@ Everyone on the team is required to take regular rotations as Sheriff and Backup
 |4     | Jan 31 | A Serputov | Alex Romanova | Duc Bui Manh   |          
 |5     | Feb 7  | Kevan Yang |   Joel Azwar  | Francesco Menghi               |          
 |6     | Feb 14 | Francesco Menghi               | Tue Nguyen | Kevan Yang |          
-|7     | Feb 21 | A Serputov     |   Alex Romanova   |  |          
+|7     | Feb 21 | A Serputov     |   Alex Romanova   | Tue Nguyen |          
 |Study Week  | Feb 28 |                |                |                |          
 |8     | Mar 7  |   James Mai             | Duc Bui Manh  | A Serputov     |        
 |9     | Mar 14 |   Joel Azwar       | Roxanne Lee | Tim Roberts    |          
