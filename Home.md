@@ -15,15 +15,15 @@ Welcome to the Telescope wiki!
 - [Front end Port: List of Components](https://github.com/Seneca-CDOT/telescope/wiki/Front-end-Port:-List-of-Components)
 
 ## 2020 (Telescope 0.5 - 1.4)
-| Document | Description |
-| -------- | ----------- |
-| [Triage Meeting Jan 13, 2020](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-Jan-13-2020)  | 0.5 Status/Learning Demo. Triage led by Miguel and Ana |
-| [Triage Meeting Jan 20, 2020](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-Jan-20,-2020) | Release 0.5. Triage led by Josue and Calvin |
-| [Triage Meeting Jan 27, 2020](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-Jan-27,-2020) | 0.6 Status/Learning Demo. Triage led by Krystyna and James |
-| [Triage Meeting Feb 3, 2020](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-Feb-3,-2020) | Release 0.6. Triage led by Rafi and Julia |
-| [Planning Meeting Feb 10, 2020](https://github.com/Seneca-CDOT/telescope/wiki/Planning-Session,-Feb-10,-2020) | 0.7 Status/Learning Demo. Plan for Release 0.7 |
-| [Triage Meeting Mar 2, 2020](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-Mar-2,-2020) | 0.8 Status/Learning Demo. Triage led by Calvin and Josue |
-| [Triage Meeting Mar 9, 2020](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-Mar-9,-2020) | 0.8 Release postponed. Triage led by Krystyna and Josue |
-| [Planning Meeting Mar 11, 2020](https://github.com/Seneca-CDOT/telescope/wiki/Planning-meeting-(0.8,-0.9,-1.0),-March-11th) | Plan for Release 0.8 |
-| [Planning Meeting Mar 23, 2020](https://github.com/Seneca-CDOT/telescope/wiki/Planning-Meeting---March-23) | Release schedule set for 0.9, 1.0 alpha, and 1.0 |
-| [Planning](https://github.com/Seneca-CDOT/telescope/wiki/1.4-Planning) | Plan for Release 1.4. Fall 2020 DPS909 and OSD600 students join Telescope to improve application and bring ideas |
+| Date | Event | Description |
+| ---- | -------- | ----------- |
+| Jan 13, 2020 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-Jan-13-2020)  | 0.5 Status/Learning Demo. Triage led by Miguel and Ana |
+| Jan 20, 2020 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-Jan-20,-2020) | Release 0.5. Triage led by Josue and Calvin |
+| Jan 27, 2020 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-Jan-27,-2020) | 0.6 Status/Learning Demo. Triage led by Krystyna and James |
+| Feb 3, 2020 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-Feb-3,-2020) | Release 0.6. Triage led by Rafi and Julia |
+| Feb 10, 2020 | [Planning Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Planning-Session,-Feb-10,-2020) | 0.7 Status/Learning Demo. Plan for Release 0.7 |
+| Mar 2, 2020 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-Mar-2,-2020) | 0.8 Status/Learning Demo. Triage led by Calvin and Josue |
+| Mar 9, 2020 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-Mar-9,-2020) | 0.8 Release postponed. Triage led by Krystyna and Josue |
+| Mar 11, 2020 | [Planning Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Planning-meeting-(0.8,-0.9,-1.0),-March-11th) | Plan for Release 0.8 |
+| Mar 23, 2020 | [Planning Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Planning-Meeting---March-23) | Release schedule set for 0.9, 1.0 alpha, and 1.0 |
+| | [Planning](https://github.com/Seneca-CDOT/telescope/wiki/1.4-Planning) | Plan for Release 1.4. Fall 2020 DPS909 and OSD600 students join Telescope to improve application and bring ideas |
