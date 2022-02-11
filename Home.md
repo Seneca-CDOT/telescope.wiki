@@ -22,11 +22,11 @@ Welcome to the Telescope wiki!
 | Feb 16, 2021 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-February-16th,-2021) | Led by Minh and Yuan |
 | Feb 23, 2021 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-February-23th,-2021) | Led by Ilya and Abdul |
 | Mar 9, 2021 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-March-9th,-2021) | Led by Royce and Anton |
-| Mar 16, 2021 | [Triage Meeting | Led by Chris and Mo |
-| Mar 23, 2021 | [Triage Meeting | Written by Abdul |
-| Mar 30, 2021 | [Triage Meeting | Led by Chris and Royce |
-| Apr 6, 2021 | [Triage Meeting | Written by Ilya |
-| Apr 13, 2021 | [Triage Meeting | Written by Abdul |
+| Mar 16, 2021 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting---March-16th-2021) | Led by Chris and Mo |
+| Mar 23, 2021 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-Mar-23rd,-2021) | Written by Yuan |
+| Mar 30, 2021 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-March-30th,-2021) | Led by Chris and Royce |
+| Apr 6, 2021 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-1.9.5-Notes-(6th-of-April,-2021)) | Written by Ilya |
+| Apr 13, 2021 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-on-April-13th,-2021) | Written by Abdul |
 
 ## 2020 (Telescope 0.5 - 1.4)
 | Date | Event | Description |
