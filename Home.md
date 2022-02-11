@@ -14,6 +14,20 @@ Welcome to the Telescope wiki!
 - [Telescope 2.0 Planning](https://github.com/Seneca-CDOT/telescope/wiki/Telescope-2.0-Planning)
 - [Front end Port: List of Components](https://github.com/Seneca-CDOT/telescope/wiki/Front-end-Port:-List-of-Components)
 
+| Date | Event | Description |
+| ---- | -------- | ----------- |
+| Jan 26, 2021 | [Triage Meeting] | |
+| Feb 2, 2021 | [Triage Meeting] | |
+| Feb 9, 2021 | [Triage Meeting] | |
+| Feb 16, 2021 | [Triage Meeting | |
+| Feb 23, 2021 | [Triage Meeting | |
+| Mar 9, 2021 | [Triage Meeting | |
+| Mar 16, 2021 | [Triage Meeting | |
+| Mar 23, 2021 | [Triage Meeting | |
+| Mar 30, 2021 | [Triage Meeting | |
+| Apr 6, 2021 | [Triage Meeting | |
+| Apr 13, 2021 | [Triage Meeting | |
+
 ## 2020 (Telescope 0.5 - 1.4)
 | Date | Event | Description |
 | ---- | -------- | ----------- |
