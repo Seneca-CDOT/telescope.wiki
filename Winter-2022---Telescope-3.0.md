@@ -143,6 +143,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Francesco Menghi | [Week 5](https://dev.to/menghif/packages-docs-and-accessibility-46k7) | [#2862](https://github.com/Seneca-CDOT/telescope/pull/2862), [#2884](https://github.com/Seneca-CDOT/telescope/pull/2884), [#2888](https://github.com/Seneca-CDOT/telescope/pull/2888) |
 | Alex Romanova | [Week 5](https://dev.to/sirinoks/telescope-stream-2bak) | - |
 | Roxanne Lee | [Week 5](https://dev.to/rclee/270-pre-2k5n) | [2892](https://github.com/Seneca-CDOT/telescope/pull/2892) |
+| Diana Belokon | [Blog#1](), [Blog#2]() | [PR#1](https://github.com/Seneca-CDOT/telescope/pull/2904), [PR#2]() |
 
 
 ### Release 2.8
