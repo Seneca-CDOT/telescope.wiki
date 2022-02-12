@@ -140,6 +140,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Name      | Blog Posts (URLs) | PRs (URLs) |
 |-----------|-------------------|------------|
 | Tim Roberts | [Week 5](https://dev.to/tddr/a-glimpse-into-my-future-40ka) |-|
+| Francesco Menghi | [Week 5](https://dev.to/menghif/packages-docs-and-accessibility-46k7) | [#2862](https://github.com/Seneca-CDOT/telescope/pull/2862), [#2884](https://github.com/Seneca-CDOT/telescope/pull/2884), [#2888](https://github.com/Seneca-CDOT/telescope/pull/2888) |
 
 ### Release 2.8
 
