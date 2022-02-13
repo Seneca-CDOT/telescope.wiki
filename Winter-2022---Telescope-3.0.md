@@ -145,6 +145,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Roxanne Lee | [Week 5](https://dev.to/rclee/270-pre-2k5n) | [2892](https://github.com/Seneca-CDOT/telescope/pull/2892) |
 | Diana Belokon | [Blog#1](https://dev.to/belokond/reviving-the-parser-service-in-telescope-l79), [Blog#2]() | [PR#1](https://github.com/Seneca-CDOT/telescope/pull/2904), [PR#2](https://github.com/Seneca-CDOT/telescope/pull/2906) |
 | Gerardo Enrique Arriaga Rendon | [Week 5](https://dev.to/jerryhue/some-bug-fixes-along-the-way-4gce) | [#2845](https://github.com/Seneca-CDOT/telescope/pull/2845), [#2847](https://github.com/Seneca-CDOT/telescope/pull/2847), [#2838](https://github.com/Seneca-CDOT/telescope/pull/2838) |
+| Gerardo Enrique Arriaga Rendon | (blog)[https://dev.to/dukemanh/week-4-notes-3c78] | [Telescope #2838](https://github.com/Seneca-CDOT/telescope/pull/2844), [#2838](https://github.com/Seneca-CDOT/telescope/pull/2838), [SupbaseGrid #114](https://github.com/supabase/grid/pull/114#issuecomment-1035883023), [pg-meta #181](https://github.com/supabase/postgres-meta/pull/181#issuecomment-1032228291) | 
 
 
 ### Release 2.8
