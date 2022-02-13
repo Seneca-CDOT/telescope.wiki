@@ -1,6 +1,6 @@
-Unsure where to start? Don't get the whole picture? Become a Project keeper! At least while you explore Telescope.
+*Unsure where to start? Don't get the whole picture? Become a Project keeper! At least while you explore Telescope.*
 
-A Project keeper is one who's task is to find out about the project as a whole. You know how we have sheriffs? You are somewhat like a sheriff but without a week limit. 
+**A Project keeper is one who's task is to find out about the project as a whole. You know how we have sheriffs? You are somewhat like a sheriff but without a week limit.**
 
 ## Why is it a good idea to start as a Project keeper? 
 As you are new, you are unaware of many parts of Telescope. There is no other way to explore it, other than doing what a Project keeper does. Or, you know, reading some document that a Project keeper made for you already. 
