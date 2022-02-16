@@ -14,10 +14,10 @@ There is no single location for Supabase, since it is overlapped in our microser
 * [src/api/sso/supabase.js](https://github.com/Seneca-CDOT/telescope/blob/master/src/api/sso/src/supabase.js)
 * [src/api/sso/middleware.js](https://github.com/Seneca-CDOT/telescope/blob/master/src/api/sso/src/middleware.js)
 
-## Authorization
+### Authorization
 We can use the same secret to have our tokens allow access to Telescope areas and Supabase tools, such as database
 
-## Database
+### Database
 On PostgreSQL
 Provides Row level security, where it checks your access to each row. Could be implemented so that a user can only access a row with their own data.
 We plan to have users in the database
