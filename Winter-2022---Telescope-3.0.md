@@ -112,7 +112,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Amasia Nalbandian | [Continuing Open Source](https://dev.to/amasianalbandian/continuing-open-source-1bff), [Pathway to Tel 3.0](https://dev.to/amasianalbandian/pathway-to-telescope-30-24pb) | [PR 1](https://github.com/Seneca-CDOT/telescope/pull/2617) [My oopsie PR](https://github.com/Seneca-CDOT/telescope/pull/2699) |
 | Anatoliy Serputov | [Week 1](https://dev.to/aserputov/telescope-2907), [Week 2](https://dev.to/aserputov/telescope-w2-50g5) | - |
 | Duc Bui Manh | [Week 1](https://dev.to/dukemanh/osd700-winter-2022-d0b) | - |
-| Joel Azwar | [Week 1](https://joelazwaros.blogspot.com/2022/01/osd700-preface.html), [Week 2.5](https://joelazwaros.blogspot.com/2022/01/osd700-so-far.html) | - |
+| Joel Azwar | [Week 1](https://joelazwaros.blogspot.com/2022/01/osd700-preface.html), [Week 2](https://joelazwaros.blogspot.com/2022/01/osd700-so-far.html) | - |
 ### Release 2.6
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
@@ -125,7 +125,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Kevan Yang |[Week 3](https://dev.to/pandanoxes/mid-way-before-release-26-15fe) [Week 4](https://dev.to/pandanoxes/new-knowledge-40kb)| [#25](https://github.com/Seneca-CDOT/satellite/pull/25), [#37](https://github.com/Seneca-CDOT/satellite/pull/37), [#26](https://github.com/Seneca-CDOT/satellite/pull/26), [#2700](https://github.com/Seneca-CDOT/telescope/pull/2700), [#40](https://github.com/Seneca-CDOT/satellite/pull/40), [#2751](https://github.com/Seneca-CDOT/telescope/pull/2751)|
 | Francesco Menghi | [Week 3](https://dev.to/menghif/turborepo-react-native-and-more-2m0h), [Week 4](https://dev.to/menghif/fixes-and-documentation-hg6) | [#2726](https://github.com/Seneca-CDOT/telescope/pull/2726), [#2749](https://github.com/Seneca-CDOT/telescope/pull/2749), [#2721](https://github.com/Seneca-CDOT/telescope/pull/2721), [#2744](https://github.com/Seneca-CDOT/telescope/pull/2744), [#2813](https://github.com/Seneca-CDOT/telescope/pull/2813), [#2839](https://github.com/Seneca-CDOT/telescope/pull/2839) |
 | Gerardo Enrique Arriaga Rendon | [Week 3](https://dev.to/jerryhue/collecting-dependency-information-for-telescope-26-1nd) [Week 4](https://dev.to/jerryhue/reflections-on-thinking-an6) | - |
-| Joel Azwar | [Week 3](https://joelazwaros.blogspot.com/2022/01/road-to-260.html) | [#2758](https://github.com/Seneca-CDOT/telescope/pull/2758) |
+| Joel Azwar | [Week 3](https://joelazwaros.blogspot.com/2022/01/road-to-260.html) [Week 4](https://joelazwaros.blogspot.com/2022/02/enforcing-telescope-law.html)  | [#2758](https://github.com/Seneca-CDOT/telescope/pull/2758) |
 | Tue Nguyen | [Week3](https://dev.to/tuenguyen2911_67/working-towards-26-release-4o1i), [Week4](https://dev.to/tuenguyen2911_67/final-progress-on-26-release-4mpa) | [#2716](https://github.com/Seneca-CDOT/telescope/pull/2716) [#2781](https://github.com/Seneca-CDOT/telescope/pull/2716) |
 | James Mai | [Week3](https://dev.to/beamazedvariable/week-3-testing-procedure-h7) [Week4](https://dev.to/beamazedvariable/week-4-starting-with-react-native-51gh) | [#2665](https://github.com/Seneca-CDOT/telescope/pull/2665) [#2750](https://github.com/Seneca-CDOT/telescope/pull/2750) [#2706](https://github.com/Seneca-CDOT/telescope/pull/2706) [#2841](https://github.com/Seneca-CDOT/telescope/pull/2841) [#2825](https://github.com/Seneca-CDOT/telescope/pull/2825)|
 | Duc Bui Manh | [2.6](https://dev.to/dukemanh/telescope-26-update-5bee) | [1](https://github.com/Seneca-CDOT/telescope/pull/2743),[2](https://github.com/Seneca-CDOT/telescope/pull/2780),[3](https://github.com/Seneca-CDOT/telescope/pull/2779), [4](https://github.com/Seneca-CDOT/telescope/pull/2754)|
@@ -148,7 +148,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Duc Bui Manh | [blog](https://dev.to/dukemanh/week-4-notes-3c78) | [Telescope #2844](https://github.com/Seneca-CDOT/telescope/pull/2844), , [SupbaseGrid #114](https://github.com/supabase/grid/pull/114#issuecomment-1035883023), [pg-meta #181](https://github.com/supabase/postgres-meta/pull/181#issuecomment-1032228291) | 
 | Kevan Yang| [blog](https://dev.to/pandanoxes/my-turn-to-be-sherriff-1h7h) |[PR #2821](https://github.com/Seneca-CDOT/telescope/pull/2821)|
 | Tue Nguyen | [Week5](https://dev.to/tuenguyen2911_67/5th-week-in-fjl) | [#2846](https://github.com/Seneca-CDOT/telescope/pull/2846), [#2851](https://github.com/Seneca-CDOT/telescope/pull/2851)
-| Joel Azwar | [Week 4](https://joelazwaros.blogspot.com/2022/02/enforcing-telescope-law.html) | 
+| Joel Azwar | [Week 5](https://joelazwaros.blogspot.com/2022/02/telescope-27-and-long-overdue-blog-post.html) | [#2869](https://github.com/Seneca-CDOT/telescope/pull/2968), [#2957](https://github.com/Seneca-CDOT/telescope/pull/2957), [#61](https://github.com/Seneca-CDOT/satellite/pull/61)
 | Thanh Cong Van | [Week 5](https://dev.to/tcvan0707/exploring-new-things-3ih4), [Week 6](https://dev.to/tcvan0707/telescope-v270-46de)| [#2893](https://github.com/Seneca-CDOT/telescope/pull/2893), [#2862](https://github.com/Seneca-CDOT/telescope/pull/2862)|
 |Jia Hua Zou | [Week 5](https://dev.to/jiahuazou/search-test-pt1-3m27) | |
 | Hung Nguyen | [Week 5](https://dev.to/nguyenhung15913/home-page-using-react-native-for-telescope-48) | |
