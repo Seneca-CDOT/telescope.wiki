@@ -149,7 +149,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Kevan Yang| [blog](https://dev.to/pandanoxes/my-turn-to-be-sherriff-1h7h) |[PR #2821](https://github.com/Seneca-CDOT/telescope/pull/2821)|
 | Tue Nguyen | [Week5](https://dev.to/tuenguyen2911_67/5th-week-in-fjl) | [#2846](https://github.com/Seneca-CDOT/telescope/pull/2846), [#2851](https://github.com/Seneca-CDOT/telescope/pull/2851)
 | Joel Azwar | [Week 4](https://joelazwaros.blogspot.com/2022/02/enforcing-telescope-law.html) | 
-| Thanh Cong Van | [Week 5](https://dev.to/tcvan0707/exploring-new-things-3ih4)| [#2893](https://github.com/Seneca-CDOT/telescope/pull/2893), [#2862](https://github.com/Seneca-CDOT/telescope/pull/2862)|
+| Thanh Cong Van | [Week 5](https://dev.to/tcvan0707/exploring-new-things-3ih4), [Week 6](https://dev.to/tcvan0707/telescope-v270-46de)| [#2893](https://github.com/Seneca-CDOT/telescope/pull/2893), [#2862](https://github.com/Seneca-CDOT/telescope/pull/2862)|
 |Jia Hua Zou | [Week 5](https://dev.to/jiahuazou/search-test-pt1-3m27) | |
 | Hung Nguyen | [Week 5](https://dev.to/nguyenhung15913/home-page-using-react-native-for-telescope-48) | |
 | Amasia Nalbandian| [blog](https://dev.to/amasianalbandian/debugging-and-explorationg-bhj) |[PR #2920](https://github.com/Seneca-CDOT/telescope/pull/2920)|
