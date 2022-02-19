@@ -8,6 +8,9 @@ Welcome to the Telescope wiki!
 ## Winter 2022 (Telescope 2.5 - 3.0)
 - [Winter 2022 - Telescope 3.0](https://github.com/Seneca-CDOT/telescope/wiki/Winter-2022---Telescope-3.0)
 - [Telescope 3.0 Planning](https://github.com/Seneca-CDOT/telescope/discussions/2586)
+- [How to be a Project Keeper](https://github.com/Seneca-CDOT/telescope/wiki/%5BUnder-construction%5D-How-to-be-a-Project-keeper)
+- [How Auth works](https://github.com/Seneca-CDOT/telescope/wiki/How-Auth-works)
+- [Supabase documentation](https://github.com/Seneca-CDOT/telescope/wiki/Supabase-documentation)
 
 ## Winter 2021 (Telescope 1.5 - 2.0)
 - [Winter 2021 - Telescope 2.0](https://github.com/Seneca-CDOT/telescope/wiki/Winter-2021---Telescope-2.0)
