@@ -159,7 +159,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
 |-----------|-------------------|------------|
-
+| Duc Bui Manh| [Screencast](https://dev.to/dukemanh/supabase-row-level-security-with-custom-auth-provider-4g9) ||
 ### Release 2.9
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
