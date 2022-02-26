@@ -163,6 +163,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Duc Bui Manh| [Screencast](https://dev.to/dukemanh/supabase-row-level-security-with-custom-auth-provider-4g9) ||
 | Alex Romanova | [Week 7](https://dev.to/sirinoks/major-planning-ukraine-32nf) |  |
 | Tim Roberts | [Week 7](https://dev.to/tddr/registering-imagessoon-3nk1) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3038) |
+| Roxanne Lee | [Week 7](https://dev.to/rclee/week-7-280-pre-2ik2)| [#3026](https://github.com/Seneca-CDOT/telescope/pull/3026), [#3050](https://github.com/Seneca-CDOT/telescope/pull/3050) |
 ### Release 2.9
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
