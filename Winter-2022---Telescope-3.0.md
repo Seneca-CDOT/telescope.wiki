@@ -167,7 +167,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Thanh Cong Van | [Week 7](https://dev.to/tcvan0707/telescope-v280-progress-4ih3) | |
 | Kevan Yang | [blog](https://dev.to/pandanoxes/telescope-28-planning-1h9f)|[#3041](https://github.com/Seneca-CDOT/telescope/pull/3041)|
 | Tue Nguyen | [blog](https://dev.to/tuenguyen2911_67/planning-for-release-28-55i3) | [#2846](https://github.com/Seneca-CDOT/telescope/pull/2846) | 
-
+| Amasia Nalbandian | [Remembering Hacktoberfest...](https://dev.to/amasianalbandian/remembering-hacktoberfest-2m6k) | [#3053](https://github.com/Seneca-CDOT/telescope/pull/3053) [#3062](https://github.com/Seneca-CDOT/telescope/pull/3062) [#3055](https://github.com/Seneca-CDOT/telescope/pull/3055) | 
 ### Release 2.9
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
