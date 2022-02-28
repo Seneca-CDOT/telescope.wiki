@@ -152,7 +152,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Thanh Cong Van | [Week 5](https://dev.to/tcvan0707/exploring-new-things-3ih4), [Week 6](https://dev.to/tcvan0707/telescope-v270-46de)| [#2893](https://github.com/Seneca-CDOT/telescope/pull/2893), [#2862](https://github.com/Seneca-CDOT/telescope/pull/2862)|
 |Jia Hua Zou | [Week 5](https://dev.to/jiahuazou/search-test-pt1-3m27), [Week 6](https://dev.to/jiahuazou/search-test-pt2-2aoh)| [#2806](https://github.com/Seneca-CDOT/telescope/pull/2806), [#2927](https://github.com/Seneca-CDOT/telescope/pull/2927) |
 | Hung Nguyen | [Week 5](https://dev.to/nguyenhung15913/home-page-using-react-native-for-telescope-48) [Week 6](https://dev.to/nguyenhung15913/update-for-week-6-3j2i) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3020) |
-| Amasia Nalbandian| [blog](https://dev.to/amasianalbandian/debugging-and-explorationg-bhj) |[PR #2920](https://github.com/Seneca-CDOT/telescope/pull/2920)|
+| Amasia Nalbandian| [Debugging and Exploration](https://dev.to/amasianalbandian/debugging-and-explorationg-bhj), [Never Ending Errors](https://dev.to/amasianalbandian/never-ending-errors-4mf8)|[PR #2920](https://github.com/Seneca-CDOT/telescope/pull/2920) [PR #2990](https://github.com/Seneca-CDOT/telescope/pull/2990) |
 | James Mai| [blog](https://dev.to/beamazedvariable/27-getting-better-4enn) |[PR #2953](https://github.com/Seneca-CDOT/telescope/pull/2953)[PR #2907](https://github.com/Seneca-CDOT/telescope/pull/2907)|
 | A Serputov| [blog]() [blog]() |[PR #]()[PR #]()|
 
