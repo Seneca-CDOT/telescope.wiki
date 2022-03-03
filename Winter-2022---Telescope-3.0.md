@@ -170,6 +170,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Amasia Nalbandian | [Remembering Hacktoberfest...](https://dev.to/amasianalbandian/remembering-hacktoberfest-2m6k) | [#3053](https://github.com/Seneca-CDOT/telescope/pull/3053) [#3062](https://github.com/Seneca-CDOT/telescope/pull/3062) [#3055](https://github.com/Seneca-CDOT/telescope/pull/3055) | 
 | Francesco Menghi | [Week 7](https://dev.to/menghif/publish-packages-from-within-a-monorepo-3b96) | [#3065](https://github.com/Seneca-CDOT/telescope/pull/3065) |
 | Diana Belokon | [Blog1](https://dev.to/belokond/behind-the-monitor-struggle-discovery-idea-celebration-2h6k), future [blog]() | future PRs [PR1](), [PR2]() |
+| Hung Nguyen | [Week 7](https://dev.to/nguyenhung15913/updating-on-current-works-55bg) | [PR](https://github.com/Seneca-CDOT/telescope/pull/3020) |
 ### Release 2.9
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
