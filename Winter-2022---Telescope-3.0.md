@@ -154,7 +154,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Hung Nguyen | [Week 5](https://dev.to/nguyenhung15913/home-page-using-react-native-for-telescope-48) [Week 6](https://dev.to/nguyenhung15913/update-for-week-6-3j2i) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3020) |
 | Amasia Nalbandian| [Debugging and Exploration](https://dev.to/amasianalbandian/debugging-and-explorationg-bhj), [Never Ending Errors](https://dev.to/amasianalbandian/never-ending-errors-4mf8)|[PR #2920](https://github.com/Seneca-CDOT/telescope/pull/2920) [PR #2990](https://github.com/Seneca-CDOT/telescope/pull/2990) |
 | James Mai| [blog](https://dev.to/beamazedvariable/27-getting-better-4enn) |[PR #2953](https://github.com/Seneca-CDOT/telescope/pull/2953)[PR #2907](https://github.com/Seneca-CDOT/telescope/pull/2907)|
-| A Serputov| [blog]() [blog]() |[PR #]()[PR #]()|
+| A Serputov| [week5](https://dev.to/aserputoff/my-plan-for-28-release-in-telescope-bj7) [week6](https://dev.to/aserputoff/my-second-experience-in-being-sheriff-1m2e) |[PR #]()[PR #]()|
 
 ### Release 2.8
 
@@ -171,6 +171,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Francesco Menghi | [Week 7](https://dev.to/menghif/publish-packages-from-within-a-monorepo-3b96) | [#3065](https://github.com/Seneca-CDOT/telescope/pull/3065) |
 | Diana Belokon | [Blog1](https://dev.to/belokond/behind-the-monitor-struggle-discovery-idea-celebration-2h6k), future [blog]() | future PRs [PR1](), [PR2]() |
 | Hung Nguyen | [Week 7](https://dev.to/nguyenhung15913/updating-on-current-works-55bg) | [PR](https://github.com/Seneca-CDOT/telescope/pull/3020) |
+| A Serputov | [Week 7](),[Week 7]()  | [PR]() |
 ### Release 2.9
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
