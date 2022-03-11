@@ -154,7 +154,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Hung Nguyen | [Week 5](https://dev.to/nguyenhung15913/home-page-using-react-native-for-telescope-48) [Week 6](https://dev.to/nguyenhung15913/update-for-week-6-3j2i) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3020) |
 | Amasia Nalbandian| [Debugging and Exploration](https://dev.to/amasianalbandian/debugging-and-explorationg-bhj), [Never Ending Errors](https://dev.to/amasianalbandian/never-ending-errors-4mf8)|[PR #2920](https://github.com/Seneca-CDOT/telescope/pull/2920) [PR #2990](https://github.com/Seneca-CDOT/telescope/pull/2990) |
 | James Mai| [blog](https://dev.to/beamazedvariable/27-getting-better-4enn) |[PR #2953](https://github.com/Seneca-CDOT/telescope/pull/2953)[PR #2907](https://github.com/Seneca-CDOT/telescope/pull/2907)|
-| A Serputov| [Week 5](https://dev.to/aserputoff/my-plan-for-28-release-in-telescope-bj7) [Week 6](https://dev.to/aserputoff/my-second-experience-in-being-sheriff-1m2e) |[PR #]()[PR #]()|
+| A Serputov| [Week 5](https://dev.to/aserputoff/my-plan-for-28-release-in-telescope-bj7), [Week 6](https://dev.to/aserputoff/my-second-experience-in-being-sheriff-1m2e) |[PR #]()[PR #]()|
 
 ### Release 2.8
 
