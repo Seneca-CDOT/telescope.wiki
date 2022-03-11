@@ -171,7 +171,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Francesco Menghi | [Week 7](https://dev.to/menghif/publish-packages-from-within-a-monorepo-3b96) | [#3065](https://github.com/Seneca-CDOT/telescope/pull/3065) |
 | Diana Belokon | [Blog1](https://dev.to/belokond/behind-the-monitor-struggle-discovery-idea-celebration-2h6k), future [blog]() | future PRs [PR1](), [PR2]() |
 | Hung Nguyen | [Week 7](https://dev.to/nguyenhung15913/updating-on-current-works-55bg) | [PR](https://github.com/Seneca-CDOT/telescope/pull/3020) |
-| A Serputov | [Week 7](),[Week 7]()  | [PR]() |
+| A Serputov | [Week 7](), [Week 8]()  | [PR]() |
 ### Release 2.9
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
