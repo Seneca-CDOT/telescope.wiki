@@ -164,7 +164,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Alex Romanova | [Week 7](https://dev.to/sirinoks/major-planning-ukraine-32nf) |  |
 | Tim Roberts | [Week 7](https://dev.to/tddr/registering-imagessoon-3nk1), [Week 8](https://dev.to/tddr/no-rest-for-the-wicked-114h) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3038), [PR2](https://github.com/Seneca-CDOT/docker.cdot.systems/pull/2) |
 | Roxanne Lee | [Week 7](https://dev.to/rclee/week-7-280-pre-2ik2)| [#3026](https://github.com/Seneca-CDOT/telescope/pull/3026), [#3050](https://github.com/Seneca-CDOT/telescope/pull/3050) |
-| Thanh Cong Van | [Week 7](https://dev.to/tcvan0707/telescope-v280-progress-4ih3), [Week 8](https://dev.to/tcvan0707/coming-back-after-break-week-4e71) | |
+| Thanh Cong Van | [Week 7](https://dev.to/tcvan0707/telescope-v280-progress-4ih3), [Week 8](https://dev.to/tcvan0707/coming-back-after-break-week-4e71) | [#3165](https://github.com/Seneca-CDOT/telescope/pull/3165), [#3150](https://github.com/Seneca-CDOT/telescope/pull/3150), [#3147](https://github.com/Seneca-CDOT/telescope/pull/3147), [#3140](https://github.com/Seneca-CDOT/telescope/pull/3140) |
 | Kevan Yang | [blog](https://dev.to/pandanoxes/telescope-28-planning-1h9f)|[#3041](https://github.com/Seneca-CDOT/telescope/pull/3041)|
 | Tue Nguyen | [blog](https://dev.to/tuenguyen2911_67/planning-for-release-28-55i3) | [#2846](https://github.com/Seneca-CDOT/telescope/pull/2846) | 
 | Amasia Nalbandian | [Remembering Hacktoberfest...](https://dev.to/amasianalbandian/remembering-hacktoberfest-2m6k) | [#3053](https://github.com/Seneca-CDOT/telescope/pull/3053) [#3062](https://github.com/Seneca-CDOT/telescope/pull/3062) [#3055](https://github.com/Seneca-CDOT/telescope/pull/3055) | 
