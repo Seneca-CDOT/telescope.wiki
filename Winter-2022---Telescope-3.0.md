@@ -168,7 +168,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Kevan Yang | [blog](https://dev.to/pandanoxes/telescope-28-planning-1h9f)|[#3041](https://github.com/Seneca-CDOT/telescope/pull/3041)|
 | Tue Nguyen | [blog](https://dev.to/tuenguyen2911_67/planning-for-release-28-55i3) | [#2846](https://github.com/Seneca-CDOT/telescope/pull/2846) | 
 | Amasia Nalbandian | [Remembering Hacktoberfest...](https://dev.to/amasianalbandian/remembering-hacktoberfest-2m6k) | [#3053](https://github.com/Seneca-CDOT/telescope/pull/3053) [#3062](https://github.com/Seneca-CDOT/telescope/pull/3062) [#3055](https://github.com/Seneca-CDOT/telescope/pull/3055) | 
-| Francesco Menghi | [Week 7](https://dev.to/menghif/publish-packages-from-within-a-monorepo-3b96) | [#3065](https://github.com/Seneca-CDOT/telescope/pull/3065) |
+| Francesco Menghi | [Week 7](https://dev.to/menghif/publish-packages-from-within-a-monorepo-3b96), [Week 8](https://dev.to/menghif/last-piece-of-the-puzzle-moving-satellite-inside-telescope-1f89) | [#3065](https://github.com/Seneca-CDOT/telescope/pull/3065), [#3136](https://github.com/Seneca-CDOT/telescope/pull/3136), [#3151](https://github.com/Seneca-CDOT/telescope/pull/3151) |
 | Diana Belokon | [Blog1](https://dev.to/belokond/behind-the-monitor-struggle-discovery-idea-celebration-2h6k), future [blog]() | future PRs [PR1](), [PR2]() |
 | Hung Nguyen | [Week 7](https://dev.to/nguyenhung15913/updating-on-current-works-55bg) | [PR](https://github.com/Seneca-CDOT/telescope/pull/3020) |
 | A Serputov | [Week 7](), [Week 8]()  | [PR]() |
