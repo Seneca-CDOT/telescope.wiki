@@ -162,7 +162,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 |-----------|-------------------|------------|
 | Duc Bui Manh| [Screencast](https://dev.to/dukemanh/supabase-row-level-security-with-custom-auth-provider-4g9) ||
 | Alex Romanova | [Week 7](https://dev.to/sirinoks/major-planning-ukraine-32nf) |  |
-| Tim Roberts | [Week 7](https://dev.to/tddr/registering-imagessoon-3nk1) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3038) |
+| Tim Roberts | [Week 7](https://dev.to/tddr/registering-imagessoon-3nk1), [Week 8](https://dev.to/tddr/no-rest-for-the-wicked-114h) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3038), [PR2](https://github.com/Seneca-CDOT/docker.cdot.systems/pull/2) |
 | Roxanne Lee | [Week 7](https://dev.to/rclee/week-7-280-pre-2ik2)| [#3026](https://github.com/Seneca-CDOT/telescope/pull/3026), [#3050](https://github.com/Seneca-CDOT/telescope/pull/3050) |
 | Thanh Cong Van | [Week 7](https://dev.to/tcvan0707/telescope-v280-progress-4ih3) | |
 | Kevan Yang | [blog](https://dev.to/pandanoxes/telescope-28-planning-1h9f)|[#3041](https://github.com/Seneca-CDOT/telescope/pull/3041)|
