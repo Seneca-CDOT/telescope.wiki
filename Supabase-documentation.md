@@ -1,26 +1,18 @@
-## What
-[Supabase](https://supabase.com/docs) is a back end tool that has many linked components to it. It is a package for those that don't want to deal with back end too much, since it includes ready to use systems
-
-Supabase has:
+## What is Supabase
+[Supabase](https://supabase.com/docs) is an application development software that provides different backend services:
 * Authorization
-* Blob storage
+* File storage
+* Database (PostgreSQL)
+* Realtime
+
+## Access:
+Currently, we're self-hosting Supabase (one of Supabase advantages) in our docker containers, the code can be found at `docker/supabase`. We're using: 
 * Database
-* Web sockets
-* Kong - API endpoint
-... ?complete the list?
+* Authorization
 
-## Where
-There is no single location for Supabase, since it is overlapped in our microservices. Here are some places where you can find Supabase used in our code:
-* [src/api/sso/supabase.js](https://github.com/Seneca-CDOT/telescope/blob/master/src/api/sso/src/supabase.js)
-* [src/api/sso/middleware.js](https://github.com/Seneca-CDOT/telescope/blob/master/src/api/sso/src/middleware.js)
+## Database
+The Database is PostgreSQL and we're using its row level security feature. For example, in [04-telescope-schema.sql](https://github.com/Seneca-CDOT/telescope/blob/77e84337e5483cc08bb51e2eb02a90773954a583/docker/supabase/volumes/db/init/04-telescope-schema.sql#L59-L61), we only allow a user to edit his own record.
 
-### Authorization
-We can use the same secret to have our tokens allow access to Telescope areas and Supabase tools, such as database
-
-### Database
-On PostgreSQL
-Provides Row level security, where it checks your access to each row. Could be implemented so that a user can only access a row with their own data.
-We plan to have users in the database
 
 ### Entity Relationship Diagram (ERD)
 As of Release 2.7, these are the tables we have:
