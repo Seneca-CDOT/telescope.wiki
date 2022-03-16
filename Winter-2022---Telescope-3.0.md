@@ -174,7 +174,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | A Serputov | [Week 7](), [Week 8](https://dev.to/aserputoff/personal-technical-debt-3khf)  | [PR]() |
 | Gerardo Enrique Arriaga Rendon | [Week 7](https://dev.to/jerryhue/a-little-bit-of-an-update-41hf), [Week 8](https://dev.to/jerryhue/telescope-28-130p) | [PR #3126](https://github.com/Seneca-CDOT/telescope/pull/3126), [PR #3129](https://github.com/Seneca-CDOT/telescope/pull/3129), [PR #3146](https://github.com/Seneca-CDOT/telescope/pull/3146), [PR #3168](https://github.com/Seneca-CDOT/telescope/pull/3168) |
 |Jia Hua Zou | [Week7](https://dev.to/jiahuazou/more-tests-e2e-124o)  | [pr](https://github.com/Seneca-CDOT/telescope/pull/3110)| 
-
+|James Mai | [Blog#1](https://dev.to/beamazedvariable/this-is-your-sheriff-speaking-50ac)[Blog#2](https://dev.to/beamazedvariable/this-is-your-sheriff-speaking-50ac)  | [PR#1](https://github.com/Seneca-CDOT/telescope/pull/3167)[PR#2](https://github.com/Seneca-CDOT/telescope/pull/3173/files)[PR#3](https://github.com/Seneca-CDOT/telescope/pull/3170)| 
 ### Release 2.9
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
