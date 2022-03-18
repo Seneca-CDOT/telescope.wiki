@@ -181,6 +181,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 |-----------|-------------------|------------|
 | Roxanne Lee | [Ownership blog](https://dev.to/rclee/29-pre-owning-elasticsearch-4k44) | |
 | Tim Roberts | [Week 9](https://dev.to/tddr/the-end-draws-near-553k) | - |
+| Diana Belokon | [blog#1](https://dev.to/belokond/priorities-for-telescope-29-4clh), future [blog#2]() | future [PR1](), [PR2](), [PR3]()| 
 
 
 ### Release 3.0-alpha
