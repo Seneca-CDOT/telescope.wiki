@@ -180,6 +180,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Name      | Blog Posts (URLs) | PRs (URLs) |
 |-----------|-------------------|------------|
 | Roxanne Lee | [Ownership blog](https://dev.to/rclee/29-pre-owning-elasticsearch-4k44) | |
+| Tim Roberts | [Week 9](https://dev.to/tddr/the-end-draws-near-553k) | - |
 
 
 ### Release 3.0-alpha
