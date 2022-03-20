@@ -185,6 +185,8 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Francesco Menghi | [Week 9](https://dev.to/menghif/towards-telescope-29-4pcm) | [#3237](https://github.com/Seneca-CDOT/telescope/pull/3237) |
 | Thanh Cong Van | [Week 9](https://dev.to/tcvan0707/goal-for-telescope-23gc) | |
 | Duc Bui Manh | [2.9 blog](https://dev.to/dukemanh/osd700-the-journey-is-coming-to-and-end-29ag) | [#3190](https://github.com/Seneca-CDOT/telescope/pull/3190), [#3247](https://github.com/Seneca-CDOT/telescope/pull/3247), [#3253](https://github.com/Seneca-CDOT/telescope/pull/3253), [#3220](https://github.com/Seneca-CDOT/telescope/pull/3220) |
+| A Serputov | [Week 9](https://dev.to/aserputoff/telescope-week-9-5bdh) | |
+
 
 ### Release 3.0-alpha
 
