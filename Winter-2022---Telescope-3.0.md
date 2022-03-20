@@ -183,6 +183,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Tim Roberts | [Week 9](https://dev.to/tddr/the-end-draws-near-553k) | - |
 | Diana Belokon | [blog#1](https://dev.to/belokond/priorities-for-telescope-29-4clh), future [blog#2]() | future [PR1](), [PR2](), [PR3]()| 
 | Francesco Menghi | [Week 9](https://dev.to/menghif/towards-telescope-29-4pcm) | [#3237](https://github.com/Seneca-CDOT/telescope/pull/3237) |
+| Thanh Cong Van | [Week 9](https://dev.to/tcvan0707/goal-for-telescope-23gc) | |
 
 
 ### Release 3.0-alpha
