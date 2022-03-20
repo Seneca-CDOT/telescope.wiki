@@ -160,7 +160,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
 |-----------|-------------------|------------|
-| Duc Bui Manh| [Screencast](https://dev.to/dukemanh/supabase-row-level-security-with-custom-auth-provider-4g9) ||
+| Duc Bui Manh| [Screencast](https://dev.to/dukemanh/supabase-row-level-security-with-custom-auth-provider-4g9) | [#3043](https://github.com/Seneca-CDOT/telescope/pull/3043), [2134](https://github.com/Seneca-CDOT/telescope/pull/3143), [2977](https://github.com/Seneca-CDOT/telescope/pull/2977)|
 | Alex Romanova | [Week 7](https://dev.to/sirinoks/major-planning-ukraine-32nf) |  |
 | Tim Roberts | [Week 7](https://dev.to/tddr/registering-imagessoon-3nk1), [Week 8](https://dev.to/tddr/no-rest-for-the-wicked-114h) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3038), [PR2](https://github.com/Seneca-CDOT/docker.cdot.systems/pull/2) |
 | Roxanne Lee | [Week 7](https://dev.to/rclee/week-7-280-pre-2ik2), [Week 8](https://dev.to/rclee/28-update-elasticsearch-research-5dgj)| [#3026](https://github.com/Seneca-CDOT/telescope/pull/3026), [#3050](https://github.com/Seneca-CDOT/telescope/pull/3050) |
@@ -184,7 +184,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Diana Belokon | [blog#1](https://dev.to/belokond/priorities-for-telescope-29-4clh), future [blog#2]() | future [PR1](), [PR2](), [PR3]()| 
 | Francesco Menghi | [Week 9](https://dev.to/menghif/towards-telescope-29-4pcm) | [#3237](https://github.com/Seneca-CDOT/telescope/pull/3237) |
 | Thanh Cong Van | [Week 9](https://dev.to/tcvan0707/goal-for-telescope-23gc) | |
-
+| Duc Bui Manh | [2.9 blog](https://dev.to/dukemanh/osd700-the-journey-is-coming-to-and-end-29ag) | [#3190](https://github.com/Seneca-CDOT/telescope/pull/3190), [#3247](https://github.com/Seneca-CDOT/telescope/pull/3247), [#3253](https://github.com/Seneca-CDOT/telescope/pull/3253), [#3220](https://github.com/Seneca-CDOT/telescope/pull/3220) |
 
 ### Release 3.0-alpha
 
