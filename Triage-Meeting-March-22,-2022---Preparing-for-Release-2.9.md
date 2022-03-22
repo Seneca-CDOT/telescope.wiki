@@ -26,13 +26,13 @@ Solution? Force exit so that the tests aren't left hanging, and then put a new b
 **Supabase docs [#3179](https://github.com/Seneca-CDOT/telescope/pull/3179)**
 - Moved to alpha as this is not a priority for 2.9.
 
-**Issue 1912: Searchbar Redesign [#3211](https://github.com/Seneca-CDOT/telescope/pull/3211)**
+**Issue 1912: Search bar Redesign [#3211](https://github.com/Seneca-CDOT/telescope/pull/3211)**
 - Needs more reviews
 
 
 
 **Remove and override restart:unless-stopped for supabase containers [#3218](https://github.com/Seneca-CDOT/telescope/pull/3218)**
-- CLOSED: This is a problem from supabass nad their approach for dealing with the crash
+- CLOSED: This is a problem from supabase and their approach for dealing with the crash
 
 **Fix #2993: Share single nginx container for all static sites [#3237](https://github.com/Seneca-CDOT/telescope/pull/3237)**
 - CLOSED: This needs to be split up
@@ -43,7 +43,7 @@ Solution? Force exit so that the tests aren't left hanging, and then put a new b
 **Set up ESLint for parser service [#3271](https://github.com/Seneca-CDOT/telescope/pull/3271)**
 - Needs reviews
 
-**Remove custom healthcheck of status service [#3280](https://github.com/Seneca-CDOT/telescope/pull/3280)**
+**Remove custom health check of status service [#3280](https://github.com/Seneca-CDOT/telescope/pull/3280)**
 - Needs reviews
  
 **Add copy button for code snippet [#3281](https://github.com/Seneca-CDOT/telescope/pull/3281)**
@@ -54,5 +54,5 @@ Solution? Force exit so that the tests aren't left hanging, and then put a new b
 
 ## Ready to review: 
 - Add star field with GitHub contributors [#3149](https://github.com/Seneca-CDOT/telescope/pull/3149)
-- Remove custom healthcheck of status service [#3280](https://github.com/Seneca-CDOT/telescope/pull/3280)
+- Remove custom health check of status service [#3280](https://github.com/Seneca-CDOT/telescope/pull/3280)
 
