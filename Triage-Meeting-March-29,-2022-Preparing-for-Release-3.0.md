@@ -1,4 +1,6 @@
 ### Finish the Parser service and remove the Legacy Backend 
+- Steps to finish: 
+- Obstacles:
 ### Finish our monorepo tooling (eslint, tests, pnpm, etc), and fix edge cases we're hitting now 
 ### Finish Dockerfile/Image optimizations and use our new Docker Registry for all of our images and deployments 
 ### Ship and finish the first version of the Docusaurus docs, including docs on anything that the next set of students will need 
