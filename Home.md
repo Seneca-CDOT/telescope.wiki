@@ -20,6 +20,7 @@ Welcome to the Telescope wiki!
 | Feb 3, 2022 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-February-3,-2022-Release-2.6) | 2.6 Release. Written by Alex |
 | Feb 10, 2022 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-February-10,-2022-Release-2.7) | Led by Kevan and Joel |
 | March 17, 2022 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-March-17,-2022,-2.9-Prep) | Led by Joel and Roxanne |
+| March 29, 2022 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-March-29,-2022-Preparing-for-Release-3.0) |Led by Hung and Tue |
 
 ## Winter 2021 (Telescope 1.5 - 2.0)
 - [Winter 2021 - Telescope 2.0](https://github.com/Seneca-CDOT/telescope/wiki/Winter-2021---Telescope-2.0)
