@@ -188,7 +188,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | A Serputov | [Week 9](https://dev.to/aserputoff/telescope-week-9-5bdh) | |
 | Kevan Yang | [Week 9](https://dev.to/pandanoxes/release-29-rethinking-about-my-goal-3i3m)| [List of PR worked](https://github.com/Seneca-CDOT/telescope/pulls?q=is%3Apr+assignee%3AKevan-Y+is%3Aclosed+merged%3A%3E2022-03-11+) |
 | Hung Nguyen | [Week 9](https://dev.to/nguyenhung15913/planning-for-release-29-3ald) | |
-| Tue Nguyen | [Blog#2](https://dev.to/tuenguyen2911_67/29-was-exciting-1no1) | |
+| Tue Nguyen | [Blog#2](https://dev.to/tuenguyen2911_67/29-was-exciting-1no1) | [3040](https://github.com/Seneca-CDOT/telescope/pull/3040) [3162](https://github.com/Seneca-CDOT/telescope/pull/3162) [3302](https://github.com/Seneca-CDOT/telescope/pull/3302) [3292](https://github.com/Seneca-CDOT/telescope/pull/3292) |
 
 
 ### Release 3.0-alpha
