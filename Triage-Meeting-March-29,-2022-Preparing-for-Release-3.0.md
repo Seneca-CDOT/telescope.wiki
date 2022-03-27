@@ -6,7 +6,7 @@
 #### Finish the Parser service and remove the Legacy Backend 
 - Steps to finish: 
 - Obstacles:
-- Related issues: [2111](https://github.com/Seneca-CDOT/telescope/issues/2111)
+- Related issues: [2777](https://github.com/Seneca-CDOT/telescope/issues/2777)
 
 #### Finish our monorepo tooling (eslint, tests, pnpm, etc), and fix edge cases we're hitting now 
 - Steps to finish: 
