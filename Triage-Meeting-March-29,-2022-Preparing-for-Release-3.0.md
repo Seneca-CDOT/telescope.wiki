@@ -31,7 +31,7 @@
 #### Fully integrate Supabase into our front-end and back-end in production, and stop using the Wiki Feed List 
 - Steps to finish: 
 - Obstacles:
-- Related issues:
+- Related issues: [3033](https://github.com/Seneca-CDOT/telescope/issues/3033), [2877](https://github.com/Seneca-CDOT/telescope/issues/2877), [2861](https://github.com/Seneca-CDOT/telescope/issues/2861), [2822](https://github.com/Seneca-CDOT/telescope/issues/2822), [2814](https://github.com/Seneca-CDOT/telescope/issues/2814), [2734](https://github.com/Seneca-CDOT/telescope/issues/2734)
 
 #### Use our front-end Sign-up flow for adding new users/feeds 
 - Steps to finish: 
