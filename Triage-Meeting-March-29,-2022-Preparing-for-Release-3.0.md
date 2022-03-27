@@ -51,4 +51,4 @@
 #### Finish dependency service so that it's usable by the next set of students in the fall for finding bugs to work on 
 - Steps to finish: 
 - Obstacles:
-- Related issues:
+- Related issues: [3331](https://github.com/Seneca-CDOT/telescope/issues/3331)
