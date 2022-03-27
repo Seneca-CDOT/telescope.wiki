@@ -46,7 +46,7 @@
 #### Finish YouTube/Twitch feed integration 
 - Steps to finish: 
 - Obstacles:
-- Related issues:
+- Related issues: [3035](https://github.com/Seneca-CDOT/telescope/issues/3035), [2843](https://github.com/Seneca-CDOT/telescope/issues/2843), [2676](https://github.com/Seneca-CDOT/telescope/issues/2676)
 
 #### Finish dependency service so that it's usable by the next set of students in the fall for finding bugs to work on 
 - Steps to finish: 
