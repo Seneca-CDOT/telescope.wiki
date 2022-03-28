@@ -1,6 +1,6 @@
 # Sheriffs:
-- Hung Nguyen
-- Tue Nguyen
+- Hung Nguyen https://github.com/nguyenhung15913
+- Tue Nguyen https://github.com/TueeNguyen
 
 # List of features:
 #### Finish the Parser service and remove the Legacy Backend 
