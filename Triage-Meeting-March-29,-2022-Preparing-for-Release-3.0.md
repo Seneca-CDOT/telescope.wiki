@@ -16,7 +16,7 @@
 #### Finish Dockerfile/Image optimizations and use our new Docker Registry for all of our images and deployments 
 - Steps to finish: 
 - Obstacles:
-- Related issues: 
+- Related issues: [1668](https://github.com/Seneca-CDOT/telescope/issues/1668), [2526](https://github.com/Seneca-CDOT/telescope/issues/2526), [3017](https://github.com/Seneca-CDOT/telescope/issues/3017), [2877](https://github.com/Seneca-CDOT/telescope/issues/2877), [2812](https://github.com/Seneca-CDOT/telescope/issues/2812)
 
 #### Ship and finish the first version of the Docusaurus docs, including docs on anything that the next set of students will need 
 - Steps to finish: 
