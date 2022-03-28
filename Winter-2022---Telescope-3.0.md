@@ -180,7 +180,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Name      | Blog Posts (URLs) | PRs (URLs) |
 |-----------|-------------------|------------|
 | Roxanne Lee | [Ownership blog](https://dev.to/rclee/29-pre-owning-elasticsearch-4k44) | |
-| Tim Roberts | [Week 9](https://dev.to/tddr/the-end-draws-near-553k) | - |
+| Tim Roberts | [Week 9](https://dev.to/tddr/the-end-draws-near-553k), [Week 10](https://dev.to/tddr/down-with-the-sickness-1e7g) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3265), [PR2](https://github.com/Seneca-CDOT/telescope/pull/3285), [PR3](https://github.com/Seneca-CDOT/telescope/pull/3303) |
 | Diana Belokon | [blog#1](https://dev.to/belokond/priorities-for-telescope-29-4clh), future [blog#2]() | future [PR1](), [PR2](), [PR3]()| 
 | Francesco Menghi | [Week 9](https://dev.to/menghif/towards-telescope-29-4pcm) | [#3237](https://github.com/Seneca-CDOT/telescope/pull/3237) |
 | Thanh Cong Van | [Week 9](https://dev.to/tcvan0707/goal-for-telescope-23gc), [Week 10](https://dev.to/tcvan0707/telescope-v290-5he4) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3286) |
