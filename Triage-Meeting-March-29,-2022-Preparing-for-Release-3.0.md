@@ -11,7 +11,7 @@
 #### Finish our monorepo tooling (eslint, tests, pnpm, etc), and fix edge cases we're hitting now 
 - Steps to finish: 
 - Obstacles:
-- Related issues: [2913](https://github.com/Seneca-CDOT/telescope/issues/2913), [2909](https://github.com/Seneca-CDOT/telescope/issues/2909),  
+- Related issues: [2913](https://github.com/Seneca-CDOT/telescope/issues/2913),   
 
 #### Finish Dockerfile/Image optimizations and use our new Docker Registry for all of our images and deployments 
 - Steps to finish: 
@@ -36,7 +36,7 @@
 #### Use our front-end Sign-up flow for adding new users/feeds 
 - Steps to finish: 
 - Obstacles:
-- Related issues: 
+- Related issues: [2909](https://github.com/Seneca-CDOT/telescope/issues/2909), [3059](https://github.com/Seneca-CDOT/telescope/issues/3059)
 
 #### Finish Search/ES improvements 
 - Steps to finish: 
