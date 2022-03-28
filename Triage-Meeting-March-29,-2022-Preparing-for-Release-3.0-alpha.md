@@ -21,17 +21,17 @@
 #### Ship and finish the first version of the Docusaurus docs, including docs on anything that the next set of students will need 
 - Steps to finish: 
 - Obstacles:
-- Related issues:[3048](https://github.com/Seneca-CDOT/telescope/issues/3048),[2993](https://github.com/Seneca-CDOT/telescope/issues/2993),[2987](https://github.com/Seneca-CDOT/telescope/issues/2987), [2924](https://github.com/Seneca-CDOT/telescope/issues/2924)
+- Related issues:[3048](https://github.com/Seneca-CDOT/telescope/issues/3048), [2993](https://github.com/Seneca-CDOT/telescope/issues/2993),[2987](https://github.com/Seneca-CDOT/telescope/issues/2987), [2924](https://github.com/Seneca-CDOT/telescope/issues/2924)
 
 #### Get an Alpha (i.e., usable to read posts) version of the React Native App shipped 
 - Steps to finish: 
 - Obstacles:
-- Related issues: [2857](https://github.com/Seneca-CDOT/telescope/issues/2857), [3203](https://github.com/Seneca-CDOT/telescope/issues/3203), [3091](https://github.com/Seneca-CDOT/telescope/issues/3081)
+- Related issues: [2857](https://github.com/Seneca-CDOT/telescope/issues/2857), [3203](https://github.com/Seneca-CDOT/telescope/issues/3203), [3091](https://github.com/Seneca-CDOT/telescope/issues/3091)
 
 #### Fully integrate Supabase into our front-end and back-end in production, and stop using the Wiki Feed List 
 - Steps to finish: 
 - Obstacles:
-- Related issues: [3327](https://github.com/Seneca-CDOT/telescope/issues/3327), [3325](https://github.com/Seneca-CDOT/telescope/issues/3325),[3081] (https://github.com/Seneca-CDOT/telescope/issues/3081), [3033](https://github.com/Seneca-CDOT/telescope/issues/3033), [2979](https://github.com/Seneca-CDOT/telescope/issues/2979), [2966](https://github.com/Seneca-CDOT/telescope/issues/2966), [2951](https://github.com/Seneca-CDOT/telescope/issues/2951),[2913](https://github.com/Seneca-CDOT/telescope/issues/2913), [2877](https://github.com/Seneca-CDOT/telescope/issues/2877), [2861](https://github.com/Seneca-CDOT/telescope/issues/2861), [2822](https://github.com/Seneca-CDOT/telescope/issues/2822), [2812](https://github.com/Seneca-CDOT/telescope/issues/2812), [2734](https://github.com/Seneca-CDOT/telescope/issues/2734), [1907](https://github.com/Seneca-CDOT/telescope/issues/1907), [2814](https://github.com/Seneca-CDOT/telescope/issues/2814)
+- Related issues: [3327](https://github.com/Seneca-CDOT/telescope/issues/3327), [3325](https://github.com/Seneca-CDOT/telescope/issues/3325), [3081](https://github.com/Seneca-CDOT/telescope/issues/3081), [3033](https://github.com/Seneca-CDOT/telescope/issues/3033), [2979](https://github.com/Seneca-CDOT/telescope/issues/2979), [2966](https://github.com/Seneca-CDOT/telescope/issues/2966), [2951](https://github.com/Seneca-CDOT/telescope/issues/2951),[2913](https://github.com/Seneca-CDOT/telescope/issues/2913), [2877](https://github.com/Seneca-CDOT/telescope/issues/2877), [2861](https://github.com/Seneca-CDOT/telescope/issues/2861), [2822](https://github.com/Seneca-CDOT/telescope/issues/2822), [2812](https://github.com/Seneca-CDOT/telescope/issues/2812), [2734](https://github.com/Seneca-CDOT/telescope/issues/2734), [1907](https://github.com/Seneca-CDOT/telescope/issues/1907), [2814](https://github.com/Seneca-CDOT/telescope/issues/2814)
 
 #### Use our front-end Sign-up flow for adding new users/feeds 
 - Steps to finish: 
