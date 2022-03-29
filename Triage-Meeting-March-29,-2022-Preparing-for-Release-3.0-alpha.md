@@ -34,12 +34,12 @@
 - Related issues: [3327](https://github.com/Seneca-CDOT/telescope/issues/3327), [3325](https://github.com/Seneca-CDOT/telescope/issues/3325), [3081](https://github.com/Seneca-CDOT/telescope/issues/3081), [3033](https://github.com/Seneca-CDOT/telescope/issues/3033), [2979](https://github.com/Seneca-CDOT/telescope/issues/2979), [2966](https://github.com/Seneca-CDOT/telescope/issues/2966), [2951](https://github.com/Seneca-CDOT/telescope/issues/2951),[2913](https://github.com/Seneca-CDOT/telescope/issues/2913), [2877](https://github.com/Seneca-CDOT/telescope/issues/2877), [2861](https://github.com/Seneca-CDOT/telescope/issues/2861), [2822](https://github.com/Seneca-CDOT/telescope/issues/2822),, [1907](https://github.com/Seneca-CDOT/telescope/issues/1907), [2814](https://github.com/Seneca-CDOT/telescope/issues/2814)
 
 #### Use our front-end Sign-up flow for adding new users/feeds 
-- Steps to finish: 
+- Steps to finish: Need more discussions
 - Obstacles:
 - Related issues: [2909](https://github.com/Seneca-CDOT/telescope/issues/2909), [3059](https://github.com/Seneca-CDOT/telescope/issues/3059)
 
 #### Finish Search/ES improvements 
-- Steps to finish: 
+- Steps to finish: We're using supabase query to query github info instead of putting them into elasticsearch
 - Obstacles:
 - Related issues: [1260](https://github.com/Seneca-CDOT/telescope/issues/1260), [2832](https://github.com/Seneca-CDOT/telescope/issues/2832), [2833](https://github.com/Seneca-CDOT/telescope/issues/2833), [3211](https://github.com/Seneca-CDOT/telescope/pull/3211)
 
