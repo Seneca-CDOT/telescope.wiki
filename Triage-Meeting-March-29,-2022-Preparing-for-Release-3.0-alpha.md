@@ -14,9 +14,9 @@
 - Related issues: [2913](https://github.com/Seneca-CDOT/telescope/issues/2913),   
 
 #### Finish Dockerfile/Image optimizations and use our new Docker Registry for all of our images and deployments 
-- Steps to finish: 
+- Steps to finish: Fix M1 bug, fix e2e test , fix feed planet bug. Figure out if buildx can use docker-slim. 
 - Obstacles:
-- Related issues: [1668](https://github.com/Seneca-CDOT/telescope/issues/1668), [2526](https://github.com/Seneca-CDOT/telescope/issues/2526), [3017](https://github.com/Seneca-CDOT/telescope/issues/3017), [2877](https://github.com/Seneca-CDOT/telescope/issues/2877), [2812](https://github.com/Seneca-CDOT/telescope/issues/2812)
+- Related issues: [1668](https://github.com/Seneca-CDOT/telescope/issues/1668), [2526](https://github.com/Seneca-CDOT/telescope/issues/2526), [3017](https://github.com/Seneca-CDOT/telescope/issues/3017) not in high priority, [2877](https://github.com/Seneca-CDOT/telescope/issues/2877), [2812](https://github.com/Seneca-CDOT/telescope/issues/2812)
 
 #### Ship and finish the first version of the Docusaurus docs, including docs on anything that the next set of students will need 
 - Steps to finish: 
