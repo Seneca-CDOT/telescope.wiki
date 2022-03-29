@@ -26,7 +26,7 @@
 #### Get an Alpha (i.e., usable to read posts) version of the React Native App shipped 
 - Steps to finish: 
 - Obstacles:
-- Related issues: [2857](https://github.com/Seneca-CDOT/telescope/issues/2857), [3203](https://github.com/Seneca-CDOT/telescope/issues/3203), [3091](https://github.com/Seneca-CDOT/telescope/issues/3091)
+- Related issues: [2857](https://github.com/Seneca-CDOT/telescope/issues/2857), [3203](https://github.com/Seneca-CDOT/telescope/issues/3203), [3081](https://github.com/Seneca-CDOT/telescope/issues/3081)
 
 #### Fully integrate Supabase into our front-end and back-end in production, and stop using the Wiki Feed List 
 - Steps to finish: 
