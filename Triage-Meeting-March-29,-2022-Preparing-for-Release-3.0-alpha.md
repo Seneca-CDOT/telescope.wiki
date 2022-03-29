@@ -4,8 +4,8 @@
 
 # List of features:
 #### Finish the Parser service and remove the Legacy Backend 
-- Steps to finish: 
-- Obstacles:
+- Steps to finish: Check Parser's docker healthcheck, isolate backend
+- Obstacles: removing backend could be difficult
 - Related issues: [2777](https://github.com/Seneca-CDOT/telescope/issues/2777)
 
 #### Finish our monorepo tooling (eslint, tests, pnpm, etc), and fix edge cases we're hitting now 
