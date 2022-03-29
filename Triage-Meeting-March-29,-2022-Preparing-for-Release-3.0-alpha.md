@@ -9,7 +9,7 @@
 - Related issues: [2777](https://github.com/Seneca-CDOT/telescope/issues/2777)
 
 #### Finish our monorepo tooling (eslint, tests, pnpm, etc), and fix edge cases we're hitting now 
-- Steps to finish: 
+- Steps to finish:
 - Obstacles:
 - Related issues: [2913](https://github.com/Seneca-CDOT/telescope/issues/2913),   
 
@@ -19,12 +19,12 @@
 - Related issues: [1668](https://github.com/Seneca-CDOT/telescope/issues/1668), [2526](https://github.com/Seneca-CDOT/telescope/issues/2526), [3017](https://github.com/Seneca-CDOT/telescope/issues/3017) not in high priority, [2877](https://github.com/Seneca-CDOT/telescope/issues/2877), [2812](https://github.com/Seneca-CDOT/telescope/issues/2812)
 
 #### Ship and finish the first version of the Docusaurus docs, including docs on anything that the next set of students will need 
-- Steps to finish: 
+- Steps to finish:  Waiting for home page, 
 - Obstacles:
 - Related issues:[3048](https://github.com/Seneca-CDOT/telescope/issues/3048), [2993](https://github.com/Seneca-CDOT/telescope/issues/2993),[2987](https://github.com/Seneca-CDOT/telescope/issues/2987), [2924](https://github.com/Seneca-CDOT/telescope/issues/2924)
 
 #### Get an Alpha (i.e., usable to read posts) version of the React Native App shipped 
-- Steps to finish: 
+- Steps to finish: Adding api call to footer (shift focus to work on render posts)
 - Obstacles:
 - Related issues: [2857](https://github.com/Seneca-CDOT/telescope/issues/2857), [3203](https://github.com/Seneca-CDOT/telescope/issues/3203), [3081](https://github.com/Seneca-CDOT/telescope/issues/3081), [3343](https://github.com/Seneca-CDOT/telescope/issues/3343)
 
