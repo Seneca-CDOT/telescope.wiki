@@ -29,8 +29,8 @@
 - Related issues: [2857](https://github.com/Seneca-CDOT/telescope/issues/2857), [3203](https://github.com/Seneca-CDOT/telescope/issues/3203), [3081](https://github.com/Seneca-CDOT/telescope/issues/3081), [3343](https://github.com/Seneca-CDOT/telescope/issues/3343)
 
 #### Fully integrate Supabase into our front-end and back-end in production, and stop using the Wiki Feed List 
-- Steps to finish: 
-- Obstacles:
+- Steps to finish: Waiting for secret .env for staging + production before putting supabase on production. Change parser to work with supabase. Figure out how front-end uses Feed from Posts to remove it to use supabase instead
+- Obstacles: 
 - Related issues: [3327](https://github.com/Seneca-CDOT/telescope/issues/3327), [3325](https://github.com/Seneca-CDOT/telescope/issues/3325), [3081](https://github.com/Seneca-CDOT/telescope/issues/3081), [3033](https://github.com/Seneca-CDOT/telescope/issues/3033), [2979](https://github.com/Seneca-CDOT/telescope/issues/2979), [2966](https://github.com/Seneca-CDOT/telescope/issues/2966), [2951](https://github.com/Seneca-CDOT/telescope/issues/2951),[2913](https://github.com/Seneca-CDOT/telescope/issues/2913), [2877](https://github.com/Seneca-CDOT/telescope/issues/2877), [2861](https://github.com/Seneca-CDOT/telescope/issues/2861), [2822](https://github.com/Seneca-CDOT/telescope/issues/2822),, [1907](https://github.com/Seneca-CDOT/telescope/issues/1907), [2814](https://github.com/Seneca-CDOT/telescope/issues/2814)
 
 #### Use our front-end Sign-up flow for adding new users/feeds 
