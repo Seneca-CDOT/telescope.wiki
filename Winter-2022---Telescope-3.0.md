@@ -196,7 +196,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
 |-----------|-------------------|------------|
-| Alex Romanova | [Week 11] | - |
+| Alex Romanova | [Week 11](https://dev.to/sirinoks/week-of-coming-back-11i4) | - |
 
 ### Release 3.0
 
