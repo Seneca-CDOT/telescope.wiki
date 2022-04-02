@@ -197,6 +197,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Name      | Blog Posts (URLs) | PRs (URLs) |
 |-----------|-------------------|------------|
 | Alex Romanova | [Week 11](https://dev.to/sirinoks/week-of-coming-back-11i4) | - |
+| Tim Roberts | [Week 11](https://dev.to/tddr/round-the-corner-1jd1) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3371)
 
 ### Release 3.0
 
