@@ -204,3 +204,4 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
 |-----------|-------------------|------------|
+| Diana Belokon | [Future stuff #1](), [Future stuff #1]() | [Future stuff #1](), [Future stuff #1]()
