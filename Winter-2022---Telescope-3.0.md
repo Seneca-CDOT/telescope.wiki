@@ -181,7 +181,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 |-----------|-------------------|------------|
 | Roxanne Lee | [Week 9](https://dev.to/rclee/29-pre-owning-elasticsearch-4k44), [Week 10](https://dev.to/rclee/29-elasticsearch-autocomplete-indexing-243j) | [#3301](https://github.com/Seneca-CDOT/telescope/pull/3301) |
 | Tim Roberts | [Week 9](https://dev.to/tddr/the-end-draws-near-553k), [Week 10](https://dev.to/tddr/down-with-the-sickness-1e7g) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3265), [PR2](https://github.com/Seneca-CDOT/telescope/pull/3285), [PR3](https://github.com/Seneca-CDOT/telescope/pull/3303) |
-| Diana Belokon | [blog#1](https://dev.to/belokond/priorities-for-telescope-29-4clh), future [blog#2]() | future [PR1](), [PR2](), [PR3]()| 
+| Diana Belokon | [blog#1](https://dev.to/belokond/priorities-for-telescope-29-4clh), [blog#2](https://dev.to/belokond/release-29-progress-adding-the-youtube-banner-316p) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3282), [PR2](https://github.com/Seneca-CDOT/telescope/pull/3149)| 
 | Francesco Menghi | [Week 9](https://dev.to/menghif/towards-telescope-29-4pcm), [Week 10](https://dev.to/menghif/slow-and-steady-400p) | [#3237](https://github.com/Seneca-CDOT/telescope/pull/3237), [#3287](https://github.com/Seneca-CDOT/telescope/pull/3287), [#3281](https://github.com/Seneca-CDOT/telescope/pull/3281) |
 | Thanh Cong Van | [Week 9](https://dev.to/tcvan0707/goal-for-telescope-23gc), [Week 10](https://dev.to/tcvan0707/telescope-v290-5he4) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3286) |
 | Duc Bui Manh | [2.9 blog](https://dev.to/dukemanh/osd700-the-journey-is-coming-to-and-end-29ag) | [#3190](https://github.com/Seneca-CDOT/telescope/pull/3190), [#3247](https://github.com/Seneca-CDOT/telescope/pull/3247), [#3253](https://github.com/Seneca-CDOT/telescope/pull/3253), [#3220](https://github.com/Seneca-CDOT/telescope/pull/3220) |
@@ -198,6 +198,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 |-----------|-------------------|------------|
 | Alex Romanova | [Week 11](https://dev.to/sirinoks/week-of-coming-back-11i4) | - |
 | Tim Roberts | [Week 11](https://dev.to/tddr/round-the-corner-1jd1) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3371)
+| Diana Belokon | [Future stuff #1](), [Future stuff #1]() | [Future stuff #1](), [Future stuff #1]()
 
 ### Release 3.0
 
