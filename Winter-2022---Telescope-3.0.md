@@ -200,6 +200,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Tim Roberts | [Week 11](https://dev.to/tddr/round-the-corner-1jd1) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3371)
 | Diana Belokon | [Future stuff #1](), [Future stuff #1]() | [Future stuff #1](), [Future stuff #1]()
 | Francesco Menghi | [Week 11](https://dev.to/menghif/getting-nginx-to-work-1g3l) | [#3367](https://github.com/Seneca-CDOT/telescope/pull/3367), [#3376](https://github.com/Seneca-CDOT/telescope/pull/3376) |
+| Tue Nguyen | [Blog #1](https://dev.to/tuenguyen2911_67/2nd-time-being-sheriff-64e) | [#3398](https://github.com/Seneca-CDOT/telescope/pull/3398), [#3373](https://github.com/Seneca-CDOT/telescope/pull/3373), [#3363](https://github.com/Seneca-CDOT/telescope/pull/3363) |
 
 ### Release 3.0
 
