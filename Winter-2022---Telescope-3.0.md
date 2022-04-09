@@ -202,7 +202,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Francesco Menghi | [Week 11](https://dev.to/menghif/getting-nginx-to-work-1g3l) | [#3367](https://github.com/Seneca-CDOT/telescope/pull/3367), [#3376](https://github.com/Seneca-CDOT/telescope/pull/3376) |
 | Tue Nguyen | [Blog #1](https://dev.to/tuenguyen2911_67/2nd-time-being-sheriff-64e) | [#3398](https://github.com/Seneca-CDOT/telescope/pull/3398), [#3373](https://github.com/Seneca-CDOT/telescope/pull/3373), [#3363](https://github.com/Seneca-CDOT/telescope/pull/3363) |
 | Kevan Yang | [📕- 1](https://dev.to/pandanoxes/discovered-new-tools-29al)| [List of PR worked](https://github.com/Seneca-CDOT/telescope/pulls?q=is%3Apr+assignee%3AKevan-Y+is%3Aclosed+merged%3A%3E2022-03-18) |
-
+| Duc | [v3.0.0-alpha.0](https://dev.to/dukemanh/v-300-alpha0-1pkb)| [#3418](https://github.com/Seneca-CDOT/telescope/pull/3418), [#3370](https://github.com/Seneca-CDOT/telescope/pull/3370), [#3281](https://github.com/Seneca-CDOT/telescope/pull/3281), [#3420](https://github.com/Seneca-CDOT/telescope/pull/3420) |
 ### Release 3.0
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
