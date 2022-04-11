@@ -196,7 +196,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
 |-----------|-------------------|------------|
-| Alex Romanova | [Week 11](https://dev.to/sirinoks/week-of-coming-back-11i4) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3404) |
+| Alex Romanova | [Week 11](https://dev.to/sirinoks/week-of-coming-back-11i4), [Week 12](https://dev.to/sirinoks/seeing-the-finish-line-3h13) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3404) |
 | Tim Roberts | [Week 11](https://dev.to/tddr/round-the-corner-1jd1), [Week 12](https://dev.to/tddr/second-to-none-2145) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3371)
 | Diana Belokon | [Blog #2](https://dev.to/belokond/connecting-with-the-youtube-api-in-telescope-hd2), [Future stuff #1]() | [Future stuff #1](), [Future stuff #1]()
 | Francesco Menghi | [Week 11](https://dev.to/menghif/getting-nginx-to-work-1g3l), [Week 12](https://dev.to/menghif/telescope-30-alpha-2pn0) | [#3367](https://github.com/Seneca-CDOT/telescope/pull/3367), [#3376](https://github.com/Seneca-CDOT/telescope/pull/3376), [#3400](https://github.com/Seneca-CDOT/telescope/pull/3400), [#3406](https://github.com/Seneca-CDOT/telescope/pull/3406), [#3391](https://github.com/Seneca-CDOT/telescope/pull/3391) |
