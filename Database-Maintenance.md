@@ -2,7 +2,7 @@
 
 ## Backup (Manual)
 
-1. Go to Portainer (staging=https://dev.portainer.telescope.cdot.systems/ or prod=https://portainer.telescope.cdot.systems/) and locate the `pg-backup-cron-job` container
+1. Go to Portainer ([staging](https://dev.portainer.telescope.cdot.systems/) or [production](https://portainer.telescope.cdot.systems/)) and locate the `pg-backup-cron-job` container
 1. Click the **Console** button and select `bin/sh` in order to get a shell in the container
 1. Run a backup:
 
@@ -14,7 +14,7 @@ This will create a new dump file in `/var/opt/pg_dumps` with the current date an
 
 ## Restore a Backup
 
-1. Go to Portainer and locate the `pg-backup-cron-job` container
+1. Go to Portainer ([staging](https://dev.portainer.telescope.cdot.systems/) or [production](https://portainer.telescope.cdot.systems/)) and locate the `pg-backup-cron-job` container
 1. Click the **Console** button and select `bin/sh` in order to get a shell in the container
 1. Run a restore:
 
@@ -28,7 +28,7 @@ This will attempt to restore the database to the state in the dump file.  NOTE: 
 
 ## Migrations
 
-1. Go to Portainer
+1. Go to Portainer ([staging](https://dev.portainer.telescope.cdot.systems/) or [production](https://portainer.telescope.cdot.systems/))
 1. Click on the `primary` environment, which has all of our containers.
 1. Click **Containers**
 1. Get the current postgres password going to the `supabase-db` container, and inspecting the `POSTGRES_PASSWORD` environment variable. Copy this (you will need it below).
@@ -40,7 +40,5 @@ This will attempt to restore the database to the state in the dump file.  NOTE: 
 1. Under **Advanced Container Settings**, click the **Env** tab, and add an environment variable, `DATABASE_URL` with a value of `postgres://postgres:<$POSTGRES_PASSWORD>@db:5432/postgres`, where `<$POSTGRES_PASSWORD>` is the current postgres password for the `db` container.
 1. Click the **Deploy the container** button
 1. Look at the **Logs** for the `db-migrations-<current-date>` container that you just created, and make sure it ran correctly.
-1. Go to the Supabase Console (staging=https://dev.supabase.telescope.cdot.systems/ or prod=https://supabase.telescope.cdot.systems/)
+1. Go to the Supabase Console ([staging](https://dev.supabase.telescope.cdot.systems/) or [production](https://supabase.telescope.cdot.systems/))
 1. Once you are happy with what it has done, you can **Stop** and **Remove** the `db-migrations-<current-date>` container.
-
-
