@@ -30,7 +30,7 @@ This will attempt to restore the database to the state in the dump file.  NOTE: 
 
 1. Go to Portainer
 1. Click **Containers** and **Add Container** to add a new container
-1. Enter a **Name*: `db-migrations-<current-date>` (for example: `db-migrations-4-12`)
+1. Enter a **Name**: `db-migrations-<current-date>` (for example: `db-migrations-4-12`)
 1. Enter **Image Name**: `db-migrations:staging`
 1. Select the `docker.cdot.systems` **Registry**.  NOTE: if you don't see it, add it via the **Registries** navigation menu on the left.
 1. Under **Advanced Container Settings**, click the **Network** tab, and change the **Network** from `bridge` to use current default network (e.g., `blue_default` or `green_default`).
