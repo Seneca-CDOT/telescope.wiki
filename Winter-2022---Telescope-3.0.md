@@ -205,6 +205,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Duc | [v3.0.0-alpha.0](https://dev.to/dukemanh/v-300-alpha0-1pkb)| [#3418](https://github.com/Seneca-CDOT/telescope/pull/3418), [#3370](https://github.com/Seneca-CDOT/telescope/pull/3370), [#3281](https://github.com/Seneca-CDOT/telescope/pull/3281), [#3420](https://github.com/Seneca-CDOT/telescope/pull/3420) |
 |James Mai| [Blog #1](https://dev.to/beamazedvariable/30-alpha-1-transforming-to-supabase-32bp) [Blog #2](https://dev.to/beamazedvariable/30-alpha-2-core-feature-for-mobile-app-481e) | [#3420](https://github.com/Seneca-CDOT/telescope/pull/3420/files) [#3346](https://github.com/Seneca-CDOT/telescope/pull/3346)
 | A Serputov | [Week 11](), [Week 12]() |  |
+| Hung Nguyen | [Week11](https://dev.to/nguyenhung15913/first-time-being-a-sheriff-3cn3) | |
 ### Release 3.0
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
