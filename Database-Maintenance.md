@@ -2,7 +2,7 @@
 
 ## Backup (Manual)
 
-1. Go to Portainer and locate the `pg-backup-cron-job` container
+1. Go to Portainer (staging=https://dev.portainer.telescope.cdot.systems/ or prod=https://portainer.telescope.cdot.systems/) and locate the `pg-backup-cron-job` container
 1. Click the **Console** button and select `bin/sh` in order to get a shell in the container
 1. Run a backup:
 
