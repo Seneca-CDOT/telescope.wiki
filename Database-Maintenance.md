@@ -29,6 +29,7 @@ This will attempt to restore the database to the state in the dump file.  NOTE: 
 ## Migrations
 
 1. Go to Portainer
+1. Click on the `primary` environment`, which has all of our containers.
 1. Click **Containers** and **Add Container** to add a new container
 1. Enter a **Name**: `db-migrations-<current-date>` (for example: `db-migrations-4-12`)
 1. Enter **Image Name**: `db-migrations:staging`
