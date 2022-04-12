@@ -33,12 +33,12 @@ This will attempt to restore the database to the state in the dump file.  NOTE: 
 1. Click **Containers**
 1. Get the current postgres password going to the `supabase-db` container, and inspecting the `POSTGRES_PASSWORD` environment variable. Copy this (you will need it below).
 1. Go back to **Containers** and click **Add Container** to add a new container
-1. Enter a **Name**: `db-migrations-<current-date>` (for example: `db-migrations-4-12`)
+1. Enter a **Name**: `db-migrations`
 1. Select the `docker.cdot.systems` **Registry**.  NOTE: if you don't see it, add it via the **Registries** navigation menu on the left.
 1. Enter **Image Name**: `db-migrations:staging`
 1. Under **Advanced Container Settings**, click the **Network** tab, and change the **Network** from `bridge` to use current default network (e.g., `blue_default` or `green_default`).
 1. Under **Advanced Container Settings**, click the **Env** tab, and add an environment variable, `DATABASE_URL` with a value of `postgres://postgres:<$POSTGRES_PASSWORD>@db:5432/postgres`, where `<$POSTGRES_PASSWORD>` is the current postgres password for the `db` container.
 1. Click the **Deploy the container** button
-1. Look at the **Logs** for the `db-migrations-<current-date>` container that you just created, and make sure it ran correctly.
+1. Look at the **Logs** for the `db-migrations` container that you just created, and make sure it ran correctly.
 1. Go to the Supabase Console ([staging](https://dev.supabase.telescope.cdot.systems/) or [production](https://supabase.telescope.cdot.systems/))
-1. Once you are happy with what it has done, you can **Stop** and **Remove** the `db-migrations-<current-date>` container.
+1. Once you are happy with what it has done, you can **Remove** the `db-migrations` container.
