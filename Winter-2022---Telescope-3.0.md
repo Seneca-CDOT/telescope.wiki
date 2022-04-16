@@ -211,3 +211,4 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 |-----------|-------------------|------------|
 | Diana Belokon | [Future stuff #1](), [Future stuff #1]() | [Future stuff #1](), [Future stuff #1]()
 | Tim Roberts | [Week 13](https://dev.to/tddr/close-to-the-end-3keo) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3485)
+| Francesco Menghi | [Week 13](https://dev.to/menghif/close-to-the-finish-line-1m1b) | [#3458](https://github.com/Seneca-CDOT/telescope/pull/3458)
