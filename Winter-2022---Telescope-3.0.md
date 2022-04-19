@@ -208,7 +208,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 |James Mai| [Blog #1](https://dev.to/beamazedvariable/30-alpha-1-transforming-to-supabase-32bp) [Blog #2](https://dev.to/beamazedvariable/30-alpha-2-core-feature-for-mobile-app-481e) | [#3420](https://github.com/Seneca-CDOT/telescope/pull/3420/files) [#3346](https://github.com/Seneca-CDOT/telescope/pull/3346)
 | A Serputov | [Week 11](), [Week 12]() |  |
 | Hung Nguyen | [Week11](https://dev.to/nguyenhung15913/first-time-being-a-sheriff-3cn3) | |
-| Joel Azwar | [1](https://joelazwaros.blogspot.com/2022/04/fragments.html) | [#3401](https://github.com/Seneca-CDOT/telescope/pull/3401) [#3430](https://github.com/Seneca-CDOT/telescope/pull/3430) [#3433](https://github.com/Seneca-CDOT/telescope/pull/3433) |
+| Joel Azwar |  | [#3401](https://github.com/Seneca-CDOT/telescope/pull/3401) [#3430](https://github.com/Seneca-CDOT/telescope/pull/3430)  |
 ### Release 3.0
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
@@ -218,3 +218,4 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Francesco Menghi | [Week 13](https://dev.to/menghif/close-to-the-finish-line-1m1b) | [#3458](https://github.com/Seneca-CDOT/telescope/pull/3458)
 | Kevan Yang | | [List of PR worked](https://github.com/Seneca-CDOT/telescope/pulls?q=is%3Apr+assignee%3AKevan-Y+is%3Aclosed+merged%3A2022-04-11..2022-04-21) |
 | A Serputov | [week 13](https://dev.to/aserputoff/telescope-final-release-30-4nck) | |
+| Joel Azwar | [1](https://joelazwaros.blogspot.com/2022/04/fragments.html) | [#3433](https://github.com/Seneca-CDOT/telescope/pull/3433) |
