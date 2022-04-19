@@ -217,3 +217,4 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Tim Roberts | [Week 13](https://dev.to/tddr/close-to-the-end-3keo) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3485)
 | Francesco Menghi | [Week 13](https://dev.to/menghif/close-to-the-finish-line-1m1b) | [#3458](https://github.com/Seneca-CDOT/telescope/pull/3458)
 | Kevan Yang | | [List of PR worked](https://github.com/Seneca-CDOT/telescope/pulls?q=is%3Apr+assignee%3AKevan-Y+is%3Aclosed+merged%3A2022-04-11..2022-04-21) |
+| A Serputov | | [week 13](https://dev.to/aserputoff/telescope-final-release-30-4nck) |
