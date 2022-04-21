@@ -224,4 +224,4 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | A Serputov | [week 13](https://dev.to/aserputoff/telescope-final-release-30-4nck) | |
 | Joel Azwar | [1](https://joelazwaros.blogspot.com/2022/04/fragments.html) [2](https://joelazwaros.blogspot.com/2022/04/telescope-alpha-and-release-first-sorry.html) | [#3433](https://github.com/Seneca-CDOT/telescope/pull/3433) |
 | Roxanne Lee | [Week 13](https://dev.to/rclee/release-30-pre-2p8h) | [#3490](https://github.com/Seneca-CDOT/telescope/pull/3490) [#3524](https://github.com/Seneca-CDOT/telescope/pull/3524) |
-| Thanh Cong Van | [Week 13](https://dev.to/tcvan0707/30-planning-4jdj), [Week 14]() | |
+| Thanh Cong Van | [Week 13](https://dev.to/tcvan0707/30-planning-4jdj), [Week 14]() | [#3505](https://github.com/Seneca-CDOT/telescope/pull/3505) |
