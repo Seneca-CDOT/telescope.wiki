@@ -211,6 +211,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Joel Azwar |  | [#3401](https://github.com/Seneca-CDOT/telescope/pull/3401) [#3430](https://github.com/Seneca-CDOT/telescope/pull/3430)  |
 | Amasia Nalbandian | [Breaking the habit](https://dev.to/amasianalbandian/breaking-the-habit-645) | [#3353](https://github.com/Seneca-CDOT/telescope/pull/3353) |
 | Roxanne Lee | [3.o-alpha](https://dev.to/rclee/30-alpha-autocomplete-front-end-2nd6) | [#3414](https://github.com/Seneca-CDOT/telescope/pull/3414) [#3416](https://github.com/Seneca-CDOT/telescope/pull/3464) [#3417](https://github.com/Seneca-CDOT/telescope/pull/3417) |
+| Thanh Cong Van | [Week 11](https://dev.to/tcvan0707/30-alpha-planning-15h), [Week 12](https://dev.to/tcvan0707/30-alpha-release-4d1f) |  |
 
 ### Release 3.0
 
