@@ -221,5 +221,5 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Francesco Menghi | [Week 13](https://dev.to/menghif/close-to-the-finish-line-1m1b) | [#3458](https://github.com/Seneca-CDOT/telescope/pull/3458)
 | Kevan Yang | | [List of PR worked](https://github.com/Seneca-CDOT/telescope/pulls?q=is%3Apr+assignee%3AKevan-Y+is%3Aclosed+merged%3A2022-04-11..2022-04-21) |
 | A Serputov | [week 13](https://dev.to/aserputoff/telescope-final-release-30-4nck) | |
-| Joel Azwar | [1](https://joelazwaros.blogspot.com/2022/04/fragments.html) | [#3433](https://github.com/Seneca-CDOT/telescope/pull/3433) |
+| Joel Azwar | [1](https://joelazwaros.blogspot.com/2022/04/fragments.html) [2](https://joelazwaros.blogspot.com/2022/04/telescope-alpha-and-release-first-sorry.html) | [#3433](https://github.com/Seneca-CDOT/telescope/pull/3433) |
 | Roxanne Lee | [Week 13](https://dev.to/rclee/release-30-pre-2p8h) | [#3490](https://github.com/Seneca-CDOT/telescope/pull/3490) [#3524](https://github.com/Seneca-CDOT/telescope/pull/3524) |
