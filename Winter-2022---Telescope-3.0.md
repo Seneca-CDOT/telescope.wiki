@@ -209,7 +209,8 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | A Serputov | [Week 11](), [Week 12]() |  |
 | Hung Nguyen | [Week11](https://dev.to/nguyenhung15913/first-time-being-a-sheriff-3cn3) | |
 | Joel Azwar |  | [#3401](https://github.com/Seneca-CDOT/telescope/pull/3401) [#3430](https://github.com/Seneca-CDOT/telescope/pull/3430)  |
-| Amasia Nalbandian | [Breaking the habit](https://dev.to/amasianalbandian/breaking-the-habit-645) | [#3353](https://github.com/Seneca-CDOT/telescope/pull/3353)
+| Amasia Nalbandian | [Breaking the habit](https://dev.to/amasianalbandian/breaking-the-habit-645) | [#3353](https://github.com/Seneca-CDOT/telescope/pull/3353) |
+| Roxanne Lee | [3.o-alpha](https://dev.to/rclee/30-alpha-autocomplete-front-end-2nd6) | [#3414](https://github.com/Seneca-CDOT/telescope/pull/3414) [#3416](https://github.com/Seneca-CDOT/telescope/pull/3464) [#3417](https://github.com/Seneca-CDOT/telescope/pull/3417) |
 
 ### Release 3.0
 
