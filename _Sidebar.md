@@ -9,12 +9,12 @@
 
 [3.0.0-alpha Latest release](https://github.com/Seneca-CDOT/telescope/releases/tag/3.0.0-alpha.0)  
 
-### How to:
+#### How to:
 - [Run a Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/How-To-Run-a-Triage-Meeting)
 - [Review Pull Requests](https://github.com/Seneca-CDOT/telescope/wiki/How-to-Review-Pull-Requests)
 - [Be a Sheriff](https://github.com/Seneca-CDOT/telescope/wiki/How-to-be-a-Sheriff)
 
-### Other info
+#### Other info
 - [Database Maintenance](https://github.com/Seneca-CDOT/telescope/wiki/Database-Maintenance)
 
 <hr />
