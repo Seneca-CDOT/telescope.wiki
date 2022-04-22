@@ -12,9 +12,6 @@ Welcome to the Telescope wiki!
 - [How Auth works](https://github.com/Seneca-CDOT/telescope/wiki/How-Auth-works)
 - [Supabase documentation](https://github.com/Seneca-CDOT/telescope/wiki/Supabase-documentation)
 
-## Other info
-- [Database Maintenance](https://github.com/Seneca-CDOT/telescope/wiki/Database-Maintenance)
-
 | Date | Event | Description |
 | ---- | -------- | ----------- |
 | Jan 20, 2022 | [Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/Triage-Meeting-January-20,-2022) | 2.5 Release. Led by Tim and Jia |
