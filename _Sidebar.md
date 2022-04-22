@@ -7,7 +7,7 @@
 [3.0 Areas of interest by people](https://github.com/Seneca-CDOT/telescope/wiki/Telescope-3.0-Priorities)  
 [3.0 Discussion](https://github.com/Seneca-CDOT/telescope/discussions/2586)
 
-[3.0.0-alpha Latest release](https://github.com/Seneca-CDOT/telescope/releases/tag/3.0.0-alpha.0)  
+[3.0.2](https://github.com/Seneca-CDOT/telescope/releases/tag/3.0.2)  
 
 #### How to:
 - [Run a Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/How-To-Run-a-Triage-Meeting)
