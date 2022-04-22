@@ -2,14 +2,14 @@
 
 **A Project keeper's task is to be aware of what is going on in Telescope as a whole. You know how we have sheriffs? You are somewhat like a sheriff but without a week limit.**
 
-## Why is it a good idea to start as a Project keeper? 
-As you are new, you are unaware of many parts of Telescope. There is no other way to explore it, other than doing what a Project keeper does. Or, you know, reading some document that a Project keeper made for you already. 
-There will be many new areas that nobody yet understands but a single person who's working on implementing that new idea. Your task is to be the noob and ask that person to explain: 
+## Start being a Project keeper
+As you are new, you are unaware of many parts of Telescope. There is no other way to explore it, other than doing what a Project keeper does. Or, you know, reading some instruction that a previous Project keeper made for you already. 
+There will be many new areas that nobody yet understands except that single person who's working on implementing the new idea. Your task is to be the noob and ask that person to explain: 
 * What are they doing? 
 * What to install to get involved? 
 * Where is the new code? 
 
-As you learn that information, all that is left for you to do - write it down. Now every everyone else has the ability to easily find out and understand the new concept. As you discover and document new areas, eventually you might find something specific that you'd like to work on. That is why it's a great starting position.
+As you learn that information, all that is left for you to do - write it down. After you have it documented everyone else has the ability to easily understand the new concept. As you discover and document new areas, eventually you might find something specific that you'd like to work on. That is why it's a great starting role.
 
 ## About
 There needs to be at least one keeper present to keep the projects updated. Documentation might seem boring, and not everyone enjoys that. However, for some, documenting and organizing is not about satisfaction, but is about eliminating annoyance and irritation when you see something clearly wrong. At least it is for me, [@sirinoks](https://github.com/sirinoks).
