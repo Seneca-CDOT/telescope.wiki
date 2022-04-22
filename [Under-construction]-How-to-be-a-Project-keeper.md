@@ -18,8 +18,10 @@ You don't need to know specifics, but you should be aware of what is going on in
 
 ## Duties
 * Organize new ideas into GitHub projects
+* Assign lables to issues and PRs
+* Rewrite issues that are too vague or have poor structure
 * Update Wiki pages + sidebar
 * Write documentation as you learn something new
 * Bring structure into chaos
 * Leave information for the next generation keepers (Make an issue as you end your post)
-* Come up with ways to improve development process!
+* Come up with ways to improve the development process!
