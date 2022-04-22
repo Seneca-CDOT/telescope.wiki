@@ -14,6 +14,9 @@ How to:
 - [Review Pull Requests](https://github.com/Seneca-CDOT/telescope/wiki/How-to-Review-Pull-Requests)
 - [Be a Sheriff](https://github.com/Seneca-CDOT/telescope/wiki/How-to-be-a-Sheriff)
 
+## Other info
+- [Database Maintenance](https://github.com/Seneca-CDOT/telescope/wiki/Database-Maintenance)
+
 <hr />
 
 Latest Triage meeting:  
