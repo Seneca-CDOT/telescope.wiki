@@ -7,7 +7,7 @@
 [3.0 Priorities/People](https://github.com/Seneca-CDOT/telescope/wiki/Telescope-3.0-Priorities)  
 [3.0 Planning](https://github.com/Seneca-CDOT/telescope/discussions/2586)
 
-[2.9.0 Latest release](https://github.com/Seneca-CDOT/telescope/releases/tag/2.9.0)  
+[3.0.0-alpha Latest release](https://github.com/Seneca-CDOT/telescope/releases/tag/3.0.0-alpha.0)  
 
 How to:
 - [Run a Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/How-To-Run-a-Triage-Meeting)
