@@ -3,7 +3,7 @@
 
 ### [Telescope 3.0](https://github.com/Seneca-CDOT/telescope/wiki/Winter-2022---Telescope-3.0)  
 [2.7 Planning](https://github.com/orgs/Seneca-CDOT/projects/4/views/1)  
-[2.7 Issues](https://github.com/Seneca-CDOT/telescope/milestone/13)  
+[3.0 Milestone](https://github.com/Seneca-CDOT/telescope/milestone/17)  
 [3.0 Priorities/People](https://github.com/Seneca-CDOT/telescope/wiki/Telescope-3.0-Priorities)  
 [3.0 Planning](https://github.com/Seneca-CDOT/telescope/discussions/2586)
 
