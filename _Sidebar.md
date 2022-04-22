@@ -5,7 +5,7 @@
 [2.7 Planning](https://github.com/orgs/Seneca-CDOT/projects/4/views/1)  
 [3.0 Milestone](https://github.com/Seneca-CDOT/telescope/milestone/17)  
 [3.0 Areas of interest by people](https://github.com/Seneca-CDOT/telescope/wiki/Telescope-3.0-Priorities)  
-[3.0 Planning](https://github.com/Seneca-CDOT/telescope/discussions/2586)
+[3.0 Discussion](https://github.com/Seneca-CDOT/telescope/discussions/2586)
 
 [3.0.0-alpha Latest release](https://github.com/Seneca-CDOT/telescope/releases/tag/3.0.0-alpha.0)  
 
