@@ -13,6 +13,7 @@
 - [Run a Triage Meeting](https://github.com/Seneca-CDOT/telescope/wiki/How-To-Run-a-Triage-Meeting)
 - [Review Pull Requests](https://github.com/Seneca-CDOT/telescope/wiki/How-to-Review-Pull-Requests)
 - [Be a Sheriff](https://github.com/Seneca-CDOT/telescope/wiki/How-to-be-a-Sheriff)
+- [Be a Project keeper](https://github.com/Seneca-CDOT/telescope/wiki/%5BUnder-construction%5D-How-to-be-a-Project-keeper)
 
 #### Other info
 - [Database Maintenance](https://github.com/Seneca-CDOT/telescope/wiki/Database-Maintenance)
