@@ -16,11 +16,14 @@ There needs to be at least one keeper present to keep the projects updated. Docu
 
 You don't need to know specifics, but you should be aware of what is going on in the project. A good way to follow Telescope is to be present in Triage and Planning meetings. There is usually a lot of information being said that simply gets lost in time. Another way, as mentioned is to bug people. Thankfully, in the open source course community participation is encouraged, so you're only winning by asking questions and showing your involvement.
 
+You are the connecting glue of Telescope. Whenever a person from a completely different area needs to find out something from an unfamiliar to them area - you should be the one with a basic idea to guide that person, or at least give them a direction to follow. You migh want to communicate with each week's sheriffs as they lead the meetings. Perhaps there is some input you would like to share during those meetings. Sheriffs are only there for a week, however someone in Telescope has to decide where the priorities lay. As you are the one aware of your current progress and your future direction - you get to steer people where you think it's best. 
+
 ## Duties
 * Organize new ideas into GitHub projects
 * Assign lables to issues and PRs
 * Rewrite issues that are too vague or have poor structure
 * Make issues whenever you find an improvement to be made
+* _Selling_ issues. Compiling lists of issues to offer to people. Could be thematic issues (bugs, tests, visual improvements). Could be easy issues (for hacktoberfest, for example). Could be just interesting issues (ones that include going in a completely new direction nobody has explored yet!). 
 * Update Wiki pages + sidebar
 * Write documentation as you learn something new
 * Bring structure into chaos
