@@ -17,6 +17,7 @@
 
 #### Other info
 - [Database Maintenance](https://github.com/Seneca-CDOT/telescope/wiki/Database-Maintenance)
+- [Themed releases](https://github.com/Seneca-CDOT/telescope/wiki/Themed-releases)
 
 <hr />
 
