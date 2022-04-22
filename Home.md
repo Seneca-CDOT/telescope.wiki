@@ -11,6 +11,8 @@ Welcome to the Telescope wiki!
 - [How to be a Project Keeper](https://github.com/Seneca-CDOT/telescope/wiki/%5BUnder-construction%5D-How-to-be-a-Project-keeper)
 - [How Auth works](https://github.com/Seneca-CDOT/telescope/wiki/How-Auth-works)
 - [Supabase documentation](https://github.com/Seneca-CDOT/telescope/wiki/Supabase-documentation)
+- [Themed releases](https://github.com/Seneca-CDOT/telescope/wiki/Themed-releases)
+- [Database maintenance](https://github.com/Seneca-CDOT/telescope/wiki/Database-Maintenance)
 
 | Date | Event | Description |
 | ---- | -------- | ----------- |
