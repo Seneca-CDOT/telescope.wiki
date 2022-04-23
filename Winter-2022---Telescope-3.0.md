@@ -223,7 +223,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 | Kevan Yang | [📝](https://dev.to/pandanoxes/working-with-nextjs-mui-kgk) | [List of PR worked](https://github.com/Seneca-CDOT/telescope/pulls?q=is%3Apr+assignee%3AKevan-Y+is%3Aclosed+merged%3A2022-04-11..2022-04-21) |
 | A Serputov | [week 13](https://dev.to/aserputoff/telescope-final-release-30-4nck) | |
 | Joel Azwar | [1](https://joelazwaros.blogspot.com/2022/04/fragments.html) [2](https://joelazwaros.blogspot.com/2022/04/telescope-alpha-and-release-first-sorry.html) | [#3433](https://github.com/Seneca-CDOT/telescope/pull/3433) |
-| Roxanne Lee | [Week 13](https://dev.to/rclee/release-30-pre-2p8h) | [#3490](https://github.com/Seneca-CDOT/telescope/pull/3490) [#3524](https://github.com/Seneca-CDOT/telescope/pull/3524) |
+| Roxanne Lee | [Week 13](https://dev.to/rclee/release-30-pre-2p8h), [Recap](https://dev.to/rclee/release-30-osd700-recap-2fd) | [#3490](https://github.com/Seneca-CDOT/telescope/pull/3490) [#3524](https://github.com/Seneca-CDOT/telescope/pull/3524) |
 | Thanh Cong Van | [Week 13](https://dev.to/tcvan0707/30-planning-4jdj), [Week 14](https://dev.to/tcvan0707/30-release-final-milestone-20g0) | [#3505](https://github.com/Seneca-CDOT/telescope/pull/3505), [#3479](https://github.com/Seneca-CDOT/telescope/pull/3479) |
 | Jia Hua Zou | [W14](https://dev.to/jiahuazou/telescope-30-soon-4489) | |
 | Alex Romanova | [Week 14](https://dev.to/sirinoks/the-final-sheriff-4257) | [3523](https://github.com/Seneca-CDOT/telescope/pull/3523), [3543](https://github.com/Seneca-CDOT/telescope/pull/3543), [3486](https://github.com/Seneca-CDOT/telescope/pull/3486), [3327](https://github.com/Seneca-CDOT/telescope/issues/3327) |
