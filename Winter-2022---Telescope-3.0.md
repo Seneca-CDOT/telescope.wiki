@@ -218,7 +218,7 @@ A number of students have contributed significantly to Telescope's 1.0 and 2.0 r
 
 | Name      | Blog Posts (URLs) | PRs (URLs) |
 |-----------|-------------------|------------|
-| Diana Belokon | [Blog#1](https://dev.to/belokond/osd600-700-i-love-you-2b95), [Blog#2]() | [PR#1](https://github.com/Seneca-CDOT/telescope/pull/3512), [PR#2](https://github.com/Seneca-CDOT/telescope/pull/3513), [PR#3](https://github.com/Seneca-CDOT/telescope/pull/3514), [PR#4](https://github.com/Seneca-CDOT/telescope/pull/3515) |
+| Diana Belokon | [Blog#1](https://dev.to/belokond/osd600-700-i-love-you-2b95), [Blog#2](https://dev.to/belokond/getting-a-little-bit-technical-2d93) | [PR#1](https://github.com/Seneca-CDOT/telescope/pull/3512), [PR#2](https://github.com/Seneca-CDOT/telescope/pull/3513), [PR#3](https://github.com/Seneca-CDOT/telescope/pull/3514), [PR#4](https://github.com/Seneca-CDOT/telescope/pull/3515) |
 | Tim Roberts | [Week 13](https://dev.to/tddr/close-to-the-end-3keo), [The Finale](https://dev.to/tddr/semester-in-review-mhg) | [PR1](https://github.com/Seneca-CDOT/telescope/pull/3485), [PR2](https://github.com/Seneca-CDOT/telescope/pull/3485)
 | Francesco Menghi | [Week 13](https://dev.to/menghif/close-to-the-finish-line-1m1b) | [#3458](https://github.com/Seneca-CDOT/telescope/pull/3458)
 | Kevan Yang | [📝](https://dev.to/pandanoxes/working-with-nextjs-mui-kgk) | [List of PR worked](https://github.com/Seneca-CDOT/telescope/pulls?q=is%3Apr+assignee%3AKevan-Y+is%3Aclosed+merged%3A2022-04-11..2022-04-21) |
