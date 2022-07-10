@@ -49,7 +49,7 @@ The 3.0 development work will be done by a mix of current and former students, a
 | Joel Azwar | | @Joel Azwar | [joelazwar](https://github.com/joelazwar) | https://joelazwaros.blogspot.com/ |
 | Diana Belokon | | @Diana B. | [dbelokon](https://github.com/dbelokon) | https://dev.to/belokond |
 | Duc Bui Manh | | @Duc Bui Manh | [Dukemanh](https://github.com/Dukemanh) | https://dev.to/dukemanh |
-| Roxanne Lee | | @Roxanne Lee | [rclee91](https://github.com/RC-Lee) | https://dev.to/rclee |  
+| Roxanne Lee | | @Roxanne Lee | [RC-Lee](https://github.com/RC-Lee) | https://dev.to/rclee |  
 | Francesco Menghi | | @Francesco | [menghif](https://github.com/menghif) | https://dev.to/menghif |
 | Amasia Nalbandian | | @Amasia | [AmasiaNalbandian](https://github.com/AmasiaNalbandian) | https://dev.to/amasianalbandian |
 | Hung Nguyen | | @Hung Nguyen | [nguyenhung15913](https://github.com/nguyenhung15913) | https://dev.to/nguyenhung15913 |
